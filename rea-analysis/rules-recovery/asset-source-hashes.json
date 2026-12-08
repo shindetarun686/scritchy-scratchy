@@ -1,0 +1,34 @@
+[
+  {
+    "file": "level1.split0",
+    "parts": [
+      "level1.split0",
+      "level1.split1"
+    ],
+    "combined_sha256": "5b3c629a19bf5f4febb9ee6416ddec014c95d7e346eb1ed0c28df9f6b03c76e1",
+    "combined_bytes": 1478452
+  },
+  {
+    "file": "level2",
+    "parts": [
+      "level2"
+    ],
+    "combined_sha256": "78c45d5e4ab0896183a4940b586e338f6264e5702755833868ac6e78c6f7c154",
+    "combined_bytes": 331724
+  },
+  {
+    "file": "sharedassets2.assets.split0",
+    "parts": [
+      "sharedassets2.assets.split0",
+      "sharedassets2.assets.split1",
+      "sharedassets2.assets.split2",
+      "sharedassets2.assets.split3",
+      "sharedassets2.assets.split4",
+      "sharedassets2.assets.split5",
+      "sharedassets2.assets.split6",
+      "sharedassets2.assets.split7"
+    ],
+    "combined_sha256": "58bf20b856fd1792289d3afcf0b2f665d9f5eb0a3c5010f8e10808f65d08c2ef",
+    "combined_bytes": 7390736
+  }
+]

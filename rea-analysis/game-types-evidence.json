@@ -1,0 +1,4157 @@
+{
+  "evidence_id": "ev_03ed1acf0fd9931022bfe7362b27ae824aa3a35b81bc004311749a7742ada882",
+  "subject": {
+    "name": "scratch-metadata.dat",
+    "digest": {
+      "sha256": "ec165f57f405fd3242e80ad161bce2813d1403dc77bfbac99233487bc3ccbadd"
+    },
+    "local_path": "C:\\Users\\shind\\AppData\\Local\\Temp\\scratch-metadata.dat",
+    "format": "file",
+    "architecture": null
+  },
+  "provider": {
+    "id": "rea-analysis-view",
+    "name": "REA analysis view projection",
+    "version": "1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.analysis-view",
+  "operation": "inspect_analysis_view",
+  "parameters": {
+    "parent_evidence_id": "ev_dbefc27b2dff9868ead21edadfe6872aa5c905356ef937a3c2ca1468fee41e13",
+    "view": {
+      "kind": "il2cpp-metadata",
+      "offset": 7702,
+      "limit": 405,
+      "collection": "types"
+    }
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "kind": "il2cpp-metadata",
+    "view": {
+      "kind": "il2cpp-metadata",
+      "offset": 7702,
+      "limit": 405,
+      "collection": "types"
+    },
+    "items": [
+      {
+        "name": "CoroutineExtensions",
+        "namespace": "",
+        "method_start": 55538,
+        "method_count": 3,
+        "nested_type_start": 2665,
+        "nested_type_count": 2,
+        "declaring_type": -1,
+        "index": 7702
+      },
+      {
+        "name": "CoverCameraView",
+        "namespace": "",
+        "method_start": 55550,
+        "method_count": 5,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7703
+      },
+      {
+        "name": "CursorManager",
+        "namespace": "",
+        "method_start": 55555,
+        "method_count": 16,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7704
+      },
+      {
+        "name": "DLCManager",
+        "namespace": "",
+        "method_start": 55571,
+        "method_count": 9,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7705
+      },
+      {
+        "name": "DebugTools",
+        "namespace": "",
+        "method_start": 55580,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7706
+      },
+      {
+        "name": "DeepLinkManager",
+        "namespace": "",
+        "method_start": 55581,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7707
+      },
+      {
+        "name": "DemoOnly",
+        "namespace": "",
+        "method_start": 55583,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7708
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 55594,
+        "method_count": 4,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7712,
+        "index": 7709
+      },
+      {
+        "name": "<Awake>d__13",
+        "namespace": "",
+        "method_start": 55598,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7712,
+        "index": 7710
+      },
+      {
+        "name": "<WaitFor>d__15",
+        "namespace": "",
+        "method_start": 55600,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7712,
+        "index": 7711
+      },
+      {
+        "name": "GameManager",
+        "namespace": "",
+        "method_start": 55585,
+        "method_count": 9,
+        "nested_type_start": 2667,
+        "nested_type_count": 3,
+        "declaring_type": -1,
+        "index": 7712
+      },
+      {
+        "name": "JackPointsSource",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7713
+      },
+      {
+        "name": "<DoCallAfterTime>d__69",
+        "namespace": "",
+        "method_start": 55641,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7716,
+        "index": 7714
+      },
+      {
+        "name": "<DoCallNextFrame>d__71",
+        "namespace": "",
+        "method_start": 55647,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7716,
+        "index": 7715
+      },
+      {
+        "name": "GlobalEvents",
+        "namespace": "",
+        "method_start": 55602,
+        "method_count": 39,
+        "nested_type_start": 2670,
+        "nested_type_count": 2,
+        "declaring_type": -1,
+        "index": 7716
+      },
+      {
+        "name": "SheetImportItem",
+        "namespace": "",
+        "method_start": 55653,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7717
+      },
+      {
+        "name": "SheetTabImport",
+        "namespace": "",
+        "method_start": 55654,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7718
+      },
+      {
+        "name": "<IncludedRows>d__17",
+        "namespace": "",
+        "method_start": 55679,
+        "method_count": 9,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7720,
+        "index": 7719
+      },
+      {
+        "name": "GoogleSheetsImporter",
+        "namespace": "",
+        "method_start": 55655,
+        "method_count": 24,
+        "nested_type_start": 2672,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 7720
+      },
+      {
+        "name": "GoogleSheetsJSONWrapper",
+        "namespace": "",
+        "method_start": 55688,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7721
+      },
+      {
+        "name": "HapticsFromAudioSource",
+        "namespace": "",
+        "method_start": 55689,
+        "method_count": 5,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7722
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 55722,
+        "method_count": 4,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7725,
+        "index": 7723
+      },
+      {
+        "name": "<>c__DisplayClass3_0",
+        "namespace": "",
+        "method_start": 55726,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7725,
+        "index": 7724
+      },
+      {
+        "name": "Helper",
+        "namespace": "",
+        "method_start": 55694,
+        "method_count": 28,
+        "nested_type_start": 2673,
+        "nested_type_count": 2,
+        "declaring_type": -1,
+        "index": 7725
+      },
+      {
+        "name": "PurchaseResult",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7726
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 55758,
+        "method_count": 5,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7733,
+        "index": 7727
+      },
+      {
+        "name": "<Connect>d__22",
+        "namespace": "",
+        "method_start": 55763,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7733,
+        "index": 7728
+      },
+      {
+        "name": "<RetryConnect>d__25",
+        "namespace": "",
+        "method_start": 55765,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7733,
+        "index": 7729
+      },
+      {
+        "name": "<RetryFetchProducts>d__26",
+        "namespace": "",
+        "method_start": 55767,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7733,
+        "index": 7730
+      },
+      {
+        "name": "<RetryFetchPurchases>d__27",
+        "namespace": "",
+        "method_start": 55769,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7733,
+        "index": 7731
+      },
+      {
+        "name": "<WaitBeforeRetry>d__28",
+        "namespace": "",
+        "method_start": 55771,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7733,
+        "index": 7732
+      },
+      {
+        "name": "IAPManager",
+        "namespace": "",
+        "method_start": 55728,
+        "method_count": 30,
+        "nested_type_start": 2675,
+        "nested_type_count": 6,
+        "declaring_type": -1,
+        "index": 7733
+      },
+      {
+        "name": "<>c__DisplayClass27_0",
+        "namespace": "",
+        "method_start": 55790,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7736,
+        "index": 7734
+      },
+      {
+        "name": "<SpawnSavedTableItems>d__20",
+        "namespace": "",
+        "method_start": 55792,
+        "method_count": 7,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7736,
+        "index": 7735
+      },
+      {
+        "name": "ItemSpawner",
+        "namespace": "",
+        "method_start": 55773,
+        "method_count": 17,
+        "nested_type_start": 2681,
+        "nested_type_count": 2,
+        "declaring_type": -1,
+        "index": 7736
+      },
+      {
+        "name": "LayoutMode",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7738,
+        "index": 7737
+      },
+      {
+        "name": "LayoutGroup",
+        "namespace": "",
+        "method_start": 55799,
+        "method_count": 6,
+        "nested_type_start": 2683,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 7738
+      },
+      {
+        "name": "ObjectPool`1",
+        "namespace": "",
+        "method_start": 55805,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7739
+      },
+      {
+        "name": "ObjectPooler",
+        "namespace": "",
+        "method_start": 55808,
+        "method_count": 4,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7740
+      },
+      {
+        "name": "PersistentInitializer",
+        "namespace": "",
+        "method_start": 55812,
+        "method_count": 5,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7741
+      },
+      {
+        "name": "<Initialize>d__4",
+        "namespace": "",
+        "method_start": 55821,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7743,
+        "index": 7742
+      },
+      {
+        "name": "AppleGameCenterManager",
+        "namespace": "",
+        "method_start": 55817,
+        "method_count": 4,
+        "nested_type_start": 2684,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 7743
+      },
+      {
+        "name": "StatsState",
+        "namespace": "",
+        "method_start": 55859,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7749,
+        "index": 7744
+      },
+      {
+        "name": "BufferedEvent",
+        "namespace": "",
+        "method_start": 55860,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7749,
+        "index": 7745
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 55861,
+        "method_count": 4,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7749,
+        "index": 7746
+      },
+      {
+        "name": "<>c__DisplayClass40_0",
+        "namespace": "",
+        "method_start": 55865,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7749,
+        "index": 7747
+      },
+      {
+        "name": "<WaitForSaveThenSendProgress>d__29",
+        "namespace": "",
+        "method_start": 55867,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7749,
+        "index": 7748
+      },
+      {
+        "name": "GameStatsManager",
+        "namespace": "",
+        "method_start": 55823,
+        "method_count": 36,
+        "nested_type_start": 2685,
+        "nested_type_count": 5,
+        "declaring_type": -1,
+        "index": 7749
+      },
+      {
+        "name": "<>c__DisplayClass11_0",
+        "namespace": "",
+        "method_start": 55877,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7753,
+        "index": 7750
+      },
+      {
+        "name": "<Initialize>d__9",
+        "namespace": "",
+        "method_start": 55879,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7753,
+        "index": 7751
+      },
+      {
+        "name": "<RetryInBackground>d__10",
+        "namespace": "",
+        "method_start": 55881,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7753,
+        "index": 7752
+      },
+      {
+        "name": "GooglePlayManager",
+        "namespace": "",
+        "method_start": 55869,
+        "method_count": 8,
+        "nested_type_start": 2690,
+        "nested_type_count": 3,
+        "declaring_type": -1,
+        "index": 7753
+      },
+      {
+        "name": "SwitchManager",
+        "namespace": "",
+        "method_start": 55883,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7754
+      },
+      {
+        "name": "SO_Bool",
+        "namespace": "",
+        "method_start": 55884,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7755
+      },
+      {
+        "name": "Singleton`1",
+        "namespace": "",
+        "method_start": 55885,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7756
+      },
+      {
+        "name": "SingletonMonoBehaviour`1",
+        "namespace": "",
+        "method_start": 55888,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7757
+      },
+      {
+        "name": "IDType",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7758
+      },
+      {
+        "name": "<>c__DisplayClass38_0",
+        "namespace": "",
+        "method_start": 55926,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7760,
+        "index": 7759
+      },
+      {
+        "name": "StaticData",
+        "namespace": "",
+        "method_start": 55890,
+        "method_count": 36,
+        "nested_type_start": 2693,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 7760
+      },
+      {
+        "name": "SteamManager",
+        "namespace": "",
+        "method_start": 55928,
+        "method_count": 4,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7761
+      },
+      {
+        "name": "<>c__DisplayClass33_0",
+        "namespace": "",
+        "method_start": 55946,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7763,
+        "index": 7762
+      },
+      {
+        "name": "SuperJackpotManager",
+        "namespace": "",
+        "method_start": 55932,
+        "method_count": 14,
+        "nested_type_start": 2694,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 7763
+      },
+      {
+        "name": "<InitializeAsync>d__2",
+        "namespace": "",
+        "method_start": 55950,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7765,
+        "index": 7764
+      },
+      {
+        "name": "UnityServicesBootstrapper",
+        "namespace": "",
+        "method_start": 55948,
+        "method_count": 2,
+        "nested_type_start": 2695,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 7765
+      },
+      {
+        "name": "WristProtectionMode",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7766
+      },
+      {
+        "name": "WristProtectionManager",
+        "namespace": "",
+        "method_start": 55952,
+        "method_count": 14,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7767
+      },
+      {
+        "name": "WristProtectionPopup",
+        "namespace": "",
+        "method_start": 55966,
+        "method_count": 11,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7768
+      },
+      {
+        "name": "LoanData",
+        "namespace": "",
+        "method_start": 55977,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7769
+      },
+      {
+        "name": "Save",
+        "namespace": "",
+        "method_start": 55992,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7771,
+        "index": 7770
+      },
+      {
+        "name": "LoanGroup",
+        "namespace": "",
+        "method_start": 55978,
+        "method_count": 14,
+        "nested_type_start": 2696,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 7771
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 56013,
+        "method_count": 4,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7777,
+        "index": 7772
+      },
+      {
+        "name": "<>c__DisplayClass33_0",
+        "namespace": "",
+        "method_start": 56017,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7777,
+        "index": 7773
+      },
+      {
+        "name": "<>c__DisplayClass35_0",
+        "namespace": "",
+        "method_start": 56019,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7777,
+        "index": 7774
+      },
+      {
+        "name": "<>c__DisplayClass35_1",
+        "namespace": "",
+        "method_start": 56021,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7777,
+        "index": 7775
+      },
+      {
+        "name": "<>c__DisplayClass40_0",
+        "namespace": "",
+        "method_start": 56023,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7777,
+        "index": 7776
+      },
+      {
+        "name": "LoanPanel",
+        "namespace": "",
+        "method_start": 55993,
+        "method_count": 20,
+        "nested_type_start": 2697,
+        "nested_type_count": 5,
+        "declaring_type": -1,
+        "index": 7777
+      },
+      {
+        "name": "FallbackFontEntry",
+        "namespace": "",
+        "method_start": 56025,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7778
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 56042,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7784,
+        "index": 7779
+      },
+      {
+        "name": "<>c__DisplayClass11_0",
+        "namespace": "",
+        "method_start": 56045,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7784,
+        "index": 7780
+      },
+      {
+        "name": "<>c__DisplayClass18_0",
+        "namespace": "",
+        "method_start": 56047,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7784,
+        "index": 7781
+      },
+      {
+        "name": "<InitializeLocalization>d__9",
+        "namespace": "",
+        "method_start": 56050,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7784,
+        "index": 7782
+      },
+      {
+        "name": "<SetLocaleRoutine>d__11",
+        "namespace": "",
+        "method_start": 56056,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7784,
+        "index": 7783
+      },
+      {
+        "name": "LocalizationManager",
+        "namespace": "",
+        "method_start": 56026,
+        "method_count": 16,
+        "nested_type_start": 2702,
+        "nested_type_count": 5,
+        "declaring_type": -1,
+        "index": 7784
+      },
+      {
+        "name": "LocalizedFont",
+        "namespace": "",
+        "method_start": 56062,
+        "method_count": 5,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7785
+      },
+      {
+        "name": "LocalizedLogo",
+        "namespace": "",
+        "method_start": 56067,
+        "method_count": 5,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7786
+      },
+      {
+        "name": "SO_BuildMode",
+        "namespace": "",
+        "method_start": 56072,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7787
+      },
+      {
+        "name": "SO_LunchboxSettings",
+        "namespace": "",
+        "method_start": 56073,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7788
+      },
+      {
+        "name": "GoogleSheetsImporterSettings",
+        "namespace": "",
+        "method_start": 56074,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7789
+      },
+      {
+        "name": "BuildSettings",
+        "namespace": "",
+        "method_start": 56075,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7790
+      },
+      {
+        "name": "CategoryAttribute",
+        "namespace": "",
+        "method_start": 56076,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7791
+      },
+      {
+        "name": "PasswordAttribute",
+        "namespace": "",
+        "method_start": 56077,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7792
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 56097,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7798,
+        "index": 7793
+      },
+      {
+        "name": "<<CreateBugReportData>g__CopySave|1>d",
+        "namespace": "",
+        "method_start": 56103,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7795,
+        "index": 7794
+      },
+      {
+        "name": "<>c__DisplayClass15_0",
+        "namespace": "",
+        "method_start": 56100,
+        "method_count": 3,
+        "nested_type_start": 2707,
+        "nested_type_count": 1,
+        "declaring_type": 7798,
+        "index": 7795
+      },
+      {
+        "name": "<CreateBugReportData>d__15",
+        "namespace": "",
+        "method_start": 56105,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7798,
+        "index": 7796
+      },
+      {
+        "name": "<HideBugText>d__17",
+        "namespace": "",
+        "method_start": 56111,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7798,
+        "index": 7797
+      },
+      {
+        "name": "BugReporter",
+        "namespace": "",
+        "method_start": 56078,
+        "method_count": 19,
+        "nested_type_start": 2708,
+        "nested_type_count": 4,
+        "declaring_type": -1,
+        "index": 7798
+      },
+      {
+        "name": "SO_DebugToolsSettings",
+        "namespace": "",
+        "method_start": 56117,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7799
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 56127,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7804,
+        "index": 7800
+      },
+      {
+        "name": "<>c__DisplayClass11_0",
+        "namespace": "",
+        "method_start": 56130,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7804,
+        "index": 7801
+      },
+      {
+        "name": "<DoHide>d__10",
+        "namespace": "",
+        "method_start": 56132,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7804,
+        "index": 7802
+      },
+      {
+        "name": "<DoShow>d__8",
+        "namespace": "",
+        "method_start": 56138,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7804,
+        "index": 7803
+      },
+      {
+        "name": "SceneTransitionManager",
+        "namespace": "",
+        "method_start": 56118,
+        "method_count": 9,
+        "nested_type_start": 2712,
+        "nested_type_count": 4,
+        "declaring_type": -1,
+        "index": 7804
+      },
+      {
+        "name": "<StartMusicWithDelay>d__3",
+        "namespace": "",
+        "method_start": 56158,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7807,
+        "index": 7805
+      },
+      {
+        "name": "<WaitForOneFrame>d__9",
+        "namespace": "",
+        "method_start": 56164,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7807,
+        "index": 7806
+      },
+      {
+        "name": "MusicManager",
+        "namespace": "",
+        "method_start": 56144,
+        "method_count": 14,
+        "nested_type_start": 2716,
+        "nested_type_count": 2,
+        "declaring_type": -1,
+        "index": 7807
+      },
+      {
+        "name": "<DoStartMusic>d__17",
+        "namespace": "",
+        "method_start": 56181,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7812,
+        "index": 7808
+      },
+      {
+        "name": "<Fade>d__15",
+        "namespace": "",
+        "method_start": 56187,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7812,
+        "index": 7809
+      },
+      {
+        "name": "<FadeVolume>d__18",
+        "namespace": "",
+        "method_start": 56193,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7812,
+        "index": 7810
+      },
+      {
+        "name": "<Stop>d__16",
+        "namespace": "",
+        "method_start": 56199,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7812,
+        "index": 7811
+      },
+      {
+        "name": "MusicPlayer",
+        "namespace": "",
+        "method_start": 56170,
+        "method_count": 11,
+        "nested_type_start": 2718,
+        "nested_type_count": 4,
+        "declaring_type": -1,
+        "index": 7812
+      },
+      {
+        "name": "MusicType",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7813
+      },
+      {
+        "name": "MusicTrack",
+        "namespace": "",
+        "method_start": 56205,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7814
+      },
+      {
+        "name": "CosmeticAnimationUpdater",
+        "namespace": "",
+        "method_start": 56206,
+        "method_count": 9,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7815
+      },
+      {
+        "name": "CosmeticData",
+        "namespace": "",
+        "method_start": 56215,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7816
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 56233,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7818,
+        "index": 7817
+      },
+      {
+        "name": "CosmeticManager",
+        "namespace": "",
+        "method_start": 56221,
+        "method_count": 12,
+        "nested_type_start": 2722,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 7818
+      },
+      {
+        "name": "CosmeticSpriteUpdater",
+        "namespace": "",
+        "method_start": 56236,
+        "method_count": 9,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7819
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 56267,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7822,
+        "index": 7820
+      },
+      {
+        "name": "<>c__DisplayClass35_0",
+        "namespace": "",
+        "method_start": 56273,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7822,
+        "index": 7821
+      },
+      {
+        "name": "NightMarket",
+        "namespace": "",
+        "method_start": 56245,
+        "method_count": 22,
+        "nested_type_start": 2723,
+        "nested_type_count": 2,
+        "declaring_type": -1,
+        "index": 7822
+      },
+      {
+        "name": "NightMarketInfoPanel",
+        "namespace": "",
+        "method_start": 56275,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7823
+      },
+      {
+        "name": "NightMarketPanel",
+        "namespace": "",
+        "method_start": 56278,
+        "method_count": 12,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7824
+      },
+      {
+        "name": "<DoAnimation>d__23",
+        "namespace": "",
+        "method_start": 56298,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7826,
+        "index": 7825
+      },
+      {
+        "name": "OnboardingHint",
+        "namespace": "",
+        "method_start": 56290,
+        "method_count": 8,
+        "nested_type_start": 2725,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 7826
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 56317,
+        "method_count": 4,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7829,
+        "index": 7827
+      },
+      {
+        "name": "<Start>d__5",
+        "namespace": "",
+        "method_start": 56321,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7829,
+        "index": 7828
+      },
+      {
+        "name": "OnboardingManager",
+        "namespace": "",
+        "method_start": 56304,
+        "method_count": 13,
+        "nested_type_start": 2726,
+        "nested_type_count": 2,
+        "declaring_type": -1,
+        "index": 7829
+      },
+      {
+        "name": "<RotateImages>d__10",
+        "namespace": "",
+        "method_start": 56333,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7831,
+        "index": 7830
+      },
+      {
+        "name": "GodRay",
+        "namespace": "",
+        "method_start": 56327,
+        "method_count": 6,
+        "nested_type_start": 2728,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 7831
+      },
+      {
+        "name": "<DoShow>d__20",
+        "namespace": "",
+        "method_start": 56346,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7833,
+        "index": 7832
+      },
+      {
+        "name": "ItemUnlockPopup",
+        "namespace": "",
+        "method_start": 56339,
+        "method_count": 7,
+        "nested_type_start": 2729,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 7833
+      },
+      {
+        "name": "ScratchParticle",
+        "namespace": "",
+        "method_start": 56352,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7834
+      },
+      {
+        "name": "ScratchParticleManager",
+        "namespace": "",
+        "method_start": 56354,
+        "method_count": 8,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7835
+      },
+      {
+        "name": "PerkType",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7836
+      },
+      {
+        "name": "PerkData",
+        "namespace": "",
+        "method_start": 56362,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7837
+      },
+      {
+        "name": "<>c__DisplayClass17_0",
+        "namespace": "",
+        "method_start": 56381,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7840,
+        "index": 7838
+      },
+      {
+        "name": "<>c__DisplayClass18_0",
+        "namespace": "",
+        "method_start": 56383,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7840,
+        "index": 7839
+      },
+      {
+        "name": "PerkManager",
+        "namespace": "",
+        "method_start": 56364,
+        "method_count": 17,
+        "nested_type_start": 2730,
+        "nested_type_count": 2,
+        "declaring_type": -1,
+        "index": 7840
+      },
+      {
+        "name": "DefaultInput",
+        "namespace": "",
+        "method_start": 56385,
+        "method_count": 37,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7841
+      },
+      {
+        "name": "IInputDevice",
+        "namespace": "",
+        "method_start": 56422,
+        "method_count": 23,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7842
+      },
+      {
+        "name": "Switch2PointerInput",
+        "namespace": "",
+        "method_start": 56445,
+        "method_count": 8,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7843
+      },
+      {
+        "name": "PlayerState",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7844
+      },
+      {
+        "name": "Player",
+        "namespace": "",
+        "method_start": 56453,
+        "method_count": 31,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7845
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 56498,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7848,
+        "index": 7846
+      },
+      {
+        "name": "<>c__DisplayClass18_0",
+        "namespace": "",
+        "method_start": 56501,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7848,
+        "index": 7847
+      },
+      {
+        "name": "PlayerCashOut",
+        "namespace": "",
+        "method_start": 56484,
+        "method_count": 14,
+        "nested_type_start": 2732,
+        "nested_type_count": 2,
+        "declaring_type": -1,
+        "index": 7848
+      },
+      {
+        "name": "PlayerClickAndHoldScratch",
+        "namespace": "",
+        "method_start": 56504,
+        "method_count": 5,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7849
+      },
+      {
+        "name": "PlayerGamepadScratching",
+        "namespace": "",
+        "method_start": 56509,
+        "method_count": 9,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7850
+      },
+      {
+        "name": "PlayerInputHelper",
+        "namespace": "",
+        "method_start": 56518,
+        "method_count": 24,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7851
+      },
+      {
+        "name": "PlayerScratchTool",
+        "namespace": "",
+        "method_start": 56542,
+        "method_count": 18,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7852
+      },
+      {
+        "name": "PlayerScratching",
+        "namespace": "",
+        "method_start": 56560,
+        "method_count": 27,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7853
+      },
+      {
+        "name": "PlayerTable",
+        "namespace": "",
+        "method_start": 56587,
+        "method_count": 18,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7854
+      },
+      {
+        "name": "PlayerWallet",
+        "namespace": "",
+        "method_start": 56605,
+        "method_count": 11,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7855
+      },
+      {
+        "name": "TicketInstanceCache",
+        "namespace": "",
+        "method_start": 56616,
+        "method_count": 8,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7856
+      },
+      {
+        "name": "MobileDisablePrestige",
+        "namespace": "",
+        "method_start": 56624,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7857
+      },
+      {
+        "name": "RunEnd",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7858
+      },
+      {
+        "name": "RunExit",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7859
+      },
+      {
+        "name": "RunPhase",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7860
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 56663,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7866,
+        "index": 7861
+      },
+      {
+        "name": "<>c__DisplayClass39_0",
+        "namespace": "",
+        "method_start": 56666,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7866,
+        "index": 7862
+      },
+      {
+        "name": "<FadeToPrestige>d__39",
+        "namespace": "",
+        "method_start": 56668,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7866,
+        "index": 7863
+      },
+      {
+        "name": "<PhoneCall>d__45",
+        "namespace": "",
+        "method_start": 56674,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7866,
+        "index": 7864
+      },
+      {
+        "name": "<RestartAfterBankruptcy>d__43",
+        "namespace": "",
+        "method_start": 56680,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7866,
+        "index": 7865
+      },
+      {
+        "name": "PrestigeManager",
+        "namespace": "",
+        "method_start": 56626,
+        "method_count": 37,
+        "nested_type_start": 2734,
+        "nested_type_count": 5,
+        "declaring_type": -1,
+        "index": 7866
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 56719,
+        "method_count": 4,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7870,
+        "index": 7867
+      },
+      {
+        "name": "<>c__DisplayClass44_0",
+        "namespace": "",
+        "method_start": 56723,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7870,
+        "index": 7868
+      },
+      {
+        "name": "<>c__DisplayClass53_0",
+        "namespace": "",
+        "method_start": 56725,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7870,
+        "index": 7869
+      },
+      {
+        "name": "PrestigePanel",
+        "namespace": "",
+        "method_start": 56686,
+        "method_count": 33,
+        "nested_type_start": 2739,
+        "nested_type_count": 3,
+        "declaring_type": -1,
+        "index": 7870
+      },
+      {
+        "name": "PrestigeUpgradeInfoPanel",
+        "namespace": "",
+        "method_start": 56727,
+        "method_count": 5,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7871
+      },
+      {
+        "name": "PrestigeUpgradePanel",
+        "namespace": "",
+        "method_start": 56732,
+        "method_count": 32,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7872
+      },
+      {
+        "name": "ProgressionGoalData",
+        "namespace": "",
+        "method_start": 56764,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7873
+      },
+      {
+        "name": "ProgressionRewardData",
+        "namespace": "",
+        "method_start": 56765,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7874
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 56792,
+        "method_count": 4,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7877,
+        "index": 7875
+      },
+      {
+        "name": "<>c__DisplayClass24_0",
+        "namespace": "",
+        "method_start": 56796,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7877,
+        "index": 7876
+      },
+      {
+        "name": "ProgressionManager",
+        "namespace": "",
+        "method_start": 56766,
+        "method_count": 26,
+        "nested_type_start": 2742,
+        "nested_type_count": 2,
+        "declaring_type": -1,
+        "index": 7877
+      },
+      {
+        "name": "TicketProgressionManager",
+        "namespace": "",
+        "method_start": 56798,
+        "method_count": 4,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7878
+      },
+      {
+        "name": "RuntimeSheetImport",
+        "namespace": "",
+        "method_start": 56802,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7879
+      },
+      {
+        "name": "RuntimeSheetImportPanel",
+        "namespace": "",
+        "method_start": 56803,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7880
+      },
+      {
+        "name": "SO_RuntimeSheetImportSettings",
+        "namespace": "",
+        "method_start": 56804,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7881
+      },
+      {
+        "name": "AutoSaver",
+        "namespace": "",
+        "method_start": 56805,
+        "method_count": 8,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7882
+      },
+      {
+        "name": "CloudSaveConflict",
+        "namespace": "",
+        "method_start": 56813,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7883
+      },
+      {
+        "name": "<>c__DisplayClass22_0",
+        "namespace": "",
+        "method_start": 56834,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7893,
+        "index": 7884
+      },
+      {
+        "name": "<>c__DisplayClass23_0",
+        "namespace": "",
+        "method_start": 56837,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7893,
+        "index": 7885
+      },
+      {
+        "name": "<>c__DisplayClass24_0",
+        "namespace": "",
+        "method_start": 56839,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7893,
+        "index": 7886
+      },
+      {
+        "name": "<>c__DisplayClass26_0",
+        "namespace": "",
+        "method_start": 56841,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7893,
+        "index": 7887
+      },
+      {
+        "name": "<AwaitTask>d__27`1",
+        "namespace": "",
+        "method_start": 56843,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7893,
+        "index": 7888
+      },
+      {
+        "name": "<GetSaveDataFromCloud>d__21",
+        "namespace": "",
+        "method_start": 56845,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7893,
+        "index": 7889
+      },
+      {
+        "name": "<ResolveConflict>d__14",
+        "namespace": "",
+        "method_start": 56847,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7893,
+        "index": 7890
+      },
+      {
+        "name": "<SaveToCloud>d__25",
+        "namespace": "",
+        "method_start": 56849,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7893,
+        "index": 7891
+      },
+      {
+        "name": "<Sync>d__13",
+        "namespace": "",
+        "method_start": 56851,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7893,
+        "index": 7892
+      },
+      {
+        "name": "AndroidSaveStorage",
+        "namespace": "",
+        "method_start": 56814,
+        "method_count": 20,
+        "nested_type_start": 2744,
+        "nested_type_count": 9,
+        "declaring_type": -1,
+        "index": 7893
+      },
+      {
+        "name": "DeletedSave",
+        "namespace": "",
+        "method_start": 56853,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7894
+      },
+      {
+        "name": "<>c__DisplayClass18_0",
+        "namespace": "",
+        "method_start": 56894,
+        "method_count": 4,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7905,
+        "index": 7895
+      },
+      {
+        "name": "<>c__DisplayClass19_0",
+        "namespace": "",
+        "method_start": 56898,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7905,
+        "index": 7896
+      },
+      {
+        "name": "<>c__DisplayClass20_0",
+        "namespace": "",
+        "method_start": 56900,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7905,
+        "index": 7897
+      },
+      {
+        "name": "<>c__DisplayClass23_0",
+        "namespace": "",
+        "method_start": 56902,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7905,
+        "index": 7898
+      },
+      {
+        "name": "<>c__DisplayClass28_0",
+        "namespace": "",
+        "method_start": 56904,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7905,
+        "index": 7899
+      },
+      {
+        "name": "<>c__DisplayClass36_0",
+        "namespace": "",
+        "method_start": 56906,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7905,
+        "index": 7900
+      },
+      {
+        "name": "<>c__DisplayClass42_0",
+        "namespace": "",
+        "method_start": 56908,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7905,
+        "index": 7901
+      },
+      {
+        "name": "<>c__DisplayClass44_0",
+        "namespace": "",
+        "method_start": 56910,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7905,
+        "index": 7902
+      },
+      {
+        "name": "<>c__DisplayClass45_0",
+        "namespace": "",
+        "method_start": 56912,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7905,
+        "index": 7903
+      },
+      {
+        "name": "<>c__DisplayClass47_0",
+        "namespace": "",
+        "method_start": 56914,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7905,
+        "index": 7904
+      },
+      {
+        "name": "FileSystemSaveStorage",
+        "namespace": "",
+        "method_start": 56854,
+        "method_count": 40,
+        "nested_type_start": 2753,
+        "nested_type_count": 10,
+        "declaring_type": -1,
+        "index": 7905
+      },
+      {
+        "name": "ISaveStorage",
+        "namespace": "",
+        "method_start": 56916,
+        "method_count": 9,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7906
+      },
+      {
+        "name": "WebSaveStorage",
+        "namespace": "",
+        "method_start": 56925,
+        "method_count": 11,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7907
+      },
+      {
+        "name": "JsonSerializer",
+        "namespace": "",
+        "method_start": 56936,
+        "method_count": 5,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7908
+      },
+      {
+        "name": "SaveConflictChoice",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7909
+      },
+      {
+        "name": "SaveConflictInfo",
+        "namespace": "",
+        "method_start": 56941,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7910
+      },
+      {
+        "name": "<>c__DisplayClass55_0",
+        "namespace": "",
+        "method_start": 56966,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7912,
+        "index": 7911
+      },
+      {
+        "name": "SaveData",
+        "namespace": "",
+        "method_start": 56943,
+        "method_count": 23,
+        "nested_type_start": 2763,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 7912
+      },
+      {
+        "name": "PrestigeLayerOneData",
+        "namespace": "",
+        "method_start": 56968,
+        "method_count": 7,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7913
+      },
+      {
+        "name": "TicketProgressionData",
+        "namespace": "",
+        "method_start": 56975,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7914
+      },
+      {
+        "name": "UpgradeSaveData",
+        "namespace": "",
+        "method_start": 56976,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7915
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 57014,
+        "method_count": 7,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7921,
+        "index": 7916
+      },
+      {
+        "name": "<Awake>d__34",
+        "namespace": "",
+        "method_start": 57021,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7921,
+        "index": 7917
+      },
+      {
+        "name": "<CreateTemporary>d__33",
+        "namespace": "",
+        "method_start": 57023,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7921,
+        "index": 7918
+      },
+      {
+        "name": "<Export>d__46",
+        "namespace": "",
+        "method_start": 57025,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7921,
+        "index": 7919
+      },
+      {
+        "name": "<UpdateGameWithLoadedData>d__49",
+        "namespace": "",
+        "method_start": 57027,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7921,
+        "index": 7920
+      },
+      {
+        "name": "SaveManager",
+        "namespace": "",
+        "method_start": 56977,
+        "method_count": 37,
+        "nested_type_start": 2764,
+        "nested_type_count": 5,
+        "declaring_type": -1,
+        "index": 7921
+      },
+      {
+        "name": "DefaultActions",
+        "namespace": "",
+        "method_start": 57057,
+        "method_count": 23,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7926,
+        "index": 7922
+      },
+      {
+        "name": "SwitchActions",
+        "namespace": "",
+        "method_start": 57080,
+        "method_count": 13,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7926,
+        "index": 7923
+      },
+      {
+        "name": "IDefaultActions",
+        "namespace": "",
+        "method_start": 57093,
+        "method_count": 13,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7926,
+        "index": 7924
+      },
+      {
+        "name": "ISwitchActions",
+        "namespace": "",
+        "method_start": 57106,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7926,
+        "index": 7925
+      },
+      {
+        "name": "InputSystem_Actions",
+        "namespace": "",
+        "method_start": 57033,
+        "method_count": 24,
+        "nested_type_start": 2769,
+        "nested_type_count": 4,
+        "declaring_type": -1,
+        "index": 7926
+      },
+      {
+        "name": "DeskGadget`1",
+        "namespace": "",
+        "method_start": 57109,
+        "method_count": 5,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7927
+      },
+      {
+        "name": "EggTimer",
+        "namespace": "",
+        "method_start": 57114,
+        "method_count": 11,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7928
+      },
+      {
+        "name": "<>c__DisplayClass24_0",
+        "namespace": "",
+        "method_start": 57141,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7930,
+        "index": 7929
+      },
+      {
+        "name": "Fan",
+        "namespace": "",
+        "method_start": 57125,
+        "method_count": 16,
+        "nested_type_start": 2773,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 7930
+      },
+      {
+        "name": "StickyMat",
+        "namespace": "",
+        "method_start": 57143,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7931
+      },
+      {
+        "name": "<>c__DisplayClass29_0",
+        "namespace": "",
+        "method_start": 57158,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7933,
+        "index": 7932
+      },
+      {
+        "name": "Mundo",
+        "namespace": "",
+        "method_start": 57146,
+        "method_count": 12,
+        "nested_type_start": 2774,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 7933
+      },
+      {
+        "name": "PopupText",
+        "namespace": "",
+        "method_start": 57160,
+        "method_count": 5,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7934
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 57177,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7936,
+        "index": 7935
+      },
+      {
+        "name": "Phone",
+        "namespace": "",
+        "method_start": 57165,
+        "method_count": 12,
+        "nested_type_start": 2775,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 7936
+      },
+      {
+        "name": "Printer",
+        "namespace": "",
+        "method_start": 57180,
+        "method_count": 17,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7937
+      },
+      {
+        "name": "<>c__DisplayClass44_0",
+        "namespace": "",
+        "method_start": 57214,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7939,
+        "index": 7938
+      },
+      {
+        "name": "ScratchBot",
+        "namespace": "",
+        "method_start": 57197,
+        "method_count": 17,
+        "nested_type_start": 2776,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 7939
+      },
+      {
+        "name": "SpellType",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7940
+      },
+      {
+        "name": "Spell",
+        "namespace": "",
+        "method_start": 57216,
+        "method_count": 7,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7941
+      },
+      {
+        "name": "SpellBook",
+        "namespace": "",
+        "method_start": 57223,
+        "method_count": 11,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7942
+      },
+      {
+        "name": "AnimatedUIPanel",
+        "namespace": "",
+        "method_start": 57234,
+        "method_count": 12,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7943
+      },
+      {
+        "name": "AutoBuyerSubPanel",
+        "namespace": "",
+        "method_start": 57246,
+        "method_count": 9,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7944
+      },
+      {
+        "name": "AutoBuyerUI",
+        "namespace": "",
+        "method_start": 57255,
+        "method_count": 12,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7945
+      },
+      {
+        "name": "SubscriptionBot",
+        "namespace": "",
+        "method_start": 57267,
+        "method_count": 18,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7946
+      },
+      {
+        "name": "LunchboxButton",
+        "namespace": "",
+        "method_start": 57285,
+        "method_count": 10,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7947
+      },
+      {
+        "name": "MachineTierData",
+        "namespace": "",
+        "method_start": 57295,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7948
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 57321,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7952,
+        "index": 7949
+      },
+      {
+        "name": "<>c__DisplayClass46_0",
+        "namespace": "",
+        "method_start": 57324,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7952,
+        "index": 7950
+      },
+      {
+        "name": "<PlayFinishedProcessing>d__42",
+        "namespace": "",
+        "method_start": 57326,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7952,
+        "index": 7951
+      },
+      {
+        "name": "TheMachine",
+        "namespace": "",
+        "method_start": 57296,
+        "method_count": 25,
+        "nested_type_start": 2777,
+        "nested_type_count": 3,
+        "declaring_type": -1,
+        "index": 7952
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 57350,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7954,
+        "index": 7953
+      },
+      {
+        "name": "TicketFurnace",
+        "namespace": "",
+        "method_start": 57332,
+        "method_count": 18,
+        "nested_type_start": 2780,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 7954
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 57377,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7959,
+        "index": 7955
+      },
+      {
+        "name": "<>c__DisplayClass35_0",
+        "namespace": "",
+        "method_start": 57380,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7959,
+        "index": 7956
+      },
+      {
+        "name": "<>c__DisplayClass36_0",
+        "namespace": "",
+        "method_start": 57382,
+        "method_count": 4,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7959,
+        "index": 7957
+      },
+      {
+        "name": "<>c__DisplayClass39_0",
+        "namespace": "",
+        "method_start": 57386,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7959,
+        "index": 7958
+      },
+      {
+        "name": "TrashCan",
+        "namespace": "",
+        "method_start": 57353,
+        "method_count": 24,
+        "nested_type_start": 2781,
+        "nested_type_count": 4,
+        "declaring_type": -1,
+        "index": 7959
+      },
+      {
+        "name": "TrashCanFit",
+        "namespace": "",
+        "method_start": 57388,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7960
+      },
+      {
+        "name": "EnvelopeTicket",
+        "namespace": "",
+        "method_start": 57394,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7961
+      },
+      {
+        "name": "ShuffledDescription",
+        "namespace": "",
+        "method_start": 57400,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7962
+      },
+      {
+        "name": "SymbolChance",
+        "namespace": "",
+        "method_start": 57406,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7963
+      },
+      {
+        "name": "SymbolType",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7964
+      },
+      {
+        "name": "SymbolData",
+        "namespace": "",
+        "method_start": 57407,
+        "method_count": 7,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7965
+      },
+      {
+        "name": "SymbolSlotType",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7966
+      },
+      {
+        "name": "SymbolSlot",
+        "namespace": "",
+        "method_start": 57414,
+        "method_count": 51,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7967
+      },
+      {
+        "name": "Save",
+        "namespace": "",
+        "method_start": 57496,
+        "method_count": 5,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7970,
+        "index": 7968
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 57501,
+        "method_count": 4,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7970,
+        "index": 7969
+      },
+      {
+        "name": "TableItem",
+        "namespace": "",
+        "method_start": 57465,
+        "method_count": 31,
+        "nested_type_start": 2785,
+        "nested_type_count": 2,
+        "declaring_type": -1,
+        "index": 7970
+      },
+      {
+        "name": "TableItemData",
+        "namespace": "",
+        "method_start": 57505,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7971
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 57592,
+        "method_count": 9,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7975,
+        "index": 7972
+      },
+      {
+        "name": "<>c__DisplayClass136_0",
+        "namespace": "",
+        "method_start": 57601,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7975,
+        "index": 7973
+      },
+      {
+        "name": "<HighlightSlots>d__141",
+        "namespace": "",
+        "method_start": 57603,
+        "method_count": 7,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7975,
+        "index": 7974
+      },
+      {
+        "name": "Ticket",
+        "namespace": "",
+        "method_start": 57506,
+        "method_count": 86,
+        "nested_type_start": 2787,
+        "nested_type_count": 3,
+        "declaring_type": -1,
+        "index": 7975
+      },
+      {
+        "name": "TicketData",
+        "namespace": "",
+        "method_start": 57610,
+        "method_count": 8,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7976
+      },
+      {
+        "name": "<AnimateShuffledDescription>d__24",
+        "namespace": "",
+        "method_start": 57634,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7978,
+        "index": 7977
+      },
+      {
+        "name": "TicketInfoPanel",
+        "namespace": "",
+        "method_start": 57618,
+        "method_count": 16,
+        "nested_type_start": 2790,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 7978
+      },
+      {
+        "name": "TicketRewardInfoGroup",
+        "namespace": "",
+        "method_start": 57640,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7979
+      },
+      {
+        "name": "ButtonAudio",
+        "namespace": "",
+        "method_start": 57642,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7980
+      },
+      {
+        "name": "GamepadGlyphEntry",
+        "namespace": "",
+        "method_start": 57648,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7984,
+        "index": 7981
+      },
+      {
+        "name": "SchemeGlyphSet",
+        "namespace": "",
+        "method_start": 57649,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7984,
+        "index": 7982
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 57650,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7984,
+        "index": 7983
+      },
+      {
+        "name": "InputGlyphDatabase",
+        "namespace": "",
+        "method_start": 57645,
+        "method_count": 3,
+        "nested_type_start": 2791,
+        "nested_type_count": 3,
+        "declaring_type": -1,
+        "index": 7984
+      },
+      {
+        "name": "GlyphScheme",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7985
+      },
+      {
+        "name": "InputGlyphUtility",
+        "namespace": "",
+        "method_start": 57656,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7986
+      },
+      {
+        "name": "AutoScrolling",
+        "namespace": "",
+        "method_start": 57658,
+        "method_count": 15,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7987
+      },
+      {
+        "name": "CreditsMenu",
+        "namespace": "",
+        "method_start": 57673,
+        "method_count": 9,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7988
+      },
+      {
+        "name": "CreditsScroller",
+        "namespace": "",
+        "method_start": 57682,
+        "method_count": 9,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7989
+      },
+      {
+        "name": "DialogueData",
+        "namespace": "",
+        "method_start": 57691,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7990
+      },
+      {
+        "name": "DialogueLineData",
+        "namespace": "",
+        "method_start": 57692,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7991
+      },
+      {
+        "name": "DialogueInfo",
+        "namespace": "",
+        "method_start": 57694,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7992
+      },
+      {
+        "name": "<>c__DisplayClass35_0",
+        "namespace": "",
+        "method_start": 57711,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 7994,
+        "index": 7993
+      },
+      {
+        "name": "DialogueManager",
+        "namespace": "",
+        "method_start": 57695,
+        "method_count": 16,
+        "nested_type_start": 2794,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 7994
+      },
+      {
+        "name": "GamepadEdgeScroll",
+        "namespace": "",
+        "method_start": 57713,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7995
+      },
+      {
+        "name": "HeightFitter",
+        "namespace": "",
+        "method_start": 57715,
+        "method_count": 13,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7996
+      },
+      {
+        "name": "HitArea",
+        "namespace": "",
+        "method_start": 57728,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7997
+      },
+      {
+        "name": "HudLayout",
+        "namespace": "",
+        "method_start": 57730,
+        "method_count": 11,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 7998
+      },
+      {
+        "name": "<ShowCallout>d__22",
+        "namespace": "",
+        "method_start": 57754,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8001,
+        "index": 7999
+      },
+      {
+        "name": "<ShowSplash>d__21",
+        "namespace": "",
+        "method_start": 57760,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8001,
+        "index": 8000
+      },
+      {
+        "name": "KoreaRatingNotice",
+        "namespace": "",
+        "method_start": 57741,
+        "method_count": 13,
+        "nested_type_start": 2795,
+        "nested_type_count": 2,
+        "declaring_type": -1,
+        "index": 8001
+      },
+      {
+        "name": "KoreaTradeInfo",
+        "namespace": "",
+        "method_start": 57766,
+        "method_count": 7,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8002
+      },
+      {
+        "name": "FullSavePopup",
+        "namespace": "",
+        "method_start": 57773,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8003
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 57798,
+        "method_count": 8,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8013,
+        "index": 8004
+      },
+      {
+        "name": "<>c__DisplayClass32_0",
+        "namespace": "",
+        "method_start": 57806,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8013,
+        "index": 8005
+      },
+      {
+        "name": "<LoadChallenges>d__38",
+        "namespace": "",
+        "method_start": 57808,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8013,
+        "index": 8006
+      },
+      {
+        "name": "<ShowButtons>d__34",
+        "namespace": "",
+        "method_start": 57810,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8013,
+        "index": 8007
+      },
+      {
+        "name": "<ShowDataCollectionConsentPopup>d__33",
+        "namespace": "",
+        "method_start": 57816,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8013,
+        "index": 8008
+      },
+      {
+        "name": "<ShowFullSavePopup>d__30",
+        "namespace": "",
+        "method_start": 57822,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8013,
+        "index": 8009
+      },
+      {
+        "name": "<ShowIntroPopup>d__32",
+        "namespace": "",
+        "method_start": 57828,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8013,
+        "index": 8010
+      },
+      {
+        "name": "<ShowSaveErrorPopup>d__31",
+        "namespace": "",
+        "method_start": 57834,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8013,
+        "index": 8011
+      },
+      {
+        "name": "<UpdateChallengesButton>d__36",
+        "namespace": "",
+        "method_start": 57840,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8013,
+        "index": 8012
+      },
+      {
+        "name": "MainMenuManager",
+        "namespace": "",
+        "method_start": 57779,
+        "method_count": 19,
+        "nested_type_start": 2797,
+        "nested_type_count": 9,
+        "declaring_type": -1,
+        "index": 8013
+      },
+      {
+        "name": "MobileCanvasScaler",
+        "namespace": "",
+        "method_start": 57842,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8014
+      },
+      {
+        "name": "MultiBuyButton",
+        "namespace": "",
+        "method_start": 57845,
+        "method_count": 8,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8015
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 57865,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8017,
+        "index": 8016
+      },
+      {
+        "name": "MultiBuyPanel",
+        "namespace": "",
+        "method_start": 57853,
+        "method_count": 12,
+        "nested_type_start": 2806,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 8017
+      },
+      {
+        "name": "NoticePopup",
+        "namespace": "",
+        "method_start": 57868,
+        "method_count": 5,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8018
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 57876,
+        "method_count": 13,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8020,
+        "index": 8019
+      },
+      {
+        "name": "PanelOverlay",
+        "namespace": "",
+        "method_start": 57873,
+        "method_count": 3,
+        "nested_type_start": 2807,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 8020
+      },
+      {
+        "name": "PanelScreenFit",
+        "namespace": "",
+        "method_start": 57889,
+        "method_count": 10,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8021
+      },
+      {
+        "name": "ButtonProgressBar",
+        "namespace": "",
+        "method_start": 57899,
+        "method_count": 30,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8022
+      },
+      {
+        "name": "PauseMenu",
+        "namespace": "",
+        "method_start": 57929,
+        "method_count": 17,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8023
+      },
+      {
+        "name": "WarningPopup",
+        "namespace": "",
+        "method_start": 57946,
+        "method_count": 7,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8024
+      },
+      {
+        "name": "PhoneScale",
+        "namespace": "",
+        "method_start": 57953,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8025
+      },
+      {
+        "name": "PhoneShopLayout",
+        "namespace": "",
+        "method_start": 57956,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8026
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 57969,
+        "method_count": 4,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8028,
+        "index": 8027
+      },
+      {
+        "name": "Popup",
+        "namespace": "",
+        "method_start": 57959,
+        "method_count": 10,
+        "nested_type_start": 2808,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 8028
+      },
+      {
+        "name": "ProgressBar",
+        "namespace": "",
+        "method_start": 57973,
+        "method_count": 5,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8029
+      },
+      {
+        "name": "RatePopup",
+        "namespace": "",
+        "method_start": 57978,
+        "method_count": 8,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8030
+      },
+      {
+        "name": "SafeAreaFitter",
+        "namespace": "",
+        "method_start": 57986,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8031
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 58001,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8033,
+        "index": 8032
+      },
+      {
+        "name": "SaveConflictPopup",
+        "namespace": "",
+        "method_start": 57988,
+        "method_count": 13,
+        "nested_type_start": 2809,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 8033
+      },
+      {
+        "name": "SaveSummary",
+        "namespace": "",
+        "method_start": 58004,
+        "method_count": 10,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8034
+      },
+      {
+        "name": "DeletedSavePopup",
+        "namespace": "",
+        "method_start": 58014,
+        "method_count": 10,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8035
+      },
+      {
+        "name": "<CreateTempSaveManager>d__26",
+        "namespace": "",
+        "method_start": 58037,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8038,
+        "index": 8036
+      },
+      {
+        "name": "<Export>d__24",
+        "namespace": "",
+        "method_start": 58039,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8038,
+        "index": 8037
+      },
+      {
+        "name": "ExportSavePopup",
+        "namespace": "",
+        "method_start": 58024,
+        "method_count": 13,
+        "nested_type_start": 2810,
+        "nested_type_count": 2,
+        "declaring_type": -1,
+        "index": 8038
+      },
+      {
+        "name": "<Import>d__32",
+        "namespace": "",
+        "method_start": 58053,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8040,
+        "index": 8039
+      },
+      {
+        "name": "ImportSavePopup",
+        "namespace": "",
+        "method_start": 58041,
+        "method_count": 12,
+        "nested_type_start": 2812,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 8040
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 58058,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8042,
+        "index": 8041
+      },
+      {
+        "name": "NavigateOnlyInputField",
+        "namespace": "",
+        "method_start": 58055,
+        "method_count": 3,
+        "nested_type_start": 2813,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 8042
+      },
+      {
+        "name": "<>c__DisplayClass5_0",
+        "namespace": "",
+        "method_start": 58067,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8044,
+        "index": 8043
+      },
+      {
+        "name": "RestoreActPopup",
+        "namespace": "",
+        "method_start": 58061,
+        "method_count": 6,
+        "nested_type_start": 2814,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 8044
+      },
+      {
+        "name": "RestoreConfirmPopup",
+        "namespace": "",
+        "method_start": 58069,
+        "method_count": 10,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8045
+      },
+      {
+        "name": "<>c__DisplayClass28_0",
+        "namespace": "",
+        "method_start": 58096,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8051,
+        "index": 8046
+      },
+      {
+        "name": "<>c__DisplayClass29_0",
+        "namespace": "",
+        "method_start": 58098,
+        "method_count": 4,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8051,
+        "index": 8047
+      },
+      {
+        "name": "<ShowDeletedSaves>d__30",
+        "namespace": "",
+        "method_start": 58102,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8051,
+        "index": 8048
+      },
+      {
+        "name": "<Start>d__22",
+        "namespace": "",
+        "method_start": 58104,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8051,
+        "index": 8049
+      },
+      {
+        "name": "<StartRestore>d__28",
+        "namespace": "",
+        "method_start": 58106,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8051,
+        "index": 8050
+      },
+      {
+        "name": "SaveDataPanel",
+        "namespace": "",
+        "method_start": 58079,
+        "method_count": 17,
+        "nested_type_start": 2815,
+        "nested_type_count": 5,
+        "declaring_type": -1,
+        "index": 8051
+      },
+      {
+        "name": "SteamdeckInputField",
+        "namespace": "",
+        "method_start": 58108,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8052
+      },
+      {
+        "name": "ScalingPopup",
+        "namespace": "",
+        "method_start": 58109,
+        "method_count": 7,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8053
+      },
+      {
+        "name": "ScreenEdge",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8054
+      },
+      {
+        "name": "ScreenLayout",
+        "namespace": "",
+        "method_start": 58116,
+        "method_count": 14,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8055
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 58144,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8057,
+        "index": 8056
+      },
+      {
+        "name": "GraphicsSettings",
+        "namespace": "",
+        "method_start": 58130,
+        "method_count": 14,
+        "nested_type_start": 2820,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 8057
+      },
+      {
+        "name": "<CycleLanguage>d__7",
+        "namespace": "",
+        "method_start": 58161,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8061,
+        "index": 8058
+      },
+      {
+        "name": "<SetLocale>d__8",
+        "namespace": "",
+        "method_start": 58167,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8061,
+        "index": 8059
+      },
+      {
+        "name": "<ShowCurrentLanguage>d__9",
+        "namespace": "",
+        "method_start": 58173,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8061,
+        "index": 8060
+      },
+      {
+        "name": "LanguageSettings",
+        "namespace": "",
+        "method_start": 58150,
+        "method_count": 11,
+        "nested_type_start": 2821,
+        "nested_type_count": 3,
+        "declaring_type": -1,
+        "index": 8061
+      },
+      {
+        "name": "MobileFpsSettings",
+        "namespace": "",
+        "method_start": 58179,
+        "method_count": 10,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8062
+      },
+      {
+        "name": "NewGraphicsSettings",
+        "namespace": "",
+        "method_start": 58189,
+        "method_count": 11,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8063
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 58213,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8065,
+        "index": 8064
+      },
+      {
+        "name": "SettingsMenu",
+        "namespace": "",
+        "method_start": 58200,
+        "method_count": 13,
+        "nested_type_start": 2824,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 8065
+      },
+      {
+        "name": "VibrationSettings",
+        "namespace": "",
+        "method_start": 58216,
+        "method_count": 5,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8066
+      },
+      {
+        "name": "ZoomSetting",
+        "namespace": "",
+        "method_start": 58221,
+        "method_count": 7,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8067
+      },
+      {
+        "name": "SteamdeckUIScaler",
+        "namespace": "",
+        "method_start": 58228,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8068
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 58238,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8070,
+        "index": 8069
+      },
+      {
+        "name": "SupporterPackPopup",
+        "namespace": "",
+        "method_start": 58230,
+        "method_count": 8,
+        "nested_type_start": 2825,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 8070
+      },
+      {
+        "name": "UITabButton",
+        "namespace": "",
+        "method_start": 58241,
+        "method_count": 4,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8071
+      },
+      {
+        "name": "<>c__DisplayClass11_0",
+        "namespace": "",
+        "method_start": 58255,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8074,
+        "index": 8072
+      },
+      {
+        "name": "<>c__DisplayClass9_0",
+        "namespace": "",
+        "method_start": 58258,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8074,
+        "index": 8073
+      },
+      {
+        "name": "UITabs",
+        "namespace": "",
+        "method_start": 58245,
+        "method_count": 10,
+        "nested_type_start": 2826,
+        "nested_type_count": 2,
+        "declaring_type": -1,
+        "index": 8074
+      },
+      {
+        "name": "UITabsGamepad",
+        "namespace": "",
+        "method_start": 58260,
+        "method_count": 5,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8075
+      },
+      {
+        "name": "IShop",
+        "namespace": "",
+        "method_start": 58265,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8076
+      },
+      {
+        "name": "LocalizedStringWithValue",
+        "namespace": "",
+        "method_start": 58267,
+        "method_count": 4,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8077
+      },
+      {
+        "name": "SecondaryUpgradeShopGamepadInput",
+        "namespace": "",
+        "method_start": 58271,
+        "method_count": 1,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8078
+      },
+      {
+        "name": "ShopItemData",
+        "namespace": "",
+        "method_start": 58272,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8079
+      },
+      {
+        "name": "ShopPanel",
+        "namespace": "",
+        "method_start": 58274,
+        "method_count": 29,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8080
+      },
+      {
+        "name": "ShopPanelLevelLabel",
+        "namespace": "",
+        "method_start": 58303,
+        "method_count": 15,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8081
+      },
+      {
+        "name": "<>c__DisplayClass5_0",
+        "namespace": "",
+        "method_start": 58322,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8083,
+        "index": 8082
+      },
+      {
+        "name": "ShopTabs",
+        "namespace": "",
+        "method_start": 58318,
+        "method_count": 4,
+        "nested_type_start": 2828,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 8083
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 58341,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8085,
+        "index": 8084
+      },
+      {
+        "name": "TicketShop",
+        "namespace": "",
+        "method_start": 58324,
+        "method_count": 17,
+        "nested_type_start": 2829,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 8085
+      },
+      {
+        "name": "TicketShopGamepadInput",
+        "namespace": "",
+        "method_start": 58344,
+        "method_count": 12,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8086
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 58372,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8088,
+        "index": 8087
+      },
+      {
+        "name": "UpgradeShop",
+        "namespace": "",
+        "method_start": 58356,
+        "method_count": 16,
+        "nested_type_start": 2830,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 8088
+      },
+      {
+        "name": "<DoFade>d__15",
+        "namespace": "",
+        "method_start": 58385,
+        "method_count": 6,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8090,
+        "index": 8089
+      },
+      {
+        "name": "Vignette",
+        "namespace": "",
+        "method_start": 58378,
+        "method_count": 7,
+        "nested_type_start": 2831,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 8090
+      },
+      {
+        "name": "MathOperator",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8091
+      },
+      {
+        "name": "UpgradeData",
+        "namespace": "",
+        "method_start": 58391,
+        "method_count": 5,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8092
+      },
+      {
+        "name": "<>c",
+        "namespace": "",
+        "method_start": 58400,
+        "method_count": 24,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8094,
+        "index": 8093
+      },
+      {
+        "name": "UpgradeEffects",
+        "namespace": "",
+        "method_start": 58396,
+        "method_count": 4,
+        "nested_type_start": 2832,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 8094
+      },
+      {
+        "name": "ButtonSelectionOutline",
+        "namespace": "UI",
+        "method_start": 58424,
+        "method_count": 4,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8095
+      },
+      {
+        "name": "<OnEnable>d__13",
+        "namespace": "",
+        "method_start": 58439,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8097,
+        "index": 8096
+      },
+      {
+        "name": "UIGamepadInput",
+        "namespace": "UI",
+        "method_start": 58428,
+        "method_count": 11,
+        "nested_type_start": 2833,
+        "nested_type_count": 1,
+        "declaring_type": -1,
+        "index": 8097
+      },
+      {
+        "name": "AnalogSensitivitySettings",
+        "namespace": "UI.Settings",
+        "method_start": 58441,
+        "method_count": 5,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8098
+      },
+      {
+        "name": "PanelCarouselGamepad",
+        "namespace": "UI.Settings",
+        "method_start": 58446,
+        "method_count": 11,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8099
+      },
+      {
+        "name": "ControllerGlyphUI",
+        "namespace": "UI.ControllerGlyphs",
+        "method_start": 58457,
+        "method_count": 7,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8100
+      },
+      {
+        "name": "Catalog",
+        "namespace": "General.Scripts",
+        "method_start": 58464,
+        "method_count": 3,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8101
+      },
+      {
+        "name": "HapticsManager",
+        "namespace": "General.Scripts",
+        "method_start": 58467,
+        "method_count": 2,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": -1,
+        "index": 8102
+      },
+      {
+        "name": "__StaticArrayInitTypeSize=12",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8106,
+        "index": 8103
+      },
+      {
+        "name": "__StaticArrayInitTypeSize=20",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8106,
+        "index": 8104
+      },
+      {
+        "name": "__StaticArrayInitTypeSize=24",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": -1,
+        "nested_type_count": 0,
+        "declaring_type": 8106,
+        "index": 8105
+      },
+      {
+        "name": "<PrivateImplementationDetails>",
+        "namespace": "",
+        "method_start": -1,
+        "method_count": 0,
+        "nested_type_start": 2834,
+        "nested_type_count": 3,
+        "declaring_type": -1,
+        "index": 8106
+      }
+    ],
+    "parent_evidence_id": "ev_dbefc27b2dff9868ead21edadfe6872aa5c905356ef937a3c2ca1468fee41e13",
+    "parent_operation": "inspect_il2cpp_metadata",
+    "parent_digest": "dbefc27b2dff9868ead21edadfe6872aa5c905356ef937a3c2ca1468fee41e13",
+    "view_digest": "3139f563c8ece860e7dbb49e8cf8b98101788d295d5566564d042d15383b252f",
+    "artifact": {
+      "path": "C:\\Users\\shind\\AppData\\Local\\Temp\\scratch-metadata.dat",
+      "sha256": "ec165f57f405fd3242e80ad161bce2813d1403dc77bfbac99233487bc3ccbadd"
+    },
+    "coverage": {
+      "status": "page",
+      "examined": 405,
+      "total": 14261,
+      "next_offset": 8107,
+      "exhausted": false
+    },
+    "limitations": [
+      "Only unencrypted global-metadata.dat versions 24, 27, 29, 31 and 39 are decoded; names, counts and string literals are observed file content, not runtime behavior.",
+      "Native code addresses and IL2CPP binary registration are not recovered without binary_path.",
+      "Field, parameter and return types are not recovered without binary_path; type indices refer to the native binary.",
+      "declaring_type for types is derived from the nestedTypes section, and member and parameter owners from the owners' index ranges; row positions are the metadata indices."
+    ],
+    "unknowns": [
+      "Generic method instances were not requested; their count is unknown.",
+      "Names come from unencrypted metadata only; native code addresses and runtime registration remain unknown."
+    ],
+    "metadata_version": 31,
+    "counts": {
+      "sections": 31,
+      "images": 111,
+      "types": 14261,
+      "methods": 93701,
+      "nested_types": 4823,
+      "fields": 57838,
+      "properties": 17994,
+      "events": 290,
+      "parameters": 102760,
+      "string_literals": 18372,
+      "code_gen_modules": null,
+      "method_addresses": null,
+      "method_address_states": null,
+      "return_types": null,
+      "field_types": null,
+      "parameter_types": null,
+      "generic_method_instances": null,
+      "generic_method_instance_states": null,
+      "generic_method_issues": null
+    }
+  },
+  "confidence": "derived",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "Only unencrypted global-metadata.dat versions 24, 27, 29, 31 and 39 are decoded; names, counts and string literals are observed file content, not runtime behavior.",
+    "Native code addresses and IL2CPP binary registration are not recovered without binary_path.",
+    "Field, parameter and return types are not recovered without binary_path; type indices refer to the native binary.",
+    "declaring_type for types is derived from the nestedTypes section, and member and parameter owners from the owners' index ranges; row positions are the metadata indices."
+  ],
+  "relationship_coverage": null,
+  "locations": [
+    {
+      "kind": "artifact-path",
+      "path": "C:\\Users\\shind\\AppData\\Local\\Temp\\scratch-metadata.dat"
+    }
+  ],
+  "evidence_links": [
+    "ev_dbefc27b2dff9868ead21edadfe6872aa5c905356ef937a3c2ca1468fee41e13"
+  ]
+}

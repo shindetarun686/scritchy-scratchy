@@ -1,0 +1,205 @@
+{"metadata_index": 56798, "token": "0x600079a", "slot": 1945, "name": "TicketProgressionManager::AddXPToTicket", "address": "0x2228d98"}
+EXTENT 0x32c (next candidate pointer; not a proven complete function extent)
+02228d98  str      x30, [sp, #-0x50]!
+02228d9c  stp      x26, x25, [sp, #0x10]
+02228da0  stp      x24, x23, [sp, #0x20]
+02228da4  stp      x22, x21, [sp, #0x30]
+02228da8  stp      x20, x19, [sp, #0x40]
+02228dac  adrp     x19, #0x4e3c000
+02228db0  mov      w23, w4
+02228db4  mov      w22, w3
+02228db8  ldrb     w8, [x19, #0xb86]
+02228dbc  mov      w25, w2
+02228dc0  mov      x21, x1
+02228dc4  mov      x24, x0
+02228dc8  tbnz     w8, #0, #0x2228e34
+02228dcc  adrp     x0, #0x4b5a000
+02228dd0  ldr      x0, [x0, #0xea8]
+02228dd4  bl       #0x20bca2c ; 
+02228dd8  adrp     x0, #0x4b5d000
+02228ddc  ldr      x0, [x0, #0xdb0]
+02228de0  bl       #0x20bca2c ; 
+02228de4  adrp     x0, #0x4b5a000
+02228de8  ldr      x0, [x0, #0x308]
+02228dec  bl       #0x20bca2c ; 
+02228df0  adrp     x0, #0x4b5a000
+02228df4  ldr      x0, [x0, #0x918]
+02228df8  bl       #0x20bca2c ; 
+02228dfc  adrp     x0, #0x4b5b000
+02228e00  ldr      x0, [x0, #0xf50]
+02228e04  bl       #0x20bca2c ; 
+02228e08  adrp     x0, #0x4b5a000
+02228e0c  ldr      x0, [x0, #0xde8]
+02228e10  bl       #0x20bca2c ; 
+02228e14  adrp     x0, #0x4b5f000
+02228e18  ldr      x0, [x0, #0xd0]
+02228e1c  bl       #0x20bca2c ; 
+02228e20  adrp     x0, #0x4b5a000
+02228e24  ldr      x0, [x0, #0xd68]
+02228e28  bl       #0x20bca2c ; 
+02228e2c  mov      w8, #1
+02228e30  strb     w8, [x19, #0xb86]
+02228e34  str      xzr, [sp, #8]
+02228e38  cbz      x21, #0x22290c0
+02228e3c  adrp     x8, #0x4b5a000
+02228e40  mov      x2, xzr
+02228e44  ldr      x8, [x8, #0xd68]
+02228e48  ldr      x19, [x21, #0x10]
+02228e4c  ldr      x1, [x8]
+02228e50  mov      x0, x19
+02228e54  bl       #0x3929ae8 ; 
+02228e58  tbnz     w0, #0, #0x22290a8
+02228e5c  mov      x0, x19
+02228e60  mov      x1, xzr
+02228e64  bl       #0x224f720 ; Ticket::IsSuperJackpotTicket
+02228e68  tbnz     w0, #0, #0x22290a8
+02228e6c  mov      x1, x19
+02228e70  bl       #0x22290c4 ; TicketProgressionManager::IsMaxed
+02228e74  tbnz     w0, #0, #0x22290a8
+02228e78  adrp     x8, #0x4b5a000
+02228e7c  ldr      x8, [x8, #0x918]
+02228e80  ldr      x0, [x8]
+02228e84  ldr      w8, [x0, #0xe4]
+02228e88  cbnz     w8, #0x2228e90
+02228e8c  bl       #0x20bcba8 ; 
+02228e90  bl       #0x221d4c0 ; SaveData::get_Current
+02228e94  cbz      x0, #0x22290c0
+02228e98  mov      x1, x19
+02228e9c  bl       #0x2228574 ; SaveData::GetTicketProgressionData
+02228ea0  adrp     x26, #0x4b5a000
+02228ea4  mov      x20, x0
+02228ea8  ldr      x26, [x26, #0xde8]
+02228eac  ldr      x8, [x26]
+02228eb0  mov      x0, x8
+02228eb4  bl       #0x2bc2264 ; 
+02228eb8  cbz      x0, #0x22290c0
+02228ebc  and      w3, w25, #1
+02228ec0  and      w4, w22, #1
+02228ec4  mov      x1, x21
+02228ec8  mov      w2, #1
+02228ecc  mov      x5, xzr
+02228ed0  bl       #0x22123f8 ; PerkManager::GetTicketXP
+02228ed4  cbz      x20, #0x22290c0
+02228ed8  ldr      w2, [x20, #0x1c]
+02228edc  mov      x1, x21
+02228ee0  mov      w25, w0
+02228ee4  bl       #0x222916c ; TicketProgressionManager::GetXPNeeded
+02228ee8  ldr      w9, [x20, #0x18]
+02228eec  tst      w23, #1
+02228ef0  sub      w8, w0, w9
+02228ef4  csel     w10, w8, w25, ne
+02228ef8  ldr      x8, [x24, #0x20]
+02228efc  add      w9, w9, w10
+02228f00  str      w9, [x20, #0x18]
+02228f04  cbz      x8, #0x22290c0
+02228f08  mov      w22, w0
+02228f0c  ldr      x0, [x8, #0x58]
+02228f10  cbz      x0, #0x22290c0
+02228f14  adrp     x8, #0x4b5d000
+02228f18  add      x2, sp, #8
+02228f1c  mov      x1, x19
+02228f20  ldr      x8, [x8, #0xdb0]
+02228f24  ldr      x3, [x8]
+02228f28  bl       #0x31458f4 ; 
+02228f2c  tbnz     w0, #0, #0x2228f84
+02228f30  mov      x0, x19
+02228f34  mov      x1, xzr
+02228f38  bl       #0x21d0bd8 ; 
+02228f3c  tbz      w0, #0, #0x2228f84
+02228f40  adrp     x8, #0x4b5f000
+02228f44  mov      x1, x19
+02228f48  mov      x2, xzr
+02228f4c  ldr      x8, [x8, #0xd0]
+02228f50  ldr      x0, [x8]
+02228f54  bl       #0x3920d14 ; 
+02228f58  adrp     x8, #0x4b5a000
+02228f5c  mov      x23, x0
+02228f60  ldr      x8, [x8, #0xea8]
+02228f64  ldr      x8, [x8]
+02228f68  ldr      w9, [x8, #0xe4]
+02228f6c  cbnz     w9, #0x2228f78
+02228f70  mov      x0, x8
+02228f74  bl       #0x20bcba8 ; 
+02228f78  mov      x0, x23
+02228f7c  mov      x1, xzr
+02228f80  bl       #0x455ff50 ; 
+02228f84  ldr      w8, [x20, #0x18]
+02228f88  subs     w8, w8, w22
+02228f8c  b.lt     #0x2229030
+02228f90  ldr      w9, [x20, #0x1c]
+02228f94  mov      x1, x21
+02228f98  add      w2, w9, #1
+02228f9c  stp      w8, w2, [x20, #0x18]
+02228fa0  bl       #0x222916c ; TicketProgressionManager::GetXPNeeded
+02228fa4  adrp     x8, #0x4b5a000
+02228fa8  mov      w22, w0
+02228fac  ldr      x8, [x8, #0x308]
+02228fb0  ldr      x21, [sp, #8]
+02228fb4  ldr      x8, [x8]
+02228fb8  ldr      w9, [x8, #0xe4]
+02228fbc  cbnz     w9, #0x2228fc8
+02228fc0  mov      x0, x8
+02228fc4  bl       #0x20bcba8 ; 
+02228fc8  mov      x0, x21
+02228fcc  mov      x1, xzr
+02228fd0  bl       #0x45a7400 ; 
+02228fd4  tbz      w0, #0, #0x2228ff0
+02228fd8  ldr      x0, [sp, #8]
+02228fdc  cbz      x0, #0x22290c0
+02228fe0  ldrb     w8, [x0, #0xe0]
+02228fe4  cbnz     w8, #0x2228ff0
+02228fe8  mov      x1, xzr
+02228fec  bl       #0x2278740 ; ShopPanel::PlayLevelUpEffect
+02228ff0  ldr      x0, [x26]
+02228ff4  ldr      w21, [x20, #0x1c]
+02228ff8  bl       #0x2bc2264 ; 
+02228ffc  cbz      x0, #0x22290c0
+02229000  mov      x1, x19
+02229004  mov      x2, xzr
+02229008  bl       #0x220a118 ; PerkManager::GetTicketMaxLevel
+0222900c  cmp      w21, w0
+02229010  b.lt     #0x2229030
+02229014  adrp     x8, #0x4b5b000
+02229018  ldr      x8, [x8, #0xf50]
+0222901c  ldr      x0, [x8]
+02229020  bl       #0x2bc2264 ; 
+02229024  cbz      x0, #0x22290c0
+02229028  mov      x1, xzr
+0222902c  bl       #0x220941c ; CosmeticManager::CheckCosmeticsUnlocked
+02229030  adrp     x8, #0x4b5a000
+02229034  ldr      x8, [x8, #0x308]
+02229038  ldr      x21, [sp, #8]
+0222903c  ldr      x0, [x8]
+02229040  ldr      w8, [x0, #0xe4]
+02229044  cbnz     w8, #0x222904c
+02229048  bl       #0x20bcba8 ; 
+0222904c  mov      x0, x21
+02229050  mov      x1, xzr
+02229054  bl       #0x45a7400 ; 
+02229058  tbz      w0, #0, #0x22290a8
+0222905c  ldp      w20, w23, [x20, #0x18]
+02229060  ldr      x21, [sp, #8]
+02229064  mov      x1, x19
+02229068  bl       #0x22290c4 ; TicketProgressionManager::IsMaxed
+0222906c  cbz      x21, #0x22290c0
+02229070  scvtf    s0, w20
+02229074  scvtf    s1, w22
+02229078  and      w2, w0, #1
+0222907c  movi     d2, #0000000000000000
+02229080  mov      x0, x21
+02229084  mov      w1, w23
+02229088  mov      x3, xzr
+0222908c  fdiv     s0, s0, s1
+02229090  fmov     s1, #1.00000000
+02229094  fcmp     s0, s1
+02229098  fcsel    s1, s1, s0, gt
+0222909c  fcmp     s0, #0.0
+022290a0  fcsel    s0, s2, s1, mi
+022290a4  bl       #0x227815c ; ShopPanel::SetLevelProgress
+022290a8  ldp      x20, x19, [sp, #0x40]
+022290ac  ldp      x22, x21, [sp, #0x30]
+022290b0  ldp      x24, x23, [sp, #0x20]
+022290b4  ldp      x26, x25, [sp, #0x10]
+022290b8  ldr      x30, [sp], #0x50
+022290bc  ret      
+022290c0  bl       #0x20bccd4 ; 

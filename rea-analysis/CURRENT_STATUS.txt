@@ -1,0 +1,70 @@
+SCRITCHY SCRATCHY RECONSTRUCTION -- 8 December 2026
+
+Active Unity project: ../ScritchyScratchyRebuild2
+Editor: 6000.3.28f1. Use ReconstructionBuild entry points in Assets/Editor.
+The original game's editable source and full rules have not been recovered.
+
+WEB DEMO -- VERIFIED
+http://127.0.0.1:8765/
+This now runs the Unity game in the browser. Click Play web demo, then Play,
+buy a Day Job and drag across the plate. Collect the reward when it is clear.
+The actual Unity WebGL export is in ../preview/unity. The page is index.html;
+web-build.json maps its loader/data/framework/wasm files. The download page is
+preserved as downloads.html, and the game page still links both native builds.
+On this or another PC, run ../START_WEB_DEMO.bat with Python installed. Playing
+the exported web demo requires a browser and local server, not Unity.
+Browser checks PASSED in Edge: load, buy, mouse scratch, collect $2, reload and
+restore the wallet/completion. No browser errors or failed asset responses.
+Evidence: web-check/verification.json, browser-console.txt and screenshots.
+Unity log: ../ScritchyScratchyRebuild2/Logs/web-build.log (succeeded).
+
+WORKING NATIVE BUILDS
+../ScritchyScratchyRebuild2/Builds/ScritchyRecreation-Windows.zip
+Extract the complete ZIP and run ScritchyRecreation.exe.
+Original selected artwork, pixel font, intro/loop and gameplay effects are
+integrated. This is a playable reconstruction milestone, not the full game.
+The localhost:8765 page plays this reconstruction and links native downloads.
+
+VERIFIED THROUGH THE REAL WINDOWS UI
+Buy, scratch, collect, unlock Quick Cash, reject a full desk without charging,
+save partial scratches, restart, restore pending tickets and collect rewards.
+Settings opens, music volume persists, gadgets opens, unaffordable upgrades
+do not charge. Reports: player-check/progress-verification.json and
+player-check/settings-verification.json. Screenshots and build logs retained.
+GameState purchase/save/cashout invariants also passed in the Unity build.
+
+ANDROID
+Build attempt 2 SUCCEEDED; see ../ScritchyScratchyRebuild2/Logs/android-build-2.log.
+Built APK: Builds/ScritchyRecreation.apk within Unity project (35,084,461 bytes).
+Package and apksigner verification PASSED. BlueStacks installation and runtime
+verification PASSED: buy Day Job, scratch with touch swipes and collect $2,
+ending with coins=2, pending=0, completed=1. See android-check/verification.json,
+player-logcat.txt and screenshots. Startup was slow under this emulator and
+host load; performance and broader Android gameplay remain to be measured.
+The APK is installed alongside the original. The test emulator was stopped
+to free memory for the web build. Both APK and Windows ZIP are downloadable
+from the web demo's footer while its local server runs.
+A separate ADB server port 5038
+avoids BlueStacks' own server on 5037 resetting the test connection.
+Portable SDK/JDK/CMake: toolchain/android (bootstrap_android.py restores it).
+External NDK r27c currently configured in Unity preferences:
+C:\Users\shind\Downloads\com.JindoBlu.OfflineGames\analysis-input\tools\unity-android-build\NDK
+On another PC install NDK r27c and configure its path. Module downloads and
+checksums are in unity-release.json; bootstrap_android.py accepts
+--module android-ndk-r27c. Package local.reconstruction.scritchy is separate
+from the original com.fundaygames.scritchyscratchy.
+
+REMAINING
+Recover original TicketData and UpgradeData, replace provisional
+prices/payouts/unlocks, and implement the
+missing challenges, loans, endings, cosmetics, perks, night market and gadgets.
+Current 12 card definitions and four generic upgrades are provisional.
+The WebGL build is playable; original-game fidelity work remains incomplete.
+
+TRANSFER
+Keep Assets with .meta files, Packages, ProjectSettings, original APK and
+rea-analysis including exported-assets/recovered-data. Unused copied Unity
+art was moved to unreferenced-unity-assets to reduce import time, not deleted.
+Web progress is stored in the browser on the current PC and does not move
+with the workspace. No need to transfer Library/Temp/obj. PlayerPrefs, servers and REA
+in-memory sessions do not transfer. See ../TRANSFER_TO_ANOTHER_PC.txt.

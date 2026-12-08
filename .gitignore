@@ -1,0 +1,40 @@
+# --- Original game APK and build outputs (too large for GitHub; keep locally) ---
+*.apk
+*.zip
+ScritchyScratchyRebuild2/Builds/
+
+# --- Abandoned prototype projects ---
+/recreation/
+/godot-recreation/
+/my project/
+/My project (1)/
+/ScritchyScratchyRebuild/
+/ScritchyScratchyRebuild1/
+
+# --- Logs ---
+/*.log
+*.log
+
+# --- Unity generated folders (Unity regenerates these) ---
+ScritchyScratchyRebuild2/Library/
+ScritchyScratchyRebuild2/Temp/
+ScritchyScratchyRebuild2/Logs/
+ScritchyScratchyRebuild2/UserSettings/
+ScritchyScratchyRebuild2/obj/
+ScritchyScratchyRebuild2/.utmp/
+*.csproj
+*.sln
+
+# --- rea-analysis: toolchain (rerun bootstrap_android.py) ---
+rea-analysis/toolchain/
+__pycache__/
+
+# --- rea-analysis: raw data extracted from the APK (regenerate with the scripts) ---
+rea-analysis/unity-data/
+rea-analysis/unreferenced-unity-assets/
+rea-analysis/unreferenced-unity-assets.meta
+rea-analysis/exported-assets/*
+!rea-analysis/exported-assets/asset-manifest.csv
+rea-analysis/recovered-data/*.wav
+rea-analysis/libil2cpp.so
+rea-analysis/global-metadata.dat

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Scritchy Recreation - Web Demo</title>
+  <link rel="icon" href="logo.png" type="image/png">
+  <style>
+    @font-face{font-family:Pixel;src:url('pixel-font.ttf');font-display:swap}
+    *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#17171f;color:#f5ecdc;font-family:system-ui,sans-serif}
+    body{min-height:100dvh;display:flex;flex-direction:column}
+    header,footer{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 20px;flex-wrap:wrap}
+    header{border-bottom:1px solid #3a3945}h1{font:22px Pixel,monospace;margin:0;font-weight:normal}
+    button,a{font:inherit}button{border:1px solid #6596a5;background:#36687a;color:#fff;padding:9px 16px;border-radius:3px;cursor:pointer}
+    button:hover{background:#447e92}button:disabled{opacity:.5;cursor:default}button:focus-visible,a:focus-visible{outline:3px solid #f6c558;outline-offset:3px}
+    main{flex:1;display:grid;place-items:center;padding:12px}
+    #stage{width:min(100%,calc((100dvh - 150px)*16/9));aspect-ratio:16/9;position:relative;background:#22222b;box-shadow:0 8px 35px #0006}
+    canvas{display:block;width:100%;height:100%;touch-action:none;outline:none}
+    #gate{position:absolute;inset:0;display:grid;place-items:center;background:#22222b}
+    #gate[hidden]{display:none}.card{text-align:center;padding:24px;max-width:560px}.logo{width:min(300px,65vw);image-rendering:pixelated}
+    .card p{color:#c6c4ce;line-height:1.5;margin:20px 0}#start{font:27px Pixel,monospace;padding:14px 28px}
+    progress{width:min(320px,70vw);height:12px;accent-color:#e8b34c}#status{min-height:24px;font-size:14px}
+    #error{color:#ffb4a6;white-space:pre-wrap;max-height:150px;overflow:auto;font-size:13px}
+    footer{font-size:12px;color:#aaa7b4;border-top:1px solid #3a3945}footer a{color:#d8d1bc;margin-left:14px}
+    @media(max-width:600px){header,footer{padding:10px 12px}h1{font-size:18px}main{padding:0}#stage{width:100%}.card{padding:12px}.card p{margin:10px 0}.logo{width:200px}}
+  </style>
+</head>
+<body>
+  <header><h1>Scritchy Recreation <span style="color:#cbb56e">/ Web Demo</span></h1><button id="fullscreen" disabled>Fullscreen</button></header>
+  <main><div id="stage">
+    <canvas id="unity-canvas" width="1280" height="720" tabindex="0" aria-label="Scritchy Recreation game"></canvas>
+    <div id="gate"><div class="card">
+      <img class="logo" src="logo.png" alt="Scritchy Scratchy">
+      <p>Buy a Day Job, drag across the plate, and collect your reward.</p>
+      <button id="start">Play web demo</button>
+      <p id="status" role="status">Music starts after you interact with the game.</p>
+      <progress id="progress" max="1" value="0" hidden aria-label="Loading game"></progress>
+      <p id="error" role="alert" hidden></p>
+    </div></div>
+  </div></main>
+  <footer><span>Partial recreation. Use Save &amp; Menu to save your progress in this browser.</span><span><a href="downloads/ScritchyRecreation-Windows.zip" download>Windows</a><a href="downloads/ScritchyRecreation.apk" download>Android APK</a></span></footer>
+  <script>
+    const canvas=document.getElementById('unity-canvas'),start=document.getElementById('start');
+    const status=document.getElementById('status'),progress=document.getElementById('progress'),error=document.getElementById('error');
+    let game,failed=false;
+    function fail(message){failed=true;error.hidden=false;error.textContent=String(message);status.textContent='The game could not start.';progress.hidden=true;start.disabled=false;start.textContent='Reload demo';console.error(message);}
+    start.addEventListener('click',async()=>{
+      if(failed){location.reload();return;}
+      start.disabled=true;error.hidden=true;progress.hidden=false;progress.value=0;status.textContent='Loading the game...';
+      try{
+        const response=await fetch('web-build.json',{cache:'no-store'});
+        if(!response.ok)throw new Error('The web build is unavailable. Please try again shortly.');
+        const {loaderUrl,...config}=await response.json();
+        await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=loaderUrl;script.onload=resolve;script.onerror=()=>reject(new Error('Unable to load the game files.'));document.head.append(script);});
+        config.devicePixelRatio=1;config.autoSyncPersistentDataPath=true;
+        config.showBanner=(message,type)=>{if(type==='error')fail(message);else console.warn(message);};
+        game=await createUnityInstance(canvas,config,value=>{progress.value=value;status.textContent='Loading the game... '+Math.round(value*100)+'%';});
+        window.scritchyGame=game;document.getElementById('gate').hidden=true;document.getElementById('fullscreen').disabled=false;canvas.focus();
+        window.dispatchEvent(new Event('scritchy-ready'));
+      }catch(problem){fail(problem.message||problem);}
+    });
+    document.getElementById('fullscreen').addEventListener('click',()=>{if(game)game.SetFullscreen(1);});
+  </script>
+</body>
+</html>

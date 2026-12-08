@@ -1,0 +1,23 @@
+--------- beginning of main
+--------- beginning of system
+I/Unity   ( 5179): RECREATION_SAVED coins=1 pending=0 completed=0
+I/Unity   ( 5179): RECREATION_SAVED coins=0 pending=1 completed=0
+I/Unity   ( 5179): RECREATION_SAVED coins=0 pending=1 completed=0
+I/Unity   ( 5179): RECREATION_SAVED coins=0 pending=1 completed=0
+I/Unity   ( 5179): RECREATION_SAVED coins=0 pending=1 completed=0
+I/Unity   ( 5179): RECREATION_SAVED coins=0 pending=1 completed=0
+I/Unity   ( 5179): RECREATION_SAVED coins=0 pending=1 completed=0
+I/Unity   ( 5179): RECREATION_SAVED coins=0 pending=1 completed=0
+I/Unity   ( 5179): RECREATION_SAVED coins=0 pending=1 completed=0
+I/Unity   ( 5179): RECREATION_SAVED coins=0 pending=1 completed=0
+I/Unity   ( 5179): RECREATION_SAVED coins=0 pending=1 completed=0
+I/Unity   ( 5179): RECREATION_SAVED coins=0 pending=1 completed=0
+I/Unity   ( 5179): RECREATION_SAVED coins=0 pending=1 completed=0
+I/Unity   ( 5179): RECREATION_SAVED coins=0 pending=1 completed=0
+I/Unity   ( 5179): RECREATION_SAVED coins=0 pending=1 completed=0
+I/Unity   ( 5179): RECREATION_SAVED coins=0 pending=1 completed=0
+I/Unity   ( 5179): RECREATION_SAVED coins=0 pending=1 completed=0
+I/Unity   ( 5179): RECREATION_SAVED coins=0 pending=1 completed=0
+I/Unity   ( 5179): RECREATION_SAVED coins=0 pending=1 completed=0
+I/Unity   ( 5179): RECREATION_SAVED coins=2 pending=0 completed=1
+I/Unity   ( 5179): RECREATION_SAVED coins=2 pending=0 completed=1

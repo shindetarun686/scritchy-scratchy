@@ -1,0 +1,79 @@
+{"metadata_index": 56611, "token": "0x60006df", "slot": 1758, "name": "PlayerWallet::ForceSubtract", "address": "0x221e1a8"}
+EXTENT 0x134 (next candidate pointer; not a proven complete function extent)
+0221e1a8  str      d8, [sp, #-0x30]!
+0221e1ac  stp      x30, x21, [sp, #0x10]
+0221e1b0  stp      x20, x19, [sp, #0x20]
+0221e1b4  fmov     d8, d0
+0221e1b8  adrp     x20, #0x4e3c000
+0221e1bc  adrp     x21, #0x4b5a000
+0221e1c0  ldrb     w8, [x20, #0xb11]
+0221e1c4  ldr      x21, [x21, #0x918]
+0221e1c8  mov      x19, x0
+0221e1cc  tbnz     w8, #0, #0x221e1e4
+0221e1d0  adrp     x0, #0x4b5a000
+0221e1d4  ldr      x0, [x0, #0x918]
+0221e1d8  bl       #0x20bca2c ; 
+0221e1dc  mov      w8, #1
+0221e1e0  strb     w8, [x20, #0xb11]
+0221e1e4  ldr      x0, [x21]
+0221e1e8  ldr      w8, [x0, #0xe4]
+0221e1ec  cbnz     w8, #0x221e1f4
+0221e1f0  bl       #0x20bcba8 ; 
+0221e1f4  bl       #0x221d4c0 ; SaveData::get_Current
+0221e1f8  cbz      x0, #0x221e2d8
+0221e1fc  ldr      x0, [x0, #0x38]
+0221e200  cbz      x0, #0x221e2d8
+0221e204  fneg     d0, d8
+0221e208  mov      x1, xzr
+0221e20c  bl       #0x2234ae0 ; PrestigeLayerOneData::AddMoney
+0221e210  mov      x0, x19
+0221e214  bl       #0x221de24 ; PlayerWallet::UpdateMoneyLabel
+0221e218  ldr      x0, [x19, #0x20]
+0221e21c  cbz      x0, #0x221e2d8
+0221e220  mov      x1, xzr
+0221e224  bl       #0x45a29fc ; 
+0221e228  mov      w1, #1
+0221e22c  mov      x2, xzr
+0221e230  bl       #0x2295a8c ; 
+0221e234  ldr      x0, [x19, #0x20]
+0221e238  cbz      x0, #0x221e2d8
+0221e23c  mov      x1, xzr
+0221e240  bl       #0x45a29fc ; 
+0221e244  adrp     x21, #0x4e3c000
+0221e248  mov      x20, x0
+0221e24c  ldrb     w8, [x21, #0x82f]
+0221e250  cbnz     w8, #0x221e268
+0221e254  adrp     x0, #0x4b5b000
+0221e258  ldr      x0, [x0, #0x4e8]
+0221e25c  bl       #0x20bca2c ; 
+0221e260  mov      w8, #1
+0221e264  strb     w8, [x21, #0x82f]
+0221e268  adrp     x8, #0x4b5b000
+0221e26c  mov      x0, x20
+0221e270  mov      x2, xzr
+0221e274  ldr      x8, [x8, #0x4e8]
+0221e278  ldp      s2, s3, [x19, #0x30]
+0221e27c  ldr      w1, [x19, #0x38]
+0221e280  ldr      x8, [x8]
+0221e284  ldr      x8, [x8, #0xb8]
+0221e288  ldp      s0, s1, [x8, #0xc]
+0221e28c  ldr      s4, [x8, #0x14]
+0221e290  fmul     s0, s0, s2
+0221e294  fmul     s1, s1, s2
+0221e298  fmul     s2, s4, s2
+0221e29c  fmov     s4, #1.00000000
+0221e2a0  bl       #0x2291cb4 ; 
+0221e2a4  ldr      x8, [x19, #0x40]
+0221e2a8  cbz      x8, #0x221e2c8
+0221e2ac  ldp      x20, x19, [sp, #0x20]
+0221e2b0  ldr      x0, [x8, #0x40]
+0221e2b4  ldp      x30, x21, [sp, #0x10]
+0221e2b8  ldr      x1, [x8, #0x28]
+0221e2bc  ldr      x2, [x8, #0x18]
+0221e2c0  ldr      d8, [sp], #0x30
+0221e2c4  br       x2
+0221e2c8  ldp      x20, x19, [sp, #0x20]
+0221e2cc  ldp      x30, x21, [sp, #0x10]
+0221e2d0  ldr      d8, [sp], #0x30
+0221e2d4  ret      
+0221e2d8  bl       #0x20bccd4 ; 

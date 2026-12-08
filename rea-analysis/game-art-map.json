@@ -1,0 +1,152 @@
+[
+  {
+    "key": "logo",
+    "index": 39103,
+    "source": "sharedassets0.assets",
+    "file": "39103_Sprite_39103.png"
+  },
+  {
+    "key": "desk",
+    "index": 39091,
+    "source": "sharedassets0.assets",
+    "file": "39091_Sprite_39091.png"
+  },
+  {
+    "key": "glow",
+    "index": 39100,
+    "source": "sharedassets0.assets",
+    "file": "39100_Sprite_39100.png"
+  },
+  {
+    "key": "discord",
+    "index": 39088,
+    "source": "sharedassets0.assets",
+    "file": "39088_Sprite_39088.png"
+  },
+  {
+    "key": "phone-base",
+    "index": 39429,
+    "source": "sharedassets1.assets",
+    "file": "39429_Sprite_39429.png"
+  },
+  {
+    "key": "phone-top",
+    "index": 39484,
+    "source": "sharedassets1.assets",
+    "file": "39484_Sprite_39484.png"
+  },
+  {
+    "key": "phone-dial",
+    "index": 39458,
+    "source": "sharedassets1.assets",
+    "file": "39458_Sprite_39458.png"
+  },
+  {
+    "key": "gear",
+    "index": 39457,
+    "source": "sharedassets1.assets",
+    "file": "39457_Sprite_39457.png"
+  },
+  {
+    "key": "coin",
+    "index": 39388,
+    "source": "sharedassets1.assets",
+    "file": "39388_Sprite_39388.png"
+  },
+  {
+    "key": "plate",
+    "index": 13738,
+    "source": "8d43acfdce9c3f34b8052a832be42596",
+    "file": "13738_Sprite_13738.png"
+  },
+  {
+    "key": "sponge",
+    "index": 8646,
+    "source": "69a0897025c5d824e9df152773d44d7c",
+    "file": "08646_Sprite_8646.png"
+  },
+  {
+    "key": "dayjob",
+    "index": 774,
+    "source": "0bf3b13870a358941b97d113a3f8e159",
+    "file": "00774_Sprite_774.png"
+  },
+  {
+    "key": "quickcash",
+    "index": 39337,
+    "source": "sharedassets1.assets",
+    "file": "39337_Sprite_39337.png"
+  },
+  {
+    "key": "mini",
+    "index": 39514,
+    "source": "sharedassets1.assets",
+    "file": "39514_Sprite_39514.png"
+  },
+  {
+    "key": "apple",
+    "index": 39544,
+    "source": "sharedassets1.assets",
+    "file": "39544_Sprite_39544.png"
+  },
+  {
+    "key": "twowin",
+    "index": 39359,
+    "source": "sharedassets1.assets",
+    "file": "39359_Sprite_39359.png"
+  },
+  {
+    "key": "snake",
+    "index": 39468,
+    "source": "sharedassets1.assets",
+    "file": "39468_Sprite_39468.png"
+  },
+  {
+    "key": "ticket",
+    "index": 10875,
+    "source": "76683301ec9c2b94893f9d1b38f7ce00",
+    "file": "10875_Sprite_10875.png"
+  },
+  {
+    "key": "halloween",
+    "index": 758,
+    "source": "0a67c7738de701e41b0d735f626f6e8b",
+    "file": "00758_Sprite_758.png"
+  },
+  {
+    "key": "bank",
+    "index": 15871,
+    "source": "9dc5aec694d188444ac78fce73f2ff19",
+    "file": "15871_Sprite_15871.png"
+  },
+  {
+    "key": "turtle",
+    "index": 39439,
+    "source": "sharedassets1.assets",
+    "file": "39439_Sprite_39439.png"
+  },
+  {
+    "key": "bomb",
+    "index": 39453,
+    "source": "sharedassets1.assets",
+    "file": "39453_Sprite_39453.png"
+  },
+  {
+    "key": "final",
+    "index": 13052,
+    "source": "897afcb9ea11f82429d1a04cd964504c",
+    "file": "13052_Sprite_13052.png"
+  },
+  {
+    "key": "bot",
+    "index": 15142,
+    "source": "97d1fceb4a6babf4c8d634dd3891e59f",
+    "file": "15142_Sprite_15142.png"
+  },
+  {
+    "key": "clover",
+    "index": 5116,
+    "source": "497aea934d438490e8bbd553cf81a620",
+    "file": "05116_Sprite_5116.png"
+  }
+]

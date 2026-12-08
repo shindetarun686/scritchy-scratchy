@@ -1,0 +1,41 @@
+{
+  "apk_sha256": "b4faa79f03c3b856aa736a430dd19f53608c768e2e862d6b8cde1e830c73cdb8",
+  "scope": "Serialized data from supplied APK; importing data does not establish native formula parity.",
+  "files": [
+    {
+      "name": "TicketData",
+      "source": "rea-analysis\\rules-recovery\\text-assets\\sharedassets2.assets.split0__17__TicketData.json",
+      "source_sha256": "2167e89f161bb196a03fe34bd560dd7f63f93213d8cb2f517cb83a9557fa2172",
+      "imported_sha256": "f6eeb34b85b11a3b3095901d1748ae4fea8306d18eb62de4242d070d3956be37",
+      "count": 50
+    },
+    {
+      "name": "SymbolData",
+      "source": "rea-analysis\\rules-recovery\\text-assets\\sharedassets2.assets.split0__18__SymbolData.json",
+      "source_sha256": "d9af16a81f5c083cf341f6190a05d1646318740d5cb4356de1fdcd043a9c586f",
+      "imported_sha256": "a0fb3ffe98647096fd135d3000221328a003a60e2899f9cbf8fe9e969c51e9cb",
+      "count": 170
+    },
+    {
+      "name": "UpgradeData",
+      "source": "rea-analysis\\rules-recovery\\text-assets\\sharedassets2.assets.split0__16__UpgradeData.json",
+      "source_sha256": "4be0ffe48f5f34915d6fe5838e08d2597f18623a98397271d5713839be983a4a",
+      "imported_sha256": "61c10fcbe223cd92b6026ebd8fa7086cd86d16edef310b0ee1d7c1b2e850c5ff",
+      "count": 43
+    },
+    {
+      "name": "ProgressionGoalData",
+      "source": "rea-analysis\\rules-recovery\\text-assets\\sharedassets2.assets.split0__13__ProgressionGoalData.json",
+      "source_sha256": "26aeb1d3ff144bf2400d5ff51b5766151c90afcaedecadb2f02ef29356330dcb",
+      "imported_sha256": "917a2627f85300b2eba88c95e1053dc1bd5aaf14962a376d9ae0cd1fc701dbd9",
+      "count": 33
+    },
+    {
+      "name": "NoLuckSymbolChanceData",
+      "source": "rea-analysis\\rules-recovery\\text-assets\\sharedassets2.assets.split0__23__NoLuckSymbolChanceData.json",
+      "source_sha256": "9e0b78f4ccd8b42bacc81ac6b924ca7c5108ae9f0a427e8f7e02a5895101d51c",
+      "imported_sha256": "5f8a8e05d4a7a59b515f663b32401b459c556a65bffbe0e593776e747d4e6e5e",
+      "count": 19
+    }
+  ]
+}

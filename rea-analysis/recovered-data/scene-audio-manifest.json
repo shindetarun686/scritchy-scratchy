@@ -1,0 +1,156 @@
+[
+  {
+    "name": "holdButton",
+    "type": "AudioClip",
+    "path": "scene-audio-78-holdButton.wav",
+    "source": "sharedassets0.assets.split0",
+    "id": 78
+  },
+  {
+    "name": "bubblePop",
+    "type": "AudioClip",
+    "path": "scene-audio-79-bubblePop.wav",
+    "source": "sharedassets0.assets.split0",
+    "id": 79
+  },
+  {
+    "name": "LiberationSans",
+    "type": "Font",
+    "path": "LiberationSans.ttf",
+    "source": "sharedassets0.assets.split0",
+    "id": 81
+  },
+  {
+    "name": "Beach Ambience Loop",
+    "type": "AudioClip",
+    "path": "scene-audio-157-Beach Ambience Loop.wav",
+    "source": "sharedassets1.assets.split0",
+    "id": 157
+  },
+  {
+    "name": "Prestige Loop",
+    "type": "AudioClip",
+    "path": "scene-audio-26-Prestige Loop.wav",
+    "source": "sharedassets2.assets.split0",
+    "id": 26
+  },
+  {
+    "name": "Ending Loop",
+    "type": "AudioClip",
+    "path": "scene-audio-27-Ending Loop.wav",
+    "source": "sharedassets2.assets.split0",
+    "id": 27
+  },
+  {
+    "name": "Prestige Intro",
+    "type": "AudioClip",
+    "path": "scene-audio-28-Prestige Intro.wav",
+    "source": "sharedassets2.assets.split0",
+    "id": 28
+  },
+  {
+    "name": "Ending Intro",
+    "type": "AudioClip",
+    "path": "scene-audio-29-Ending Intro.wav",
+    "source": "sharedassets2.assets.split0",
+    "id": 29
+  },
+  {
+    "name": "Catalog 2 Loop",
+    "type": "AudioClip",
+    "path": "scene-audio-30-Catalog 2 Loop.wav",
+    "source": "sharedassets2.assets.split0",
+    "id": 30
+  },
+  {
+    "name": "Catalog 4 Loop",
+    "type": "AudioClip",
+    "path": "scene-audio-31-Catalog 4 Loop.wav",
+    "source": "sharedassets2.assets.split0",
+    "id": 31
+  },
+  {
+    "name": "Winner Loop",
+    "type": "AudioClip",
+    "path": "scene-audio-32-Winner Loop.wav",
+    "source": "sharedassets2.assets.split0",
+    "id": 32
+  },
+  {
+    "name": "Final Chance Loop",
+    "type": "AudioClip",
+    "path": "scene-audio-33-Final Chance Loop.wav",
+    "source": "sharedassets2.assets.split0",
+    "id": 33
+  },
+  {
+    "name": "Day Job Loop",
+    "type": "AudioClip",
+    "path": "scene-audio-34-Day Job Loop.wav",
+    "source": "sharedassets2.assets.split0",
+    "id": 34
+  },
+  {
+    "name": "Winner Intro",
+    "type": "AudioClip",
+    "path": "scene-audio-35-Winner Intro.wav",
+    "source": "sharedassets2.assets.split0",
+    "id": 35
+  },
+  {
+    "name": "Catalog 3 Intro",
+    "type": "AudioClip",
+    "path": "scene-audio-36-Catalog 3 Intro.wav",
+    "source": "sharedassets2.assets.split0",
+    "id": 36
+  },
+  {
+    "name": "Day Job Intro",
+    "type": "AudioClip",
+    "path": "scene-audio-37-Day Job Intro.wav",
+    "source": "sharedassets2.assets.split0",
+    "id": 37
+  },
+  {
+    "name": "Final Chance Intro",
+    "type": "AudioClip",
+    "path": "scene-audio-38-Final Chance Intro.wav",
+    "source": "sharedassets2.assets.split0",
+    "id": 38
+  },
+  {
+    "name": "Catalog 3 Loop",
+    "type": "AudioClip",
+    "path": "scene-audio-39-Catalog 3 Loop.wav",
+    "source": "sharedassets2.assets.split0",
+    "id": 39
+  },
+  {
+    "name": "Catalog 1 Loop",
+    "type": "AudioClip",
+    "path": "scene-audio-40-Catalog 1 Loop.wav",
+    "source": "sharedassets2.assets.split0",
+    "id": 40
+  },
+  {
+    "name": "Catalog 1 Intro",
+    "type": "AudioClip",
+    "path": "scene-audio-41-Catalog 1 Intro.wav",
+    "source": "sharedassets2.assets.split0",
+    "id": 41
+  },
+  {
+    "name": "Catalog 4 Intro",
+    "type": "AudioClip",
+    "path": "scene-audio-42-Catalog 4 Intro.wav",
+    "source": "sharedassets2.assets.split0",
+    "id": 42
+  },
+  {
+    "name": "Catalog 2 Intro",
+    "type": "AudioClip",
+    "path": "scene-audio-43-Catalog 2 Intro.wav",
+    "source": "sharedassets2.assets.split0",
+    "id": 43
+  }
+]

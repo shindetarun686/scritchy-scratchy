@@ -1,0 +1,4434 @@
+[
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 6320,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1116976,
+    "byte_size": 192,
+    "raw_sha256": "ae8bf99931a5c36939ff0056a7861d0e707ed4a1deb138200e80c825737e9cdf",
+    "class_name": "TicketShop",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 604
+    },
+    "script_metadata": {
+      "m_Name": "TicketShop",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 32,
+        "bytes[1]": 55,
+        "bytes[2]": 119,
+        "bytes[3]": 106,
+        "bytes[4]": 43,
+        "bytes[5]": 21,
+        "bytes[6]": 89,
+        "bytes[7]": 247,
+        "bytes[8]": 181,
+        "bytes[9]": 206,
+        "bytes[10]": 35,
+        "bytes[11]": 102,
+        "bytes[12]": 48,
+        "bytes[13]": 227,
+        "bytes[14]": 237,
+        "bytes[15]": 67
+      },
+      "m_ClassName": "TicketShop",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1882
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 604
+      },
+      "m_Name": "",
+      "shopPanelPrefab": {
+        "m_FileID": 2,
+        "m_PathID": 683
+      },
+      "shopPanelParent": {
+        "m_FileID": 0,
+        "m_PathID": 4322
+      },
+      "shopScrollRect": {
+        "m_FileID": 0,
+        "m_PathID": 9112
+      },
+      "comingSoonPanelPrefab": {
+        "m_FileID": 2,
+        "m_PathID": 747
+      },
+      "comingSoonCount": 5,
+      "catalogs": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 4958
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 4038
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 5227
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 5750
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 4349
+        }
+      ],
+      "notAvailableCatalogs": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 4231
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 4685
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 5434
+        }
+      ],
+      "shopPanelList": []
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 6474,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1137136,
+    "byte_size": 100,
+    "raw_sha256": "791b365ece3c42b0bb7e1f5822faf98a80c9992b1e2086fc3618aa48a165659e",
+    "class_name": "Phone",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 2918
+    },
+    "script_metadata": {
+      "m_Name": "Phone",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 218,
+        "bytes[1]": 32,
+        "bytes[2]": 49,
+        "bytes[3]": 144,
+        "bytes[4]": 90,
+        "bytes[5]": 218,
+        "bytes[6]": 206,
+        "bytes[7]": 133,
+        "bytes[8]": 129,
+        "bytes[9]": 185,
+        "bytes[10]": 83,
+        "bytes[11]": 152,
+        "bytes[12]": 102,
+        "bytes[13]": 109,
+        "bytes[14]": 113,
+        "bytes[15]": 17
+      },
+      "m_ClassName": "Phone",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1236
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 2918
+      },
+      "m_Name": "",
+      "phone": {
+        "m_FileID": 0,
+        "m_PathID": 2146
+      },
+      "boxCollider2D": {
+        "m_FileID": 0,
+        "m_PathID": 2158
+      },
+      "ringingSoundSource": {
+        "m_FileID": 0,
+        "m_PathID": 2182
+      },
+      "ringDuration": 0.8999999761581421,
+      "pauseDuration": 2.0,
+      "volumeFadeDuration": 0.25,
+      "liftHeight": 0.15000000596046448,
+      "liftUpTime": 0.10000000149011612,
+      "fallDownTime": 0.10000000149011612,
+      "shakeAngle": 8.0,
+      "shakeDuration": 0.05000000074505806
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 6511,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1142208,
+    "byte_size": 156,
+    "raw_sha256": "34e18f0c1d5e6dc7411aab24c60d0fd65e8c119b48024c158a2cdd7074194d6c",
+    "class_name": "LoanGroup",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 3381
+    },
+    "script_metadata": {
+      "m_Name": "LoanGroup",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 128,
+        "bytes[1]": 12,
+        "bytes[2]": 243,
+        "bytes[3]": 137,
+        "bytes[4]": 83,
+        "bytes[5]": 195,
+        "bytes[6]": 37,
+        "bytes[7]": 124,
+        "bytes[8]": 199,
+        "bytes[9]": 118,
+        "bytes[10]": 240,
+        "bytes[11]": 190,
+        "bytes[12]": 62,
+        "bytes[13]": 153,
+        "bytes[14]": 172,
+        "bytes[15]": 166
+      },
+      "m_ClassName": "LoanGroup",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1763
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 3381
+      },
+      "m_Name": "",
+      "loanNumLabel": {
+        "m_FileID": 0,
+        "m_PathID": 5795
+      },
+      "amountLabel": {
+        "m_FileID": 0,
+        "m_PathID": 5921
+      },
+      "descriptionLabel": {
+        "m_FileID": 0,
+        "m_PathID": 5818
+      },
+      "loanNumString": {
+        "m_TableReference": {
+          "m_TableCollectionName": "GUID:8f4d7235ab4f5644981ae2170cfd4813"
+        },
+        "m_TableEntryReference": {
+          "m_KeyId": 23972919087374336,
+          "m_Key": ""
+        },
+        "m_FallbackState": 0,
+        "m_WaitForCompletion": 0,
+        "m_LocalVariables": []
+      },
+      "payOffButton": {
+        "m_FileID": 0,
+        "m_PathID": 8497
+      },
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 6548,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1146336,
+    "byte_size": 144,
+    "raw_sha256": "f1bb93cb031c25c9af2e52d27c4f2172af1bbf92860fcf80eb0f051220221d48",
+    "class_name": "SymbolSlot",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 410
+    },
+    "script_metadata": {
+      "m_Name": "SymbolSlot",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 31,
+        "bytes[1]": 148,
+        "bytes[2]": 251,
+        "bytes[3]": 238,
+        "bytes[4]": 208,
+        "bytes[5]": 159,
+        "bytes[6]": 253,
+        "bytes[7]": 129,
+        "bytes[8]": 232,
+        "bytes[9]": 214,
+        "bytes[10]": 5,
+        "bytes[11]": 184,
+        "bytes[12]": 193,
+        "bytes[13]": 223,
+        "bytes[14]": 164,
+        "bytes[15]": 38
+      },
+      "m_ClassName": "SymbolSlot",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 778
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 410
+      },
+      "m_Name": "",
+      "slotType": 0,
+      "icon": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "coating": {
+        "m_FileID": 0,
+        "m_PathID": 2258
+      },
+      "highlight": {
+        "m_FileID": 0,
+        "m_PathID": 2263
+      },
+      "particleSkipCount": 0,
+      "interpolatedBrushSteps": 30,
+      "stampSpacing": 2.0,
+      "useCustomBrush": 0,
+      "customBrush": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "clickAndHoldModeRadiusMult": 1.0,
+      "clickAndHoldModeHorizontalSpeedMult": 0.6000000238418579,
+      "clickAndHoldModeVerticalSpeedMult": 0.30000001192092896,
+      "scratchMaterial": {
+        "m_FileID": 19,
+        "m_PathID": 1
+      },
+      "highlightDuration": 0.6000000238418579,
+      "showHighlightFlash": 1,
+      "customScratchRatio": 0.8999999761581421,
+      "clearPixelsOutsideScreen": 0,
+      "useVisibleScratchRatio": 0
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 6575,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1149552,
+    "byte_size": 36,
+    "raw_sha256": "29d5576a249ac04d9b6140662ab06ff3fef618e9aa905183b4b843fab6e909d3",
+    "class_name": "PlayerScratchTool",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 279
+    },
+    "script_metadata": {
+      "m_Name": "PlayerScratchTool",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 73,
+        "bytes[1]": 171,
+        "bytes[2]": 5,
+        "bytes[3]": 157,
+        "bytes[4]": 165,
+        "bytes[5]": 241,
+        "bytes[6]": 157,
+        "bytes[7]": 193,
+        "bytes[8]": 86,
+        "bytes[9]": 201,
+        "bytes[10]": 236,
+        "bytes[11]": 179,
+        "bytes[12]": 117,
+        "bytes[13]": 93,
+        "bytes[14]": 75,
+        "bytes[15]": 204
+      },
+      "m_ClassName": "PlayerScratchTool",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1619
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 279
+      },
+      "m_Name": "",
+      "SizeReduction": 0
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 6594,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1152208,
+    "byte_size": 144,
+    "raw_sha256": "e2396e807395fc6f8ff1953a1a5945230518d7089b12f1e622c25de46bdda563",
+    "class_name": "SymbolSlot",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 410
+    },
+    "script_metadata": {
+      "m_Name": "SymbolSlot",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 31,
+        "bytes[1]": 148,
+        "bytes[2]": 251,
+        "bytes[3]": 238,
+        "bytes[4]": 208,
+        "bytes[5]": 159,
+        "bytes[6]": 253,
+        "bytes[7]": 129,
+        "bytes[8]": 232,
+        "bytes[9]": 214,
+        "bytes[10]": 5,
+        "bytes[11]": 184,
+        "bytes[12]": 193,
+        "bytes[13]": 223,
+        "bytes[14]": 164,
+        "bytes[15]": 38
+      },
+      "m_ClassName": "SymbolSlot",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 808
+      },
+      "m_Enabled": 0,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 410
+      },
+      "m_Name": "",
+      "slotType": 0,
+      "icon": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "coating": {
+        "m_FileID": 0,
+        "m_PathID": 2257
+      },
+      "highlight": {
+        "m_FileID": 0,
+        "m_PathID": 2264
+      },
+      "particleSkipCount": 12,
+      "interpolatedBrushSteps": 30,
+      "stampSpacing": 2.0,
+      "useCustomBrush": 0,
+      "customBrush": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "clickAndHoldModeRadiusMult": 1.0,
+      "clickAndHoldModeHorizontalSpeedMult": 0.6000000238418579,
+      "clickAndHoldModeVerticalSpeedMult": 0.30000001192092896,
+      "scratchMaterial": {
+        "m_FileID": 19,
+        "m_PathID": 1
+      },
+      "highlightDuration": 0.6000000238418579,
+      "showHighlightFlash": 1,
+      "customScratchRatio": 0.949999988079071,
+      "clearPixelsOutsideScreen": 1,
+      "useVisibleScratchRatio": 1
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 6768,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1173840,
+    "byte_size": 156,
+    "raw_sha256": "59951bf9e724990be92b436652aa82a2607c2dd90cd1487726870925453898af",
+    "class_name": "LoanGroup",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 3381
+    },
+    "script_metadata": {
+      "m_Name": "LoanGroup",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 128,
+        "bytes[1]": 12,
+        "bytes[2]": 243,
+        "bytes[3]": 137,
+        "bytes[4]": 83,
+        "bytes[5]": 195,
+        "bytes[6]": 37,
+        "bytes[7]": 124,
+        "bytes[8]": 199,
+        "bytes[9]": 118,
+        "bytes[10]": 240,
+        "bytes[11]": 190,
+        "bytes[12]": 62,
+        "bytes[13]": 153,
+        "bytes[14]": 172,
+        "bytes[15]": 166
+      },
+      "m_ClassName": "LoanGroup",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1717
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 3381
+      },
+      "m_Name": "",
+      "loanNumLabel": {
+        "m_FileID": 0,
+        "m_PathID": 5922
+      },
+      "amountLabel": {
+        "m_FileID": 0,
+        "m_PathID": 5794
+      },
+      "descriptionLabel": {
+        "m_FileID": 0,
+        "m_PathID": 5906
+      },
+      "loanNumString": {
+        "m_TableReference": {
+          "m_TableCollectionName": "GUID:8f4d7235ab4f5644981ae2170cfd4813"
+        },
+        "m_TableEntryReference": {
+          "m_KeyId": 23972919087374336,
+          "m_Key": ""
+        },
+        "m_FallbackState": 0,
+        "m_WaitForCompletion": 0,
+        "m_LocalVariables": []
+      },
+      "payOffButton": {
+        "m_FileID": 0,
+        "m_PathID": 9134
+      },
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 6872,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1186880,
+    "byte_size": 208,
+    "raw_sha256": "b8641bc65dc2afaffc9adf552809075afcc5823e34f4a664dfee4889199f45df",
+    "class_name": "NightMarket",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 1285
+    },
+    "script_metadata": {
+      "m_Name": "NightMarket",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 255,
+        "bytes[1]": 252,
+        "bytes[2]": 192,
+        "bytes[3]": 106,
+        "bytes[4]": 90,
+        "bytes[5]": 137,
+        "bytes[6]": 65,
+        "bytes[7]": 247,
+        "bytes[8]": 83,
+        "bytes[9]": 89,
+        "bytes[10]": 19,
+        "bytes[11]": 134,
+        "bytes[12]": 55,
+        "bytes[13]": 107,
+        "bytes[14]": 191,
+        "bytes[15]": 186
+      },
+      "m_ClassName": "NightMarket",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 176
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 1285
+      },
+      "m_Name": "",
+      "panel": {
+        "m_FileID": 0,
+        "m_PathID": 5049
+      },
+      "NightMarketPanelPrefab": {
+        "m_FileID": 2,
+        "m_PathID": 709
+      },
+      "NightMarketPanelParent": {
+        "m_FileID": 0,
+        "m_PathID": 5600
+      },
+      "blackscreen": {
+        "m_FileID": 0,
+        "m_PathID": 8453
+      },
+      "blackscreenAlpha": 0.8799999952316284,
+      "infoPanel": {
+        "m_FileID": 0,
+        "m_PathID": 6363
+      },
+      "notAvailableInDemoPanelCount": 15,
+      "backButton": {
+        "m_FileID": 0,
+        "m_PathID": 6555
+      },
+      "tokensLabel": {
+        "m_FileID": 0,
+        "m_PathID": 6266
+      },
+      "tokensGroup": {
+        "m_FileID": 0,
+        "m_PathID": 3899
+      },
+      "openPanelButton": {
+        "m_FileID": 0,
+        "m_PathID": 6727
+      },
+      "respecTokensButton": {
+        "m_FileID": 0,
+        "m_PathID": 7792
+      },
+      "scrollRect": {
+        "m_FileID": 0,
+        "m_PathID": 8840
+      },
+      "tokensBounceScale": 0.20000000298023224,
+      "tokensBounceDuration": 0.4000000059604645,
+      "outsideScreenPos": {
+        "m_FileID": 0,
+        "m_PathID": 5447
+      },
+      "flyInDuration": 0.5,
+      "flyInEase": 27,
+      "flyOutDuration": 0.30000001192092896,
+      "flyOutEase": 2
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 7122,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1218464,
+    "byte_size": 192,
+    "raw_sha256": "66a71376b525406e6cf254b4a86c74c29ffd033c6da56a803b830947cc51a743",
+    "class_name": "ChallengeManager",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 2893
+    },
+    "script_metadata": {
+      "m_Name": "ChallengeManager",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 180,
+        "bytes[1]": 205,
+        "bytes[2]": 186,
+        "bytes[3]": 4,
+        "bytes[4]": 2,
+        "bytes[5]": 201,
+        "bytes[6]": 140,
+        "bytes[7]": 36,
+        "bytes[8]": 75,
+        "bytes[9]": 45,
+        "bytes[10]": 47,
+        "bytes[11]": 93,
+        "bytes[12]": 253,
+        "bytes[13]": 250,
+        "bytes[14]": 162,
+        "bytes[15]": 254
+      },
+      "m_ClassName": "ChallengeManager",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 54
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 2893
+      },
+      "m_Name": "",
+      "questionMarkSymbol": {
+        "m_FileID": 29,
+        "m_PathID": 2
+      },
+      "activeChallengePanel": {
+        "m_FileID": 0,
+        "m_PathID": 7910
+      },
+      "abandonChallengeButton": {
+        "m_FileID": 0,
+        "m_PathID": 7196
+      },
+      "goalBarColor": {
+        "r": 0.7739999890327454,
+        "g": 0.5270000100135803,
+        "b": 0.12800000607967377,
+        "a": 1.0
+      },
+      "ticketsBarColor": {
+        "r": 0.800000011920929,
+        "g": 0.3319999873638153,
+        "b": 0.13199999928474426,
+        "a": 1.0
+      },
+      "ticketsBarSize": 1.0,
+      "challengeCompletedPopup": {
+        "m_FileID": 0,
+        "m_PathID": 8406
+      },
+      "challengeFailedPopup": {
+        "m_FileID": 0,
+        "m_PathID": 6686
+      },
+      "completedPopupDeathDelay": 1.5,
+      "completedPopupTimeMult": 1.75,
+      "finalPopupTimeMult": 2.5,
+      "goalBarLabelTextSpacing": 4.0,
+      "combiner": {
+        "mergeWhenCloserThan": 0.20000000298023224,
+        "slowWhenCloserThan": 0.4000000059604645,
+        "pullWhenCloserThan": 0.5,
+        "pullSpeed": 3.0,
+        "secondsBetweenMerges": 1.0,
+        "popSoundMinDelay": 0.10000000149011612
+      },
+      "floor": {
+        "m_FileID": 0,
+        "m_PathID": 2282
+      },
+      "floorChallengeSprite": {
+        "m_FileID": 2,
+        "m_PathID": 293
+      }
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 7171,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1224848,
+    "byte_size": 68,
+    "raw_sha256": "b26183c93a7c6b2dbd654a4a41974f95b952ffba31e5fdcc22547951556fd7ef",
+    "class_name": "OnboardingManager",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 1289
+    },
+    "script_metadata": {
+      "m_Name": "OnboardingManager",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 61,
+        "bytes[1]": 217,
+        "bytes[2]": 66,
+        "bytes[3]": 108,
+        "bytes[4]": 16,
+        "bytes[5]": 99,
+        "bytes[6]": 167,
+        "bytes[7]": 109,
+        "bytes[8]": 25,
+        "bytes[9]": 199,
+        "bytes[10]": 178,
+        "bytes[11]": 77,
+        "bytes[12]": 241,
+        "bytes[13]": 152,
+        "bytes[14]": 245,
+        "bytes[15]": 62
+      },
+      "m_ClassName": "OnboardingManager",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 757
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 1289
+      },
+      "m_Name": "",
+      "buyTicketHint": {
+        "m_FileID": 0,
+        "m_PathID": 7262
+      },
+      "openTicketHint": {
+        "m_FileID": 0,
+        "m_PathID": 7890
+      },
+      "scratchTicketHint": {
+        "m_FileID": 0,
+        "m_PathID": 8981
+      }
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 7315,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1244128,
+    "byte_size": 144,
+    "raw_sha256": "f277f866499efa1e0bd4b6a40aa7f0b8cfdb30734a564a26ff5f338661f2dde3",
+    "class_name": "SymbolSlot",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 410
+    },
+    "script_metadata": {
+      "m_Name": "SymbolSlot",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 31,
+        "bytes[1]": 148,
+        "bytes[2]": 251,
+        "bytes[3]": 238,
+        "bytes[4]": 208,
+        "bytes[5]": 159,
+        "bytes[6]": 253,
+        "bytes[7]": 129,
+        "bytes[8]": 232,
+        "bytes[9]": 214,
+        "bytes[10]": 5,
+        "bytes[11]": 184,
+        "bytes[12]": 193,
+        "bytes[13]": 223,
+        "bytes[14]": 164,
+        "bytes[15]": 38
+      },
+      "m_ClassName": "SymbolSlot",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 156
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 410
+      },
+      "m_Name": "",
+      "slotType": 0,
+      "icon": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "coating": {
+        "m_FileID": 0,
+        "m_PathID": 2270
+      },
+      "highlight": {
+        "m_FileID": 0,
+        "m_PathID": 2265
+      },
+      "particleSkipCount": 0,
+      "interpolatedBrushSteps": 30,
+      "stampSpacing": 2.0,
+      "useCustomBrush": 0,
+      "customBrush": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "clickAndHoldModeRadiusMult": 1.2000000476837158,
+      "clickAndHoldModeHorizontalSpeedMult": 0.6000000238418579,
+      "clickAndHoldModeVerticalSpeedMult": 0.30000001192092896,
+      "scratchMaterial": {
+        "m_FileID": 19,
+        "m_PathID": 1
+      },
+      "highlightDuration": 0.6000000238418579,
+      "showHighlightFlash": 1,
+      "customScratchRatio": 0.949999988079071,
+      "clearPixelsOutsideScreen": 1,
+      "useVisibleScratchRatio": 0
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 7475,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1263648,
+    "byte_size": 236,
+    "raw_sha256": "158eb665bbb04e4dcd7bad8372af014c848b6609f22e2cd4975fb45f625887a2",
+    "class_name": "LoanPanel",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 2553
+    },
+    "script_metadata": {
+      "m_Name": "LoanPanel",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 49,
+        "bytes[1]": 135,
+        "bytes[2]": 16,
+        "bytes[3]": 248,
+        "bytes[4]": 6,
+        "bytes[5]": 99,
+        "bytes[6]": 127,
+        "bytes[7]": 28,
+        "bytes[8]": 149,
+        "bytes[9]": 1,
+        "bytes[10]": 236,
+        "bytes[11]": 87,
+        "bytes[12]": 117,
+        "bytes[13]": 4,
+        "bytes[14]": 77,
+        "bytes[15]": 70
+      },
+      "m_ClassName": "LoanPanel",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 465
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 2553
+      },
+      "m_Name": "",
+      "panel": {
+        "m_FileID": 0,
+        "m_PathID": 4388
+      },
+      "loanGroups": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 6511
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 7677
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 6768
+        }
+      ],
+      "loanPanelButton": {
+        "m_FileID": 0,
+        "m_PathID": 8140
+      },
+      "backButton": {
+        "m_FileID": 0,
+        "m_PathID": 9037
+      },
+      "cantAffordTextColor": {
+        "r": 0.8588235378265381,
+        "g": 0.1764705926179886,
+        "b": 0.1764705926179886,
+        "a": 1.0
+      },
+      "blackscreen": {
+        "m_FileID": 0,
+        "m_PathID": 8943
+      },
+      "blackscreenAlpha": 0.8799999952316284,
+      "wrongDeliveryIcon": {
+        "m_FileID": 0,
+        "m_PathID": 8824
+      },
+      "wrongDeliveryPopup": {
+        "m_FileID": 2,
+        "m_PathID": 704
+      },
+      "wrongDeliveryColor": {
+        "r": 0.8588235378265381,
+        "g": 0.1764705926179886,
+        "b": 0.1764705926179886,
+        "a": 1.0
+      },
+      "wrongDeliveryFadeDelay": 1.399999976158142,
+      "iconBounceScale": 0.20000000298023224,
+      "iconBounceDuration": 0.4000000059604645,
+      "iconFadeDelay": 1.0,
+      "iconFadeDuration": 1.0,
+      "buttonBounceScale": 0.30000001192092896,
+      "buttonBounceDuration": 0.6000000238418579,
+      "outsideScreenPos": {
+        "m_FileID": 0,
+        "m_PathID": 5653
+      },
+      "flyInDuration": 0.5,
+      "flyInEase": 27,
+      "flyOutDuration": 0.30000001192092896,
+      "flyOutEase": 2
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 7600,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1279328,
+    "byte_size": 144,
+    "raw_sha256": "f924aeab2d105673cda155bd937017d552c7f6bf2e0ce1f3cfa5c54bb72aac89",
+    "class_name": "SymbolSlot",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 410
+    },
+    "script_metadata": {
+      "m_Name": "SymbolSlot",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 31,
+        "bytes[1]": 148,
+        "bytes[2]": 251,
+        "bytes[3]": 238,
+        "bytes[4]": 208,
+        "bytes[5]": 159,
+        "bytes[6]": 253,
+        "bytes[7]": 129,
+        "bytes[8]": 232,
+        "bytes[9]": 214,
+        "bytes[10]": 5,
+        "bytes[11]": 184,
+        "bytes[12]": 193,
+        "bytes[13]": 223,
+        "bytes[14]": 164,
+        "bytes[15]": 38
+      },
+      "m_ClassName": "SymbolSlot",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 111
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 410
+      },
+      "m_Name": "",
+      "slotType": 0,
+      "icon": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "coating": {
+        "m_FileID": 0,
+        "m_PathID": 2266
+      },
+      "highlight": {
+        "m_FileID": 0,
+        "m_PathID": 2271
+      },
+      "particleSkipCount": 0,
+      "interpolatedBrushSteps": 30,
+      "stampSpacing": 2.0,
+      "useCustomBrush": 0,
+      "customBrush": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "clickAndHoldModeRadiusMult": 1.2000000476837158,
+      "clickAndHoldModeHorizontalSpeedMult": 0.6000000238418579,
+      "clickAndHoldModeVerticalSpeedMult": 0.30000001192092896,
+      "scratchMaterial": {
+        "m_FileID": 19,
+        "m_PathID": 1
+      },
+      "highlightDuration": 0.6000000238418579,
+      "showHighlightFlash": 1,
+      "customScratchRatio": 0.949999988079071,
+      "clearPixelsOutsideScreen": 1,
+      "useVisibleScratchRatio": 0
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 7677,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1289712,
+    "byte_size": 156,
+    "raw_sha256": "54cb3d0d42310882c11b92664c77b0c2cdc95f4414cef1daa82d19153118fcdf",
+    "class_name": "LoanGroup",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 3381
+    },
+    "script_metadata": {
+      "m_Name": "LoanGroup",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 128,
+        "bytes[1]": 12,
+        "bytes[2]": 243,
+        "bytes[3]": 137,
+        "bytes[4]": 83,
+        "bytes[5]": 195,
+        "bytes[6]": 37,
+        "bytes[7]": 124,
+        "bytes[8]": 199,
+        "bytes[9]": 118,
+        "bytes[10]": 240,
+        "bytes[11]": 190,
+        "bytes[12]": 62,
+        "bytes[13]": 153,
+        "bytes[14]": 172,
+        "bytes[15]": 166
+      },
+      "m_ClassName": "LoanGroup",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 916
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 3381
+      },
+      "m_Name": "",
+      "loanNumLabel": {
+        "m_FileID": 0,
+        "m_PathID": 6109
+      },
+      "amountLabel": {
+        "m_FileID": 0,
+        "m_PathID": 6158
+      },
+      "descriptionLabel": {
+        "m_FileID": 0,
+        "m_PathID": 6117
+      },
+      "loanNumString": {
+        "m_TableReference": {
+          "m_TableCollectionName": "GUID:8f4d7235ab4f5644981ae2170cfd4813"
+        },
+        "m_TableEntryReference": {
+          "m_KeyId": 23972919087374336,
+          "m_Key": ""
+        },
+        "m_FallbackState": 0,
+        "m_WaitForCompletion": 0,
+        "m_LocalVariables": []
+      },
+      "payOffButton": {
+        "m_FileID": 0,
+        "m_PathID": 7149
+      },
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 7821,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1306944,
+    "byte_size": 228,
+    "raw_sha256": "cb93eb4eb4d739ae5ed82f2750b1038fd585c94870435fa3076a5d1cd4118bd2",
+    "class_name": "SuperJackpotManager",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 1747
+    },
+    "script_metadata": {
+      "m_Name": "SuperJackpotManager",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 43,
+        "bytes[1]": 16,
+        "bytes[2]": 102,
+        "bytes[3]": 172,
+        "bytes[4]": 27,
+        "bytes[5]": 206,
+        "bytes[6]": 118,
+        "bytes[7]": 165,
+        "bytes[8]": 224,
+        "bytes[9]": 108,
+        "bytes[10]": 4,
+        "bytes[11]": 138,
+        "bytes[12]": 90,
+        "bytes[13]": 131,
+        "bytes[14]": 190,
+        "bytes[15]": 236
+      },
+      "m_ClassName": "SuperJackpotManager",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 61
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 1747
+      },
+      "m_Name": "",
+      "bgFadeDuration": 1.0,
+      "ticketSpawnPosY": 3.0,
+      "ticketMoveDuration": 1.0,
+      "cameraZoomSize": 1.2000000476837158,
+      "ticketMoveInEase": 7,
+      "ticketMoveOutEase": 5,
+      "superJackpotBG": {
+        "m_FileID": 0,
+        "m_PathID": 2267
+      },
+      "mainCanvasGroup": {
+        "m_FileID": 0,
+        "m_PathID": 5765
+      },
+      "drumRollAudioSource": {
+        "m_FileID": 0,
+        "m_PathID": 2174
+      },
+      "defaultDrumRoll": {
+        "m_FileID": 6,
+        "m_PathID": 1
+      },
+      "deepDrumRoll": {
+        "m_FileID": 32,
+        "m_PathID": 1
+      },
+      "superJackpotPopup": {
+        "m_FileID": 0,
+        "m_PathID": 7749
+      },
+      "superJackpotPopupCountLabel": {
+        "m_FileID": 0,
+        "m_PathID": 5903
+      },
+      "superJackpotPopupJPIcon": {
+        "m_FileID": 0,
+        "m_PathID": 8873
+      },
+      "superJackpotString": {
+        "m_TableReference": {
+          "m_TableCollectionName": "GUID:8f4d7235ab4f5644981ae2170cfd4813"
+        },
+        "m_TableEntryReference": {
+          "m_KeyId": 23652784350863360,
+          "m_Key": ""
+        },
+        "m_FallbackState": 0,
+        "m_WaitForCompletion": 0,
+        "m_LocalVariables": []
+      },
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 7879,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1315472,
+    "byte_size": 228,
+    "raw_sha256": "db414662cedaa32f2ae4c2e9fec48be4aace20db2d10a0d0a9245cb82876df83",
+    "class_name": "ScratchBot",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 1578
+    },
+    "script_metadata": {
+      "m_Name": "ScratchBot",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 62,
+        "bytes[1]": 91,
+        "bytes[2]": 2,
+        "bytes[3]": 130,
+        "bytes[4]": 118,
+        "bytes[5]": 30,
+        "bytes[6]": 178,
+        "bytes[7]": 160,
+        "bytes[8]": 88,
+        "bytes[9]": 57,
+        "bytes[10]": 160,
+        "bytes[11]": 162,
+        "bytes[12]": 110,
+        "bytes[13]": 115,
+        "bytes[14]": 181,
+        "bytes[15]": 175
+      },
+      "m_ClassName": "ScratchBot",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1959
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 1578
+      },
+      "m_Name": "",
+      "boxCollider": {
+        "m_FileID": 0,
+        "m_PathID": 2154
+      },
+      "ticketsGettingScratchedParent": {
+        "m_FileID": 0,
+        "m_PathID": 2106
+      },
+      "animators": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2192
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 2189
+        }
+      ],
+      "particles": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2200
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 2203
+        }
+      ],
+      "capacityLabel": {
+        "m_FileID": 0,
+        "m_PathID": 6017
+      },
+      "processingDuration": 20.0,
+      "particlesStartRatio": 0.4000000059604645,
+      "particlesStopRatio": 0.699999988079071,
+      "changeSpriteToScratchedRatioStart": 0.4000000059604645,
+      "changeSpriteToScratchedRatioStop": 0.5,
+      "startPos": {
+        "m_FileID": 0,
+        "m_PathID": 2105
+      },
+      "endPos": {
+        "m_FileID": 0,
+        "m_PathID": 2127
+      },
+      "snappingDuration": 0.30000001192092896,
+      "snappingEase": 6,
+      "ticketTooHardWarningLabel": {
+        "m_FileID": 0,
+        "m_PathID": 6092
+      },
+      "ticketTooHardWarningLabelFadeDuration": 1.0,
+      "ticketTooHardWarningLabelFadeDelay": 1.0,
+      "ticketYeetSpeed": 4.0,
+      "ticketYeetDuration": 0.30000001192092896,
+      "capacity": 3,
+      "strength": 0,
+      "speedMult": 1.0,
+      "extraSpeed": 0.0,
+      "extraCapacity": 0.0,
+      "extraStrength": 1
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 7885,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1316432,
+    "byte_size": 40,
+    "raw_sha256": "558f58978343f211b66fed833a314bd5d18ecb951390147b6cc636ef59cf0a71",
+    "class_name": "PerkManager",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 577
+    },
+    "script_metadata": {
+      "m_Name": "PerkManager",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 228,
+        "bytes[1]": 207,
+        "bytes[2]": 157,
+        "bytes[3]": 175,
+        "bytes[4]": 220,
+        "bytes[5]": 84,
+        "bytes[6]": 232,
+        "bytes[7]": 253,
+        "bytes[8]": 33,
+        "bytes[9]": 203,
+        "bytes[10]": 87,
+        "bytes[11]": 244,
+        "bytes[12]": 23,
+        "bytes[13]": 19,
+        "bytes[14]": 165,
+        "bytes[15]": 216
+      },
+      "m_ClassName": "PerkManager",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1040
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 577
+      },
+      "m_Name": "",
+      "superLuckyPerkBadSymbolChance": 250.0,
+      "superLuckyPerkGoodSymbolChance": 750.0
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 8192,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1354000,
+    "byte_size": 352,
+    "raw_sha256": "9c2b42aef09274cfc0c5e94b43cdd2be65f929db465e5096c10f45efc83ae21d",
+    "class_name": "ProgressionManager",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 3745
+    },
+    "script_metadata": {
+      "m_Name": "ProgressionManager",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 11,
+        "bytes[1]": 62,
+        "bytes[2]": 176,
+        "bytes[3]": 138,
+        "bytes[4]": 201,
+        "bytes[5]": 101,
+        "bytes[6]": 106,
+        "bytes[7]": 42,
+        "bytes[8]": 92,
+        "bytes[9]": 151,
+        "bytes[10]": 217,
+        "bytes[11]": 207,
+        "bytes[12]": 89,
+        "bytes[13]": 6,
+        "bytes[14]": 208,
+        "bytes[15]": 41
+      },
+      "m_ClassName": "ProgressionManager",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1591
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 3745
+      },
+      "m_Name": "",
+      "progressionBar": {
+        "m_FileID": 0,
+        "m_PathID": 6732
+      },
+      "progressionBarLabel": {
+        "m_FileID": 0,
+        "m_PathID": 6189
+      },
+      "textSpacing": 4.0,
+      "upgradeShop": {
+        "m_FileID": 0,
+        "m_PathID": 451
+      },
+      "unlockedItemString": {
+        "m_TableReference": {
+          "m_TableCollectionName": "GUID:8f4d7235ab4f5644981ae2170cfd4813"
+        },
+        "m_TableEntryReference": {
+          "m_KeyId": 11949201858627,
+          "m_Key": ""
+        },
+        "m_FallbackState": 0,
+        "m_WaitForCompletion": 0,
+        "m_LocalVariables": []
+      },
+      "maxedOutString": {
+        "m_TableReference": {
+          "m_TableCollectionName": "GUID:8f4d7235ab4f5644981ae2170cfd4813"
+        },
+        "m_TableEntryReference": {
+          "m_KeyId": 44127122006016,
+          "m_Key": ""
+        },
+        "m_FallbackState": 0,
+        "m_WaitForCompletion": 0,
+        "m_LocalVariables": []
+      },
+      "catalogNumLabel": {
+        "m_TableReference": {
+          "m_TableCollectionName": "GUID:8f4d7235ab4f5644981ae2170cfd4813"
+        },
+        "m_TableEntryReference": {
+          "m_KeyId": 27998845014024192,
+          "m_Key": ""
+        },
+        "m_FallbackState": 0,
+        "m_WaitForCompletion": 0,
+        "m_LocalVariables": []
+      },
+      "upgradesString": {
+        "m_TableReference": {
+          "m_TableCollectionName": "GUID:8f4d7235ab4f5644981ae2170cfd4813"
+        },
+        "m_TableEntryReference": {
+          "m_KeyId": 11949201858622,
+          "m_Key": ""
+        },
+        "m_FallbackState": 0,
+        "m_WaitForCompletion": 0,
+        "m_LocalVariables": []
+      },
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 8256,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1362016,
+    "byte_size": 324,
+    "raw_sha256": "6bf314cc84704b2cc9de6f5bfe82d45ecdfdf59555c15539179754810ca0b7da",
+    "class_name": "TheMachine",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 983
+    },
+    "script_metadata": {
+      "m_Name": "TheMachine",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 150,
+        "bytes[1]": 137,
+        "bytes[2]": 249,
+        "bytes[3]": 3,
+        "bytes[4]": 192,
+        "bytes[5]": 39,
+        "bytes[6]": 196,
+        "bytes[7]": 216,
+        "bytes[8]": 75,
+        "bytes[9]": 157,
+        "bytes[10]": 16,
+        "bytes[11]": 104,
+        "bytes[12]": 215,
+        "bytes[13]": 121,
+        "bytes[14]": 175,
+        "bytes[15]": 224
+      },
+      "m_ClassName": "TheMachine",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 303
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 983
+      },
+      "m_Name": "",
+      "boxCollider": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "processingDuration": 30.0,
+      "feedButton": {
+        "m_FileID": 0,
+        "m_PathID": 7929
+      },
+      "feedButtonLabel": {
+        "m_FileID": 0,
+        "m_PathID": 5979
+      },
+      "progressBar": {
+        "m_FileID": 0,
+        "m_PathID": 6805
+      },
+      "soulsLabel": {
+        "m_FileID": 0,
+        "m_PathID": 6069
+      },
+      "moneyMultLabel": {
+        "m_FileID": 0,
+        "m_PathID": 5836
+      },
+      "feedSound": {
+        "m_FileID": 42,
+        "m_PathID": 1
+      },
+      "machinePoweringUpSound": {
+        "m_FileID": 43,
+        "m_PathID": 1
+      },
+      "machinePoweringDownSound": {
+        "m_FileID": 44,
+        "m_PathID": 1
+      },
+      "levelUpSound": {
+        "m_FileID": 45,
+        "m_PathID": 1
+      },
+      "feedString": {
+        "m_TableReference": {
+          "m_TableCollectionName": "GUID:8f4d7235ab4f5644981ae2170cfd4813"
+        },
+        "m_TableEntryReference": {
+          "m_KeyId": 37697475857784832,
+          "m_Key": ""
+        },
+        "m_FallbackState": 0,
+        "m_WaitForCompletion": 0,
+        "m_LocalVariables": []
+      },
+      "maxedString": {
+        "m_TableReference": {
+          "m_TableCollectionName": "GUID:8f4d7235ab4f5644981ae2170cfd4813"
+        },
+        "m_TableEntryReference": {
+          "m_KeyId": 44127122006016,
+          "m_Key": ""
+        },
+        "m_FallbackState": 0,
+        "m_WaitForCompletion": 0,
+        "m_LocalVariables": []
+      },
+      "buttonDisabledColor": {
+        "r": 0.40784314274787903,
+        "g": 0.40784314274787903,
+        "b": 0.40784314274787903,
+        "a": 1.0
+      },
+      "labelBounceScale": 0.20000000298023224,
+      "labelBounceDuration": 0.4000000059604645,
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 8280,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1365824,
+    "byte_size": 152,
+    "raw_sha256": "ea5884e357fc75998c35aac3da99b0207288cbc6202b8ea55c9082c02be5efd5",
+    "class_name": "Player",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 3401
+    },
+    "script_metadata": {
+      "m_Name": "Player",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 66,
+        "bytes[1]": 196,
+        "bytes[2]": 82,
+        "bytes[3]": 130,
+        "bytes[4]": 18,
+        "bytes[5]": 175,
+        "bytes[6]": 222,
+        "bytes[7]": 47,
+        "bytes[8]": 87,
+        "bytes[9]": 159,
+        "bytes[10]": 141,
+        "bytes[11]": 236,
+        "bytes[12]": 152,
+        "bytes[13]": 236,
+        "bytes[14]": 177,
+        "bytes[15]": 114
+      },
+      "m_ClassName": "Player",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1619
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 3401
+      },
+      "m_Name": "",
+      "doubleClickThreshold": 0.20000000298023224,
+      "symbolHighlightDelay": 0.07000000029802322,
+      "badSymbolHighlightDelay": 0.15000000596046448,
+      "symbolMatchColor": {
+        "r": 0.949999988079071,
+        "g": 0.7200000286102295,
+        "b": 0.25,
+        "a": 1.0
+      },
+      "symbolBadMatchColor": {
+        "r": 0.8999999761581421,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "symbolJackpotMatchColor": {
+        "r": 0.0,
+        "g": 0.8300188183784485,
+        "b": 0.9019607901573181,
+        "a": 1.0
+      },
+      "itemUnlockPopup": {
+        "m_FileID": 0,
+        "m_PathID": 7146
+      },
+      "scratching": {
+        "m_FileID": 0,
+        "m_PathID": 6499
+      },
+      "wallet": {
+        "m_FileID": 0,
+        "m_PathID": 8527
+      },
+      "table": {
+        "m_FileID": 0,
+        "m_PathID": 6698
+      },
+      "cashOut": {
+        "m_FileID": 0,
+        "m_PathID": 8326
+      }
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 8282,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1366096,
+    "byte_size": 144,
+    "raw_sha256": "cdaf324d92249c3cd5037ae466a8b25a4b37287c77f093eaeb49f4dba8d49dd2",
+    "class_name": "SymbolSlot",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 410
+    },
+    "script_metadata": {
+      "m_Name": "SymbolSlot",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 31,
+        "bytes[1]": 148,
+        "bytes[2]": 251,
+        "bytes[3]": 238,
+        "bytes[4]": 208,
+        "bytes[5]": 159,
+        "bytes[6]": 253,
+        "bytes[7]": 129,
+        "bytes[8]": 232,
+        "bytes[9]": 214,
+        "bytes[10]": 5,
+        "bytes[11]": 184,
+        "bytes[12]": 193,
+        "bytes[13]": 223,
+        "bytes[14]": 164,
+        "bytes[15]": 38
+      },
+      "m_ClassName": "SymbolSlot",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1526
+      },
+      "m_Enabled": 0,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 410
+      },
+      "m_Name": "",
+      "slotType": 0,
+      "icon": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "coating": {
+        "m_FileID": 0,
+        "m_PathID": 2276
+      },
+      "highlight": {
+        "m_FileID": 0,
+        "m_PathID": 2277
+      },
+      "particleSkipCount": 12,
+      "interpolatedBrushSteps": 30,
+      "stampSpacing": 2.0,
+      "useCustomBrush": 0,
+      "customBrush": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "clickAndHoldModeRadiusMult": 1.0,
+      "clickAndHoldModeHorizontalSpeedMult": 0.6000000238418579,
+      "clickAndHoldModeVerticalSpeedMult": 0.30000001192092896,
+      "scratchMaterial": {
+        "m_FileID": 19,
+        "m_PathID": 1
+      },
+      "highlightDuration": 0.6000000238418579,
+      "showHighlightFlash": 1,
+      "customScratchRatio": 0.949999988079071,
+      "clearPixelsOutsideScreen": 1,
+      "useVisibleScratchRatio": 1
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 8334,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1372480,
+    "byte_size": 144,
+    "raw_sha256": "f8ba84a28f9edaab3dec06e9ddf77a32c01a5e95635664ad4fedbd725fe19c33",
+    "class_name": "SymbolSlot",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 410
+    },
+    "script_metadata": {
+      "m_Name": "SymbolSlot",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 31,
+        "bytes[1]": 148,
+        "bytes[2]": 251,
+        "bytes[3]": 238,
+        "bytes[4]": 208,
+        "bytes[5]": 159,
+        "bytes[6]": 253,
+        "bytes[7]": 129,
+        "bytes[8]": 232,
+        "bytes[9]": 214,
+        "bytes[10]": 5,
+        "bytes[11]": 184,
+        "bytes[12]": 193,
+        "bytes[13]": 223,
+        "bytes[14]": 164,
+        "bytes[15]": 38
+      },
+      "m_ClassName": "SymbolSlot",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1588
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 410
+      },
+      "m_Name": "",
+      "slotType": 0,
+      "icon": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "coating": {
+        "m_FileID": 0,
+        "m_PathID": 2274
+      },
+      "highlight": {
+        "m_FileID": 0,
+        "m_PathID": 2278
+      },
+      "particleSkipCount": 0,
+      "interpolatedBrushSteps": 30,
+      "stampSpacing": 2.0,
+      "useCustomBrush": 0,
+      "customBrush": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "clickAndHoldModeRadiusMult": 1.2000000476837158,
+      "clickAndHoldModeHorizontalSpeedMult": 0.6000000238418579,
+      "clickAndHoldModeVerticalSpeedMult": 0.30000001192092896,
+      "scratchMaterial": {
+        "m_FileID": 19,
+        "m_PathID": 1
+      },
+      "highlightDuration": 0.6000000238418579,
+      "showHighlightFlash": 1,
+      "customScratchRatio": 0.9800000190734863,
+      "clearPixelsOutsideScreen": 1,
+      "useVisibleScratchRatio": 0
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 8354,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1374960,
+    "byte_size": 216,
+    "raw_sha256": "26be94817c705e7bc1d569880e854d9d4130900cae57d3e0ee3533c0155a8851",
+    "class_name": "PrestigeManager",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 1419
+    },
+    "script_metadata": {
+      "m_Name": "PrestigeManager",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 195,
+        "bytes[1]": 88,
+        "bytes[2]": 219,
+        "bytes[3]": 147,
+        "bytes[4]": 222,
+        "bytes[5]": 130,
+        "bytes[6]": 43,
+        "bytes[7]": 122,
+        "bytes[8]": 147,
+        "bytes[9]": 65,
+        "bytes[10]": 175,
+        "bytes[11]": 229,
+        "bytes[12]": 137,
+        "bytes[13]": 203,
+        "bytes[14]": 152,
+        "bytes[15]": 65
+      },
+      "m_ClassName": "PrestigeManager",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1133
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 1419
+      },
+      "m_Name": "",
+      "deathSoundDelay": 0.20000000298023224,
+      "phoneRingingDelay": 1.5,
+      "pickupPhoneDelay": 4.0,
+      "whiteScreenFadeDuration": 1.0,
+      "vignette": {
+        "m_FileID": 0,
+        "m_PathID": 8720
+      },
+      "whiteScreen": {
+        "m_FileID": 0,
+        "m_PathID": 8945
+      },
+      "prestigePanelButton": {
+        "m_FileID": 0,
+        "m_PathID": 1932
+      },
+      "prestigeButton": {
+        "m_FileID": 0,
+        "m_PathID": 6372
+      },
+      "prestigeWarningPopup": {
+        "m_FileID": 0,
+        "m_PathID": 7413
+      },
+      "prestigeCurrencyMult": 5,
+      "demoCompletePopup": {
+        "m_FileID": 0,
+        "m_PathID": 7873
+      },
+      "prestigeButtonLabel": {
+        "m_FileID": 0,
+        "m_PathID": 6234
+      },
+      "prestigeButtonString": {
+        "m_TableReference": {
+          "m_TableCollectionName": "GUID:8f4d7235ab4f5644981ae2170cfd4813"
+        },
+        "m_TableEntryReference": {
+          "m_KeyId": 11949201858628,
+          "m_Key": ""
+        },
+        "m_FallbackState": 0,
+        "m_WaitForCompletion": 0,
+        "m_LocalVariables": []
+      },
+      "prestigeMusicDelayOnDeath": 2.0,
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 8483,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1392816,
+    "byte_size": 80,
+    "raw_sha256": "0a4b7b7e3bcc3eee8faba783758732a430b491b616e70e5301e6598686662f80",
+    "class_name": "UpgradeShop",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 3536
+    },
+    "script_metadata": {
+      "m_Name": "UpgradeShop",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 7,
+        "bytes[1]": 136,
+        "bytes[2]": 6,
+        "bytes[3]": 100,
+        "bytes[4]": 165,
+        "bytes[5]": 48,
+        "bytes[6]": 239,
+        "bytes[7]": 135,
+        "bytes[8]": 56,
+        "bytes[9]": 181,
+        "bytes[10]": 120,
+        "bytes[11]": 86,
+        "bytes[12]": 197,
+        "bytes[13]": 143,
+        "bytes[14]": 66,
+        "bytes[15]": 219
+      },
+      "m_ClassName": "UpgradeShop",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 180
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 3536
+      },
+      "m_Name": "",
+      "shopPanelPrefab": {
+        "m_FileID": 2,
+        "m_PathID": 721
+      },
+      "shopPanelParent": {
+        "m_FileID": 0,
+        "m_PathID": 4424
+      },
+      "secondaryShopPanelParent": {
+        "m_FileID": 0,
+        "m_PathID": 4223
+      },
+      "scrollRect": {
+        "m_FileID": 0,
+        "m_PathID": 8972
+      }
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 8484,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1392896,
+    "byte_size": 144,
+    "raw_sha256": "a8ad13fa6dfabd5c638c692de00a946fa2f8bb6cec0a3f403efcc0178a8ac817",
+    "class_name": "SymbolSlot",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 410
+    },
+    "script_metadata": {
+      "m_Name": "SymbolSlot",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 31,
+        "bytes[1]": 148,
+        "bytes[2]": 251,
+        "bytes[3]": 238,
+        "bytes[4]": 208,
+        "bytes[5]": 159,
+        "bytes[6]": 253,
+        "bytes[7]": 129,
+        "bytes[8]": 232,
+        "bytes[9]": 214,
+        "bytes[10]": 5,
+        "bytes[11]": 184,
+        "bytes[12]": 193,
+        "bytes[13]": 223,
+        "bytes[14]": 164,
+        "bytes[15]": 38
+      },
+      "m_ClassName": "SymbolSlot",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1392
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 410
+      },
+      "m_Name": "",
+      "slotType": 0,
+      "icon": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "coating": {
+        "m_FileID": 0,
+        "m_PathID": 2298
+      },
+      "highlight": {
+        "m_FileID": 0,
+        "m_PathID": 2292
+      },
+      "particleSkipCount": 0,
+      "interpolatedBrushSteps": 30,
+      "stampSpacing": 2.0,
+      "useCustomBrush": 0,
+      "customBrush": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "clickAndHoldModeRadiusMult": 0.8650000095367432,
+      "clickAndHoldModeHorizontalSpeedMult": 0.6000000238418579,
+      "clickAndHoldModeVerticalSpeedMult": 0.30000001192092896,
+      "scratchMaterial": {
+        "m_FileID": 19,
+        "m_PathID": 1
+      },
+      "highlightDuration": 0.6000000238418579,
+      "showHighlightFlash": 1,
+      "customScratchRatio": 0.8299999833106995,
+      "clearPixelsOutsideScreen": 0,
+      "useVisibleScratchRatio": 0
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 8527,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1397808,
+    "byte_size": 68,
+    "raw_sha256": "c895965e6965e200365d101bd2bfaecd9c54f04b14045a72c7e66c73cd27cc60",
+    "class_name": "PlayerWallet",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 332
+    },
+    "script_metadata": {
+      "m_Name": "PlayerWallet",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 170,
+        "bytes[1]": 99,
+        "bytes[2]": 31,
+        "bytes[3]": 54,
+        "bytes[4]": 42,
+        "bytes[5]": 85,
+        "bytes[6]": 0,
+        "bytes[7]": 1,
+        "bytes[8]": 188,
+        "bytes[9]": 242,
+        "bytes[10]": 4,
+        "bytes[11]": 206,
+        "bytes[12]": 7,
+        "bytes[13]": 59,
+        "bytes[14]": 27,
+        "bytes[15]": 235
+      },
+      "m_ClassName": "PlayerWallet",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1619
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 332
+      },
+      "m_Name": "",
+      "moneyGroup": {
+        "m_FileID": 0,
+        "m_PathID": 387
+      },
+      "moneyLabel": {
+        "m_FileID": 0,
+        "m_PathID": 6018
+      },
+      "moneyPunchScale": 0.12999999523162842,
+      "moneyPunchScaleDuration": 0.30000001192092896,
+      "moneyPunchScaleVibrato": 14
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 8528,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1397888,
+    "byte_size": 92,
+    "raw_sha256": "95636965e85ad84e9a6a480a0716830cc6f146a4c0947c3c593db37f0862517d",
+    "class_name": "SubscriptionBot",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 871
+    },
+    "script_metadata": {
+      "m_Name": "SubscriptionBot",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 157,
+        "bytes[1]": 68,
+        "bytes[2]": 162,
+        "bytes[3]": 162,
+        "bytes[4]": 224,
+        "bytes[5]": 208,
+        "bytes[6]": 99,
+        "bytes[7]": 36,
+        "bytes[8]": 135,
+        "bytes[9]": 134,
+        "bytes[10]": 77,
+        "bytes[11]": 32,
+        "bytes[12]": 233,
+        "bytes[13]": 161,
+        "bytes[14]": 238,
+        "bytes[15]": 6
+      },
+      "m_ClassName": "SubscriptionBot",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1177
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 871
+      },
+      "m_Name": "",
+      "boxCollider": {
+        "m_FileID": 0,
+        "m_PathID": 2155
+      },
+      "processingDuration": 3.0,
+      "ticketImage": {
+        "m_FileID": 0,
+        "m_PathID": 6527
+      },
+      "noTicketSprite": {
+        "m_FileID": 2,
+        "m_PathID": 223
+      },
+      "animator": {
+        "m_FileID": 0,
+        "m_PathID": 2190
+      },
+      "maxTicketCount": 200,
+      "ProcessingSpeedMult": 1.0
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 8531,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1398368,
+    "byte_size": 144,
+    "raw_sha256": "bb5f55b8572b331ed6ae76fcadcffd552db8dd077a44dbb4ca5e603a6b4aec1d",
+    "class_name": "SymbolSlot",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 410
+    },
+    "script_metadata": {
+      "m_Name": "SymbolSlot",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 31,
+        "bytes[1]": 148,
+        "bytes[2]": 251,
+        "bytes[3]": 238,
+        "bytes[4]": 208,
+        "bytes[5]": 159,
+        "bytes[6]": 253,
+        "bytes[7]": 129,
+        "bytes[8]": 232,
+        "bytes[9]": 214,
+        "bytes[10]": 5,
+        "bytes[11]": 184,
+        "bytes[12]": 193,
+        "bytes[13]": 223,
+        "bytes[14]": 164,
+        "bytes[15]": 38
+      },
+      "m_ClassName": "SymbolSlot",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1423
+      },
+      "m_Enabled": 0,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 410
+      },
+      "m_Name": "",
+      "slotType": 0,
+      "icon": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "coating": {
+        "m_FileID": 0,
+        "m_PathID": 2295
+      },
+      "highlight": {
+        "m_FileID": 0,
+        "m_PathID": 2293
+      },
+      "particleSkipCount": 12,
+      "interpolatedBrushSteps": 30,
+      "stampSpacing": 2.0,
+      "useCustomBrush": 0,
+      "customBrush": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "clickAndHoldModeRadiusMult": 1.0,
+      "clickAndHoldModeHorizontalSpeedMult": 0.6000000238418579,
+      "clickAndHoldModeVerticalSpeedMult": 0.30000001192092896,
+      "scratchMaterial": {
+        "m_FileID": 19,
+        "m_PathID": 1
+      },
+      "highlightDuration": 0.6000000238418579,
+      "showHighlightFlash": 1,
+      "customScratchRatio": 0.949999988079071,
+      "clearPixelsOutsideScreen": 1,
+      "useVisibleScratchRatio": 1
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 9127,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1475872,
+    "byte_size": 144,
+    "raw_sha256": "db905d13952fe425c652bb8ae0726744de820c8874e085810becf3a2a4983f28",
+    "class_name": "SymbolSlot",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 410
+    },
+    "script_metadata": {
+      "m_Name": "SymbolSlot",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 31,
+        "bytes[1]": 148,
+        "bytes[2]": 251,
+        "bytes[3]": 238,
+        "bytes[4]": 208,
+        "bytes[5]": 159,
+        "bytes[6]": 253,
+        "bytes[7]": 129,
+        "bytes[8]": 232,
+        "bytes[9]": 214,
+        "bytes[10]": 5,
+        "bytes[11]": 184,
+        "bytes[12]": 193,
+        "bytes[13]": 223,
+        "bytes[14]": 164,
+        "bytes[15]": 38
+      },
+      "m_ClassName": "SymbolSlot",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1085
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 410
+      },
+      "m_Name": "",
+      "slotType": 0,
+      "icon": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "coating": {
+        "m_FileID": 0,
+        "m_PathID": 2282
+      },
+      "highlight": {
+        "m_FileID": 0,
+        "m_PathID": 2291
+      },
+      "particleSkipCount": 0,
+      "interpolatedBrushSteps": 30,
+      "stampSpacing": 2.0,
+      "useCustomBrush": 0,
+      "customBrush": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "clickAndHoldModeRadiusMult": 1.2000000476837158,
+      "clickAndHoldModeHorizontalSpeedMult": 0.6000000238418579,
+      "clickAndHoldModeVerticalSpeedMult": 0.30000001192092896,
+      "scratchMaterial": {
+        "m_FileID": 19,
+        "m_PathID": 1
+      },
+      "highlightDuration": 0.6000000238418579,
+      "showHighlightFlash": 1,
+      "customScratchRatio": 0.949999988079071,
+      "clearPixelsOutsideScreen": 1,
+      "useVisibleScratchRatio": 0
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level1.split0",
+    "serialized_file": "level1",
+    "path_id": 9140,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 1478352,
+    "byte_size": 44,
+    "raw_sha256": "812ac9a153b3b245b12353c0fb15de4530e91cd08dfde8fff6da0e363863d454",
+    "class_name": "TicketProgressionManager",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 3809
+    },
+    "script_metadata": {
+      "m_Name": "TicketProgressionManager",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 15,
+        "bytes[1]": 119,
+        "bytes[2]": 182,
+        "bytes[3]": 254,
+        "bytes[4]": 129,
+        "bytes[5]": 158,
+        "bytes[6]": 231,
+        "bytes[7]": 154,
+        "bytes[8]": 38,
+        "bytes[9]": 56,
+        "bytes[10]": 241,
+        "bytes[11]": 43,
+        "bytes[12]": 88,
+        "bytes[13]": 95,
+        "bytes[14]": 174,
+        "bytes[15]": 167
+      },
+      "m_ClassName": "TicketProgressionManager",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 593
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 3809
+      },
+      "m_Name": "",
+      "ticketShop": {
+        "m_FileID": 0,
+        "m_PathID": 6320
+      }
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets1.assets",
+      "sharedassets0.assets",
+      "5b97583236f5d9645956ffe34ec069c2",
+      "aa90cbcf7f1e7454fac7be82bc57d4c9",
+      "699ff8f9381566d42987677e4276797d",
+      "2696f88b965c26347a24a8bcad446425",
+      "Library/unity default resources",
+      "bb2bbee506628494c8b756d86e7af316",
+      "33e6279f748e4ba4795a783084807f4c",
+      "93002dc3b34d54dabafd8c95ac930fb1",
+      "14f282e19d0711b4983ff1d7902982b8",
+      "4b66fbf4eef59704a9ff2edff55513db",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "413f8763e3385fb45b777393db193fd5",
+      "7c1820f281ea1f54b96741367d163168",
+      "854e0bcfee0c7924e8ad0bc9e4adf810",
+      "33739e05e9afa1a4e8f6b739c258ebca",
+      "83294e679bbd8564aac347068916d585",
+      "665d3285e63e48e45bf9287de9c75d8e",
+      "7b3df30f408894a4a9466796e8c95f31",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "9153fc24df61dc44ab29007c48cb9406",
+      "7d4fc433e4157cf4eb85ee9792f59092",
+      "c58dcb7547e4332448c4e25c46d60ca2",
+      "1120567d9bb05854c967b037c8b55afb",
+      "182e2fba67bf61340b3a29da992a7bee",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "e8266257419c82544b1c960c178359fc",
+      "2a60e26bc5005cb4ba14120e893ca840",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "9b8c1b72ff092ab4686c492b606b94d1",
+      "d7bd73eb51a904f45ba00a66a45a374b",
+      "c46a5bcf2d52fc642ad8b107af2a4dbb",
+      "df87772356955ae4396fd95bad29e0e7",
+      "1aba3f7a239f8794fb082ab80862f349",
+      "fa31d818749ca8940a14310809a2dd45",
+      "b2b20fac00b737c4d95b2b61bf40af3d",
+      "6ec8cb29a2a8e22468c38d92a3f55034",
+      "8e009b669a458bd4e97635fc8483b596",
+      "ac3cebddc771d214aa25d2561a477046",
+      "2c4b640133743d44eb344bffb3df3f23",
+      "5a9c96e3c6937f24eb4de95991118de4",
+      "a0e9ba0ae3ba3d648ab51e12d24c7a03",
+      "bdc42f7bc3a324d4ba93493a028db9f8",
+      "e76df00207beb6842a8e8ecc1acdfaf0",
+      "6b0ee7b2e6c80e146ad3d4fe9c468602",
+      "02459a3e024688a4baf00cf467d5f696",
+      "3b8799064c02af04287a4c93cc7f45bd",
+      "2387cfe9f19f075438e2d5a7350c8958",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "4023cc7c46ca7a94f8a3eeefd2174b8a"
+    ]
+  },
+  {
+    "file": "level2",
+    "serialized_file": "level2",
+    "path_id": 1333,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 164880,
+    "byte_size": 216,
+    "raw_sha256": "de781d195994f1a33ef4f3b570dfcef904333a5bca97e2f21f041a925844dc03",
+    "class_name": "StaticData",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 1090
+    },
+    "script_metadata": {
+      "m_Name": "StaticData",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 217,
+        "bytes[1]": 34,
+        "bytes[2]": 10,
+        "bytes[3]": 105,
+        "bytes[4]": 120,
+        "bytes[5]": 29,
+        "bytes[6]": 251,
+        "bytes[7]": 21,
+        "bytes[8]": 216,
+        "bytes[9]": 165,
+        "bytes[10]": 239,
+        "bytes[11]": 88,
+        "bytes[12]": 177,
+        "bytes[13]": 221,
+        "bytes[14]": 112,
+        "bytes[15]": 147
+      },
+      "m_ClassName": "StaticData",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 176
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 1090
+      },
+      "m_Name": "",
+      "ticketDataJSON": {
+        "m_FileID": 4,
+        "m_PathID": 17
+      },
+      "symbolDataJSON": {
+        "m_FileID": 4,
+        "m_PathID": 18
+      },
+      "upgradeDataJSON": {
+        "m_FileID": 4,
+        "m_PathID": 16
+      },
+      "perkDataJSON": {
+        "m_FileID": 4,
+        "m_PathID": 12
+      },
+      "dialogueDataJSON": {
+        "m_FileID": 4,
+        "m_PathID": 19
+      },
+      "progressionGoalDataJSON": {
+        "m_FileID": 4,
+        "m_PathID": 13
+      },
+      "challengeDataJSON": {
+        "m_FileID": 4,
+        "m_PathID": 20
+      },
+      "noLuckSymbolChanceDataJSON": {
+        "m_FileID": 4,
+        "m_PathID": 23
+      },
+      "luckyBagDataJSON": {
+        "m_FileID": 4,
+        "m_PathID": 11
+      },
+      "shuffleTierDataJSON": {
+        "m_FileID": 4,
+        "m_PathID": 14
+      },
+      "shuffleSymbolDataJSON": {
+        "m_FileID": 4,
+        "m_PathID": 22
+      },
+      "achievementDataJSON": {
+        "m_FileID": 4,
+        "m_PathID": 24
+      },
+      "loanDataJSON": {
+        "m_FileID": 4,
+        "m_PathID": 21
+      },
+      "cosmeticDataJSON": {
+        "m_FileID": 4,
+        "m_PathID": 15
+      },
+      "machineTiersDataJSON": {
+        "m_FileID": 4,
+        "m_PathID": 25
+      },
+      "progressionGoalData": []
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets0.assets",
+      "Library/unity default resources",
+      "sharedassets2.assets",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "d95069a210f7a404c8dde1292829bfe3",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "sharedassets1.assets",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "ac3cebddc771d214aa25d2561a477046"
+    ]
+  },
+  {
+    "file": "level2",
+    "serialized_file": "level2",
+    "path_id": 1797,
+    "unity_class": "MonoBehaviour",
+    "byte_start": 275104,
+    "byte_size": 44,
+    "raw_sha256": "379188a6ea13c963204a394dbd92fe86a1bd93a2e0693b64eb9a35a07617fc85",
+    "class_name": "GameManager",
+    "script": {
+      "m_FileID": 1,
+      "m_PathID": 2333
+    },
+    "script_metadata": {
+      "m_Name": "GameManager",
+      "m_ExecutionOrder": 0,
+      "m_PropertiesHash": {
+        "bytes[0]": 190,
+        "bytes[1]": 44,
+        "bytes[2]": 3,
+        "bytes[3]": 15,
+        "bytes[4]": 154,
+        "bytes[5]": 181,
+        "bytes[6]": 53,
+        "bytes[7]": 139,
+        "bytes[8]": 74,
+        "bytes[9]": 8,
+        "bytes[10]": 145,
+        "bytes[11]": 111,
+        "bytes[12]": 151,
+        "bytes[13]": 101,
+        "bytes[14]": 2,
+        "bytes[15]": 100
+      },
+      "m_ClassName": "GameManager",
+      "m_Namespace": "",
+      "m_AssemblyName": "Assembly-CSharp"
+    },
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 409
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 2333
+      },
+      "m_Name": "",
+      "versionNumberLabel": {
+        "m_FileID": 0,
+        "m_PathID": 1394
+      }
+    },
+    "decode_status": "full-object-size-and-header-verified",
+    "externals": [
+      "globalgamemanagers.assets",
+      "sharedassets0.assets",
+      "Library/unity default resources",
+      "sharedassets2.assets",
+      "fd84c55f4fe9b274d89b21aecb6d75d1",
+      "d95069a210f7a404c8dde1292829bfe3",
+      "5724b0c2bfc338e46883f67f9c9a327b",
+      "2bcd2660ca9b64942af0de543d8d7100",
+      "fdeb35a1201b940078005281cbdd35fd",
+      "sharedassets1.assets",
+      "0b4f19d28dbb0bb43b4d0dba34204c4f",
+      "ac3cebddc771d214aa25d2561a477046"
+    ]
+  }
+]

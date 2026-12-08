@@ -1,0 +1,88 @@
+SCRITCHY SCRATCHY WORKSPACE TRANSFER
+Prepared: 8 December 2026
+
+COPY THESE TOGETHER
+
+Copy the scratch folder to the new PC. A different drive, folder, or Windows
+username is fine. The important contents are:
+
+  ScritchyScratchyRebuild2\Assets\        (including every .meta file)
+  ScritchyScratchyRebuild2\Packages\
+  ScritchyScratchyRebuild2\ProjectSettings\
+  rea-analysis\                         (analysis, extracted data and assets)
+  preview\                              (playable web demo and native downloads)
+  Scritchy-Scratchy-v1.2.98-unlocked-apkvision.apk
+  TRANSFER_TO_ANOTHER_PC.txt
+  START_WEB_DEMO.bat
+
+For troubleshooting, retain ScritchyScratchyRebuild2\Logs\ if convenient.
+The abandoned Unity/Godot project folders are not the active project.
+
+OPTIONAL COPY EXCLUSIONS
+
+Unity regenerates Library, Temp, obj, and Logs. These can be omitted from the
+COPY to reduce transfer size. Do not delete the original workspace just to
+make the copy smaller. Preserve all Assets, Packages and ProjectSettings.
+rea-analysis\toolchain also contains the portable Android SDK/JDK/CMake used
+by the current build script. Keep its android subfolder for APK compilation,
+or rerun bootstrap_android.py on the new PC. Android NDK r27c is currently
+configured outside this workspace; see rea-analysis\CURRENT_STATUS.txt.
+
+Before copying, close Unity so project files are not being written. If copying
+from OneDrive, ensure the selected files are fully downloaded first. Keep the
+old copy until the transferred project has opened successfully.
+
+PLAY THE WEB DEMO ON THE NEW PC
+
+Copy preview\ and START_WEB_DEMO.bat together, install Python if needed, then
+double-click START_WEB_DEMO.bat. Open http://127.0.0.1:8765/ and click Play web
+demo. Keep the server window open. You do not need Unity to play this export.
+The complete preview\unity\Build\ folder and web-build.json must be included.
+Browser progress stays in the browser on the old PC; it is not in this folder.
+
+CONTINUE UNITY DEVELOPMENT ON THE NEW PC
+
+1. Install/open Unity Hub and the project-recorded editor, 6000.3.28f1.
+   The recorded version is in ProjectSettings\ProjectVersion.txt.
+2. For APK builds, include Android Build Support, SDK/NDK Tools and OpenJDK.
+   For a browser build, include WebGL Build Support.
+3. In Unity Hub, Add project from disk; select ScritchyScratchyRebuild2.
+4. Allow Unity to restore packages and regenerate Library. Internet access
+   is needed if the packages are not already cached on the new PC.
+5. Open the transferred scratch folder in the coding agent/editor.
+6. Read rea-analysis\CURRENT_STATUS.txt and BUILD_PLAN.md before continuing.
+
+The new PC needs its own activated Unity license and any REA plugin/tool
+configuration; those installations are not carried inside this workspace.
+Python asset helpers additionally require UnityPy and Pillow if rerun.
+
+WHAT DOES NOT TRANSFER AUTOMATICALLY
+
+The old localhost server, running processes, REA in-memory evidence sessions,
+BlueStacks installation/game save, and Unity PlayerPrefs are not workspace
+files. Evidence JSON, metadata, source assets and reconstruction code DO copy.
+Reports contain old absolute paths; resolve them against the new scratch root.
+The metadata copy in the old PC's Temp directory is disposable; the preserved
+source is rea-analysis\global-metadata.dat.
+
+CURRENT STATUS -- DO NOT MISTAKE THIS FOR A FINISHED GAME
+
+Development resumed on 8 December. A Windows Unity player builds and its
+actual UI has passed scratch/payout, full-desk protection, pending-ticket
+restoration after restart, settings persistence and unaffordable upgrade
+checks. Selected original art, font and audio are integrated. The Windows
+ZIP and APK are in ScritchyScratchyRebuild2\Builds. The APK passed package,
+signature, installation and touch buy/scratch/collect checks in BlueStacks.
+The localhost page now plays the Unity WebGL game and links both downloads.
+Browser loading, buy/scratch/collect and save restoration after reload passed.
+Balance tables remain provisional and many
+original systems remain unreconstructed. Read CURRENT_STATUS.txt for the
+latest Android build result and next steps.
+
+PROMPT TO CONTINUE WHEN READY
+
+  Read TRANSFER_TO_ANOTHER_PC.txt and rea-analysis/CURRENT_STATUS.txt.
+  This is the transferred Scritchy Scratchy reconstruction workspace.
+  Continue in ScritchyScratchyRebuild2. First validate compilation and the
+  save/purchase/scratch/payout loop, then produce and test a working build.
+  Keep unverified original rules and incomplete systems clearly documented.

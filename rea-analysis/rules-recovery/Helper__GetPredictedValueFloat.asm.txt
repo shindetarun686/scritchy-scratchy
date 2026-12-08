@@ -1,0 +1,13 @@
+{"metadata_index": 55709, "token": "0x6000359", "slot": 856, "name": "Helper::GetPredictedValueFloat", "address": "0x21ee560"}
+EXTENT 0x2c (next candidate pointer; not a proven complete function extent)
+021ee560  str      d8, [sp, #-0x10]!
+021ee564  str      x30, [sp, #8]
+021ee568  fmov     s2, s1
+021ee56c  scvtf    s1, w0
+021ee570  fmov     s8, s0
+021ee574  fmov     s0, s2
+021ee578  bl       #0x48a00d0 ; 
+021ee57c  ldr      x30, [sp, #8]
+021ee580  fmul     s0, s0, s8
+021ee584  ldr      d8, [sp], #0x10
+021ee588  ret      

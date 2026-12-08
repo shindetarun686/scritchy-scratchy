@@ -1,0 +1,4 @@
+{"metadata_index": 57413, "token": "0x6000a01", "slot": 2560, "name": "SymbolData::GetValue", "address": "0x224cae4"}
+EXTENT 0x8 (next module pointer; may include padding or omit cold blocks)
+0224cae4  mov      x1, xzr
+0224cae8  b        #0x21d1828 ; 

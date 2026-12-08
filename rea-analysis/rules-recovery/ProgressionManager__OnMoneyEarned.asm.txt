@@ -1,0 +1,76 @@
+{"metadata_index": 56775, "token": "0x6000783", "slot": 1922, "name": "ProgressionManager::OnMoneyEarned", "address": "0x221debc"}
+EXTENT 0x128 (next candidate pointer; not a proven complete function extent)
+0221debc  str      d8, [sp, #-0x20]!
+0221dec0  str      x30, [sp, #8]
+0221dec4  stp      x20, x19, [sp, #0x10]
+0221dec8  fmov     d8, d0
+0221decc  adrp     x20, #0x4e3c000
+0221ded0  mov      x19, x0
+0221ded4  ldrb     w8, [x20, #0xb72]
+0221ded8  tbnz     w8, #0, #0x221def0
+0221dedc  adrp     x0, #0x4b5a000
+0221dee0  ldr      x0, [x0, #0x918]
+0221dee4  bl       #0x20bca2c ; 
+0221dee8  mov      w8, #1
+0221deec  strb     w8, [x20, #0xb72]
+0221def0  ldr      x8, [x19, #0x68]
+0221def4  cbz      x8, #0x221dfd0
+0221def8  adrp     x20, #0x4b5a000
+0221defc  ldr      x20, [x20, #0x918]
+0221df00  ldr      x0, [x20]
+0221df04  ldr      w8, [x0, #0xe4]
+0221df08  cbnz     w8, #0x221df10
+0221df0c  bl       #0x20bcba8 ; 
+0221df10  bl       #0x221d4c0 ; SaveData::get_Current
+0221df14  cbz      x0, #0x221dfe0
+0221df18  ldr      x0, [x0, #0x38]
+0221df1c  cbz      x0, #0x221dfe0
+0221df20  fmov     d0, d8
+0221df24  mov      x1, xzr
+0221df28  bl       #0x2234c20 ; PrestigeLayerOneData::AddTotalMoneyEarnedThisProgressionGoal
+0221df2c  bl       #0x221d4c0 ; SaveData::get_Current
+0221df30  cbz      x0, #0x221dfe0
+0221df34  ldr      x0, [x0, #0x38]
+0221df38  cbz      x0, #0x221dfe0
+0221df3c  mov      x1, xzr
+0221df40  bl       #0x2234b50 ; PrestigeLayerOneData::GetTotalMoneyEarnedThisProgressionGoal
+0221df44  ldr      x8, [x19, #0x68]
+0221df48  cbz      x8, #0x221dfe0
+0221df4c  ldr      d1, [x8, #0x10]
+0221df50  fcmp     d0, d1
+0221df54  b.lt     #0x221dfbc
+0221df58  ldr      x0, [x20]
+0221df5c  ldr      w8, [x0, #0xe4]
+0221df60  cbnz     w8, #0x221df68
+0221df64  bl       #0x20bcba8 ; 
+0221df68  bl       #0x221d4c0 ; SaveData::get_Current
+0221df6c  cbz      x0, #0x221dfe0
+0221df70  ldr      x8, [x19, #0x68]
+0221df74  cbz      x8, #0x221dfe0
+0221df78  ldr      x9, [x0, #0x38]
+0221df7c  cbz      x9, #0x221dfe0
+0221df80  ldr      d0, [x8, #0x10]
+0221df84  str      d0, [x9, #0x58]
+0221df88  bl       #0x221d4c0 ; SaveData::get_Current
+0221df8c  cbz      x0, #0x221dfe0
+0221df90  ldr      x0, [x0, #0x38]
+0221df94  cbz      x0, #0x221dfe0
+0221df98  movi     d0, #0000000000000000
+0221df9c  mov      x1, xzr
+0221dfa0  bl       #0x2234bb4 ; PrestigeLayerOneData::SetTotalMoneyEarnedThisProgressionGoal
+0221dfa4  ldr      x1, [x19, #0x68]
+0221dfa8  mov      x0, x19
+0221dfac  mov      w2, wzr
+0221dfb0  bl       #0x2226ff8 ; ProgressionManager::ClaimGoalRewards
+0221dfb4  mov      x0, x19
+0221dfb8  bl       #0x222721c ; ProgressionManager::UpdateCurrentGoal
+0221dfbc  mov      x0, x19
+0221dfc0  ldp      x20, x19, [sp, #0x10]
+0221dfc4  ldr      x30, [sp, #8]
+0221dfc8  ldr      d8, [sp], #0x20
+0221dfcc  b        #0x22269f4 ; ProgressionManager::UpdateProgressionBar
+0221dfd0  ldp      x20, x19, [sp, #0x10]
+0221dfd4  ldr      x30, [sp, #8]
+0221dfd8  ldr      d8, [sp], #0x20
+0221dfdc  ret      
+0221dfe0  bl       #0x20bccd4 ; 

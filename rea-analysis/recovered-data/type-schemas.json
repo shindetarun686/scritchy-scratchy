@@ -1,0 +1,38 @@
+{
+  "unity_version": "6000.0.83f1",
+  "types": {},
+  "errors": [
+    {
+      "type": "TicketData",
+      "error": "failed to dump nodes as json"
+    },
+    {
+      "type": "SymbolData",
+      "error": "failed to dump nodes as json"
+    },
+    {
+      "type": "UpgradeData",
+      "error": "failed to dump nodes as json"
+    },
+    {
+      "type": "LoanData",
+      "error": "failed to dump nodes as json"
+    },
+    {
+      "type": "ProgressionGoalData",
+      "error": "failed to dump nodes as json"
+    },
+    {
+      "type": "ProgressionRewardData",
+      "error": "failed to dump nodes as json"
+    },
+    {
+      "type": "CosmeticData",
+      "error": "failed to dump nodes as json"
+    },
+    {
+      "type": "DialogueData",
+      "error": "failed to dump nodes as json"
+    }
+  ]
+}

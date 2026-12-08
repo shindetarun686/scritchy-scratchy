@@ -1,0 +1,459 @@
+{"metadata_index": 57552, "token": "0x6000a8c", "slot": 2699, "name": "Ticket::GenerateSymbols", "address": "0x225247c"}
+EXTENT 0x724 (next module pointer; may include padding or omit cold blocks)
+0225247c  sub      sp, sp, #0xa0
+02252480  stp      x29, x30, [sp, #0x40]
+02252484  stp      x28, x27, [sp, #0x50]
+02252488  stp      x26, x25, [sp, #0x60]
+0225248c  stp      x24, x23, [sp, #0x70]
+02252490  stp      x22, x21, [sp, #0x80]
+02252494  stp      x20, x19, [sp, #0x90]
+02252498  adrp     x23, #0x4e3c000
+0225249c  adrp     x22, #0x4b5d000
+022524a0  adrp     x21, #0x4b5d000
+022524a4  ldrb     w8, [x23, #0xd1b]
+022524a8  ldr      x22, [x22, #0x6f8]
+022524ac  ldr      x21, [x21, #0x700]
+022524b0  mov      x19, x1
+022524b4  mov      x20, x0
+022524b8  tbnz     w8, #0, #0x225262c
+022524bc  adrp     x0, #0x4b5a000
+022524c0  ldr      x0, [x0, #0xea8]
+022524c4  bl       #0x20bca2c ; 
+022524c8  adrp     x0, #0x4b60000
+022524cc  ldr      x0, [x0, #0x3b0]
+022524d0  bl       #0x20bca2c ; 
+022524d4  adrp     x0, #0x4b60000
+022524d8  ldr      x0, [x0, #0x3b8]
+022524dc  bl       #0x20bca2c ; 
+022524e0  adrp     x0, #0x4b60000
+022524e4  ldr      x0, [x0, #0x3c0]
+022524e8  bl       #0x20bca2c ; 
+022524ec  adrp     x0, #0x4b5d000
+022524f0  ldr      x0, [x0, #0x700]
+022524f4  bl       #0x20bca2c ; 
+022524f8  adrp     x0, #0x4b60000
+022524fc  ldr      x0, [x0, #0x3c8]
+02252500  bl       #0x20bca2c ; 
+02252504  adrp     x0, #0x4b5d000
+02252508  ldr      x0, [x0, #0x718]
+0225250c  bl       #0x20bca2c ; 
+02252510  adrp     x0, #0x4b5d000
+02252514  ldr      x0, [x0, #0x6f8]
+02252518  bl       #0x20bca2c ; 
+0225251c  adrp     x0, #0x4b60000
+02252520  ldr      x0, [x0, #0x3d0]
+02252524  bl       #0x20bca2c ; 
+02252528  adrp     x0, #0x4b60000
+0225252c  ldr      x0, [x0, #0x3d8]
+02252530  bl       #0x20bca2c ; 
+02252534  adrp     x0, #0x4b5b000
+02252538  ldr      x0, [x0, #0xd70]
+0225253c  bl       #0x20bca2c ; 
+02252540  adrp     x0, #0x4b5c000
+02252544  ldr      x0, [x0, #0x118]
+02252548  bl       #0x20bca2c ; 
+0225254c  adrp     x0, #0x4b5c000
+02252550  ldr      x0, [x0, #0x120]
+02252554  bl       #0x20bca2c ; 
+02252558  adrp     x0, #0x4b5c000
+0225255c  ldr      x0, [x0, #0x128]
+02252560  bl       #0x20bca2c ; 
+02252564  adrp     x0, #0x4b60000
+02252568  ldr      x0, [x0, #0x3e0]
+0225256c  bl       #0x20bca2c ; 
+02252570  adrp     x0, #0x4b5b000
+02252574  ldr      x0, [x0, #0x2d0]
+02252578  bl       #0x20bca2c ; 
+0225257c  adrp     x0, #0x4b5d000
+02252580  ldr      x0, [x0, #0xe8]
+02252584  bl       #0x20bca2c ; 
+02252588  adrp     x0, #0x4b5c000
+0225258c  ldr      x0, [x0, #0x130]
+02252590  bl       #0x20bca2c ; 
+02252594  adrp     x0, #0x4b60000
+02252598  ldr      x0, [x0, #0x3e8]
+0225259c  bl       #0x20bca2c ; 
+022525a0  adrp     x0, #0x4b60000
+022525a4  ldr      x0, [x0, #0x3f0]
+022525a8  bl       #0x20bca2c ; 
+022525ac  adrp     x0, #0x4b60000
+022525b0  ldr      x0, [x0, #0x3f8]
+022525b4  bl       #0x20bca2c ; 
+022525b8  adrp     x0, #0x4b60000
+022525bc  ldr      x0, [x0, #0x400]
+022525c0  bl       #0x20bca2c ; 
+022525c4  adrp     x0, #0x4b60000
+022525c8  ldr      x0, [x0, #0x408]
+022525cc  bl       #0x20bca2c ; 
+022525d0  adrp     x0, #0x4b60000
+022525d4  ldr      x0, [x0, #0x410]
+022525d8  bl       #0x20bca2c ; 
+022525dc  adrp     x0, #0x4b60000
+022525e0  ldr      x0, [x0, #0x418]
+022525e4  bl       #0x20bca2c ; 
+022525e8  adrp     x0, #0x4b60000
+022525ec  ldr      x0, [x0, #0x420]
+022525f0  bl       #0x20bca2c ; 
+022525f4  adrp     x0, #0x4b60000
+022525f8  ldr      x0, [x0, #0x318]
+022525fc  bl       #0x20bca2c ; 
+02252600  adrp     x0, #0x4b60000
+02252604  ldr      x0, [x0, #0x428]
+02252608  bl       #0x20bca2c ; 
+0225260c  adrp     x0, #0x4b5b000
+02252610  ldr      x0, [x0, #0x8b8]
+02252614  bl       #0x20bca2c ; 
+02252618  adrp     x0, #0x4b60000
+0225261c  ldr      x0, [x0, #0x430]
+02252620  bl       #0x20bca2c ; 
+02252624  mov      w8, #1
+02252628  strb     w8, [x23, #0xd1b]
+0225262c  ldrb     w1, [x20, #0xd0]
+02252630  add      x8, x20, #0x141
+02252634  mov      x0, x20
+02252638  stp      xzr, xzr, [sp, #0x20]
+0225263c  str      xzr, [sp, #0x30]
+02252640  strh     wzr, [x8]
+02252644  bl       #0x2251a18 ; Ticket::SetInfoPanelShown
+02252648  mov      x0, x20
+0225264c  mov      w1, wzr
+02252650  bl       #0x2252e90 ; Ticket::HideTicketMultLabel
+02252654  ldr      x0, [x22]
+02252658  bl       #0x20bccc4 ; 
+0225265c  ldr      x1, [x21]
+02252660  mov      x21, x0
+02252664  bl       #0x31389c0 ; 
+02252668  ldr      x0, [x20, #0xb8]
+0225266c  cbz      x0, #0x2252ab8
+02252670  adrp     x8, #0x4b5c000
+02252674  adrp     x27, #0x4b5c000
+02252678  adrp     x28, #0x4b60000
+0225267c  ldr      x8, [x8, #0x130]
+02252680  adrp     x29, #0x4b60000
+02252684  adrp     x26, #0x4b60000
+02252688  ldr      x27, [x27, #0x120]
+0225268c  ldr      x28, [x28, #0x3d8]
+02252690  ldr      x29, [x29, #0x318]
+02252694  ldr      x26, [x26, #0x3c8]
+02252698  ldr      x1, [x8]
+0225269c  add      x8, sp, #8
+022526a0  bl       #0x3728838 ; 
+022526a4  ldr      x8, [sp, #0x18]
+022526a8  ldur     q0, [sp, #8]
+022526ac  str      x8, [sp, #0x30]
+022526b0  add      x8, sp, #0x20
+022526b4  str      q0, [sp, #0x20]
+022526b8  stp      xzr, x8, [sp, #8]
+022526bc  ldr      x1, [x27]
+022526c0  add      x0, sp, #0x20
+022526c4  bl       #0x328ce50 ; 
+022526c8  tbz      w0, #0, #0x2252a68
+022526cc  ldr      x22, [sp, #0x30]
+022526d0  ldr      x1, [x28]
+022526d4  mov      x0, x19
+022526d8  bl       #0x255fba8 ; 
+022526dc  cbz      x22, #0x2252a9c
+022526e0  ldr      w8, [x22, #0x20]
+022526e4  mov      x23, x0
+022526e8  cmp      w8, #1
+022526ec  b.eq     #0x2252790
+022526f0  cmp      w8, #2
+022526f4  b.ne     #0x2252828
+022526f8  ldr      x0, [x29]
+022526fc  ldr      w8, [x0, #0xe4]
+02252700  cbnz     w8, #0x225270c
+02252704  bl       #0x20bcba8 ; 
+02252708  ldr      x0, [x29]
+0225270c  ldr      x8, [x0, #0xb8]
+02252710  ldr      x24, [x8, #0x20]
+02252714  cbnz     x24, #0x2252770
+02252718  ldr      w9, [x0, #0xe4]
+0225271c  cbnz     w9, #0x225272c
+02252720  bl       #0x20bcba8 ; 
+02252724  ldr      x8, [x29]
+02252728  ldr      x8, [x8, #0xb8]
+0225272c  ldr      x25, [x8]
+02252730  adrp     x8, #0x4b60000
+02252734  ldr      x8, [x8, #0x400]
+02252738  ldr      x0, [x8]
+0225273c  bl       #0x20bccc4 ; 
+02252740  adrp     x8, #0x4b60000
+02252744  mov      x24, x0
+02252748  ldr      x8, [x8, #0x418]
+0225274c  ldr      x2, [x8]
+02252750  mov      x1, x25
+02252754  mov      x3, xzr
+02252758  bl       #0x29d6e4c ; 
+0225275c  ldr      x8, [x29]
+02252760  ldr      x0, [x8, #0xb8]
+02252764  str      x24, [x0, #0x20]!
+02252768  mov      x1, x24
+0225276c  bl       #0x20bc9d8 ; 
+02252770  cbz      x23, #0x2252aa0
+02252774  adrp     x8, #0x4b60000
+02252778  ldr      x8, [x8, #0x3e8]
+0225277c  ldr      x2, [x8]
+02252780  mov      x0, x23
+02252784  mov      x1, x24
+02252788  bl       #0x362d404 ; 
+0225278c  b        #0x225282c ; 
+02252790  ldr      x0, [x29]
+02252794  ldr      w8, [x0, #0xe4]
+02252798  cbnz     w8, #0x22527a4
+0225279c  bl       #0x20bcba8 ; 
+022527a0  ldr      x0, [x29]
+022527a4  ldr      x8, [x0, #0xb8]
+022527a8  ldr      x24, [x8, #0x18]
+022527ac  cbnz     x24, #0x2252808
+022527b0  ldr      w9, [x0, #0xe4]
+022527b4  cbnz     w9, #0x22527c4
+022527b8  bl       #0x20bcba8 ; 
+022527bc  ldr      x8, [x29]
+022527c0  ldr      x8, [x8, #0xb8]
+022527c4  ldr      x25, [x8]
+022527c8  adrp     x8, #0x4b60000
+022527cc  ldr      x8, [x8, #0x400]
+022527d0  ldr      x0, [x8]
+022527d4  bl       #0x20bccc4 ; 
+022527d8  adrp     x8, #0x4b60000
+022527dc  mov      x24, x0
+022527e0  ldr      x8, [x8, #0x410]
+022527e4  ldr      x2, [x8]
+022527e8  mov      x1, x25
+022527ec  mov      x3, xzr
+022527f0  bl       #0x29d6e4c ; 
+022527f4  ldr      x8, [x29]
+022527f8  ldr      x0, [x8, #0xb8]
+022527fc  str      x24, [x0, #0x18]!
+02252800  mov      x1, x24
+02252804  bl       #0x20bc9d8 ; 
+02252808  cbz      x23, #0x2252aa0
+0225280c  adrp     x8, #0x4b60000
+02252810  ldr      x8, [x8, #0x3e8]
+02252814  ldr      x2, [x8]
+02252818  mov      x0, x23
+0225281c  mov      x1, x24
+02252820  bl       #0x362d404 ; 
+02252824  b        #0x225282c ; 
+02252828  cbz      x23, #0x2252ab0
+0225282c  ldr      w8, [x23, #0x18]
+02252830  cbz      w8, #0x2252968
+02252834  ldr      x0, [x29]
+02252838  ldr      w8, [x0, #0xe4]
+0225283c  cbnz     w8, #0x2252848
+02252840  bl       #0x20bcba8 ; 
+02252844  ldr      x0, [x29]
+02252848  ldr      x8, [x0, #0xb8]
+0225284c  ldr      x24, [x8, #0x28]
+02252850  cbnz     x24, #0x22528ac
+02252854  ldr      w9, [x0, #0xe4]
+02252858  cbnz     w9, #0x2252868
+0225285c  bl       #0x20bcba8 ; 
+02252860  ldr      x8, [x29]
+02252864  ldr      x8, [x8, #0xb8]
+02252868  ldr      x25, [x8]
+0225286c  adrp     x8, #0x4b60000
+02252870  ldr      x8, [x8, #0x3e0]
+02252874  ldr      x0, [x8]
+02252878  bl       #0x20bccc4 ; 
+0225287c  adrp     x8, #0x4b60000
+02252880  mov      x24, x0
+02252884  ldr      x8, [x8, #0x420]
+02252888  ldr      x2, [x8]
+0225288c  mov      x1, x25
+02252890  mov      x3, xzr
+02252894  bl       #0x347a14c ; 
+02252898  ldr      x8, [x29]
+0225289c  ldr      x0, [x8, #0xb8]
+022528a0  str      x24, [x0, #0x28]!
+022528a4  mov      x1, x24
+022528a8  bl       #0x20bc9d8 ; 
+022528ac  adrp     x8, #0x4b60000
+022528b0  ldr      x8, [x8, #0x3d0]
+022528b4  ldr      x2, [x8]
+022528b8  mov      x0, x23
+022528bc  mov      x1, x24
+022528c0  bl       #0x25524a8 ; 
+022528c4  adrp     x8, #0x4b5b000
+022528c8  ldr      x8, [x8, #0xd70]
+022528cc  ldr      x1, [x8]
+022528d0  bl       #0x25600a8 ; 
+022528d4  adrp     x8, #0x4b5b000
+022528d8  mov      x24, x0
+022528dc  ldr      x8, [x8, #0x2d0]
+022528e0  ldr      x0, [x8]
+022528e4  ldr      w8, [x0, #0xe4]
+022528e8  cbnz     w8, #0x22528f0
+022528ec  bl       #0x20bcba8 ; 
+022528f0  mov      x0, x24
+022528f4  mov      x1, xzr
+022528f8  bl       #0x21edf94 ; Helper::GetRandomWeightedIndex
+022528fc  mov      w1, w0
+02252900  adrp     x8, #0x4b60000
+02252904  ldr      x8, [x8, #0x3f8]
+02252908  ldr      x2, [x8]
+0225290c  mov      x0, x23
+02252910  bl       #0x362bb68 ; 
+02252914  cbz      x21, #0x2252aa8
+02252918  adrp     x8, #0x4b60000
+0225291c  mov      x23, x0
+02252920  ldr      x8, [x8, #0x3b8]
+02252924  ldr      x2, [x8]
+02252928  mov      x0, x21
+0225292c  mov      x1, x23
+02252930  bl       #0x3139934 ; 
+02252934  tbz      w0, #0, #0x22529f4
+02252938  ldr      x2, [x26]
+0225293c  mov      x0, x21
+02252940  mov      x1, x23
+02252944  bl       #0x31396c0 ; 
+02252948  adrp     x8, #0x4b5d000
+0225294c  ldr      x8, [x8, #0x718]
+02252950  ldr      x3, [x8]
+02252954  add      w2, w0, #1
+02252958  mov      x0, x21
+0225295c  mov      x1, x23
+02252960  bl       #0x313972c ; 
+02252964  b        #0x2252a10 ; 
+02252968  adrp     x9, #0x4b60000
+0225296c  ldr      w8, [x22, #0x20]
+02252970  ldr      x9, [x9, #0x408]
+02252974  str      w8, [sp, #4]
+02252978  ldr      x0, [x9]
+0225297c  add      x1, sp, #4
+02252980  bl       #0x20bcbb0 ; 
+02252984  mov      x1, x0
+02252988  adrp     x8, #0x4b60000
+0225298c  ldr      x8, [x8, #0x428]
+02252990  ldr      x0, [x8]
+02252994  mov      x2, xzr
+02252998  bl       #0x39218ec ; 
+0225299c  ldr      x8, [x20, #0x138]
+022529a0  cbz      x8, #0x2252aac
+022529a4  ldr      x2, [x8, #0x10]
+022529a8  adrp     x8, #0x4b5b000
+022529ac  ldr      x8, [x8, #0x8b8]
+022529b0  ldr      x1, [x8]
+022529b4  adrp     x8, #0x4b60000
+022529b8  ldr      x8, [x8, #0x430]
+022529bc  ldr      x3, [x8]
+022529c0  mov      x4, xzr
+022529c4  bl       #0x392bbe0 ; 
+022529c8  adrp     x8, #0x4b5a000
+022529cc  mov      x22, x0
+022529d0  ldr      x8, [x8, #0xea8]
+022529d4  ldr      x0, [x8]
+022529d8  ldr      w8, [x0, #0xe4]
+022529dc  cbnz     w8, #0x22529e4
+022529e0  bl       #0x20bcba8 ; 
+022529e4  mov      x0, x22
+022529e8  mov      x1, xzr
+022529ec  bl       #0x455ff50 ; 
+022529f0  b        #0x22526bc ; 
+022529f4  adrp     x8, #0x4b60000
+022529f8  ldr      x8, [x8, #0x3b0]
+022529fc  ldr      x3, [x8]
+02252a00  mov      x0, x21
+02252a04  mov      x1, x23
+02252a08  mov      w2, #1
+02252a0c  bl       #0x3139740 ; 
+02252a10  cbz      x23, #0x2252aa4
+02252a14  ldr      w8, [x23, #0x2c]
+02252a18  cbz      w8, #0x2252a54
+02252a1c  ldr      x2, [x26]
+02252a20  mov      x0, x21
+02252a24  mov      x1, x23
+02252a28  bl       #0x31396c0 ; 
+02252a2c  ldr      w8, [x23, #0x2c]
+02252a30  cmp      w0, w8
+02252a34  b.lt     #0x2252a54
+02252a38  cbz      x19, #0x2252ab4
+02252a3c  adrp     x8, #0x4b60000
+02252a40  ldr      x8, [x8, #0x3c0]
+02252a44  ldr      x2, [x8]
+02252a48  mov      x0, x19
+02252a4c  mov      x1, x23
+02252a50  bl       #0x314c1e8 ; 
+02252a54  mov      x0, x22
+02252a58  mov      x1, x23
+02252a5c  mov      x2, x20
+02252a60  bl       #0x224e6dc ; SymbolSlot::UpdateData
+02252a64  b        #0x22526bc ; 
+02252a68  adrp     x8, #0x4b5c000
+02252a6c  add      x0, sp, #0x20
+02252a70  ldr      x8, [x8, #0x118]
+02252a74  ldr      x1, [x8]
+02252a78  bl       #0x328ce4c ; 
+02252a7c  ldp      x20, x19, [sp, #0x90]
+02252a80  ldp      x22, x21, [sp, #0x80]
+02252a84  ldp      x24, x23, [sp, #0x70]
+02252a88  ldp      x26, x25, [sp, #0x60]
+02252a8c  ldp      x28, x27, [sp, #0x50]
+02252a90  ldp      x29, x30, [sp, #0x40]
+02252a94  add      sp, sp, #0xa0
+02252a98  ret      
+02252a9c  bl       #0x20bccd4 ; 
+02252aa0  bl       #0x20bccd4 ; 
+02252aa4  bl       #0x20bccd4 ; 
+02252aa8  bl       #0x20bccd4 ; 
+02252aac  bl       #0x20bccd4 ; 
+02252ab0  bl       #0x20bccd4 ; 
+02252ab4  bl       #0x20bccd4 ; 
+02252ab8  bl       #0x20bccd4 ; 
+02252abc  b        #0x2252b48 ; 
+02252ac0  b        #0x2252b48 ; 
+02252ac4  b        #0x2252b48 ; 
+02252ac8  b        #0x2252b48 ; 
+02252acc  b        #0x2252b48 ; 
+02252ad0  b        #0x2252b48 ; 
+02252ad4  b        #0x2252b48 ; 
+02252ad8  b        #0x2252b48 ; 
+02252adc  b        #0x2252b48 ; 
+02252ae0  b        #0x2252b48 ; 
+02252ae4  b        #0x2252b48 ; 
+02252ae8  b        #0x2252b48 ; 
+02252aec  b        #0x2252b48 ; 
+02252af0  b        #0x2252b48 ; 
+02252af4  b        #0x2252b48 ; 
+02252af8  b        #0x2252b48 ; 
+02252afc  b        #0x2252b48 ; 
+02252b00  b        #0x2252b48 ; 
+02252b04  b        #0x2252b48 ; 
+02252b08  b        #0x2252b48 ; 
+02252b0c  b        #0x2252b48 ; 
+02252b10  b        #0x2252b48 ; 
+02252b14  b        #0x2252b48 ; 
+02252b18  b        #0x2252b48 ; 
+02252b1c  b        #0x2252b48 ; 
+02252b20  b        #0x2252b48 ; 
+02252b24  b        #0x2252b48 ; 
+02252b28  b        #0x2252b48 ; 
+02252b2c  b        #0x2252b48 ; 
+02252b30  b        #0x2252b48 ; 
+02252b34  b        #0x2252b48 ; 
+02252b38  b        #0x2252b48 ; 
+02252b3c  b        #0x2252b48 ; 
+02252b40  b        #0x2252b48 ; 
+02252b44  b        #0x2252b48 ; 
+02252b48  mov      x19, x0
+02252b4c  cmp      w1, #1
+02252b50  b.ne     #0x2252b8c
+02252b54  mov      x0, x19
+02252b58  bl       #0x48a0040 ; 
+02252b5c  ldr      x19, [x0]
+02252b60  str      x19, [sp, #8]
+02252b64  bl       #0x48a0050 ; 
+02252b68  adrp     x8, #0x4b5c000
+02252b6c  ldr      x0, [sp, #0x10]
+02252b70  ldr      x8, [x8, #0x118]
+02252b74  ldr      x1, [x8]
+02252b78  bl       #0x328ce4c ; 
+02252b7c  cbz      x19, #0x2252a7c
+02252b80  mov      x0, x19
+02252b84  bl       #0x20bcccc ; 
+02252b88  mov      x19, x0
+02252b8c  add      x0, sp, #8
+02252b90  bl       #0x1dc7314 ; 
+02252b94  mov      x0, x19
+02252b98  bl       #0x21ab53c ; 
+02252b9c  bl       #0x1dc6c00 ; 

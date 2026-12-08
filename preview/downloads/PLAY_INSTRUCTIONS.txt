@@ -1,0 +1,34 @@
+SCRITCHY RECREATION - DEVELOPMENT BUILD
+
+Windows:
+  Extract the entire ScritchyRecreation-Windows.zip into a folder.
+  Open ScritchyRecreation.exe. Keep the *_Data folder, UnityPlayer.dll and
+  MonoBleedingEdge next to the executable.
+
+Android:
+  Install ScritchyRecreation.apk on Android 8 or newer, or in BlueStacks.
+  It installs separately from the original as Scritchy Recreation.
+  Package/signature and a touch buy/scratch/collect check passed in BlueStacks.
+  Initial startup was slow on this emulator; allow the menu to appear.
+
+Web:
+  Run START_WEB_DEMO.bat from the workspace root, then open
+  http://127.0.0.1:8765/ and click Play web demo. Unity is not needed to play.
+  Browser buy/scratch/collect and saved-progress restoration passed.
+
+Playing:
+  Play -> click Day Job in the left shop -> hold and drag across the plate.
+  Once it is clean, click Collect. Complete more tickets to unlock cards.
+  Gadgets contains tool, desk capacity, bot and luck upgrades.
+  Settings contains immediate music/sound controls. Escape closes a popup
+  or returns to the menu. Save & Menu and closing the window save progress.
+  The top '=' button opens progress/prestige.
+
+This is a working reconstruction milestone, not the complete original game.
+It uses recovered original artwork, the Perfect DOS VGA 437 font and Day Job
+intro/loop plus sound effects. Balance values and most unlock thresholds are
+provisional; original challenges, endings, loans, cosmetics and many gadgets
+still need reconstruction. See rea-analysis/BUILD_PLAN.md for current status.
+
+preview/index.html now runs the Unity WebGL game and links native downloads.
+Use Save & Menu to save progress in the browser before leaving.

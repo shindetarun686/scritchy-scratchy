@@ -1,0 +1,7595 @@
+[
+  {
+    "file": "sharedassets2.assets.split0",
+    "serialized_file": "sharedassets2.assets",
+    "path_id": 11,
+    "unity_class": "TextAsset",
+    "byte_start": 7238384,
+    "byte_size": 848,
+    "raw_sha256": "1375ad715d88d93d235680797d0872a6ee18d7b677877de6ae5e467aac34da1d",
+    "name": "LuckyBagData",
+    "payload_path": "text-assets\\sharedassets2.assets.split0__11__LuckyBagData.json",
+    "payload_sha256": "7a4b555f8f531e81bee2852df4fae55ee6095ae6670502520520c45ea630bec4",
+    "payload_bytes": 825,
+    "parsed": {
+      "Brown Bag": {
+        "id": "Brown Bag",
+        "price": 2.0,
+        "minCount": 1,
+        "maxCount": 2,
+        "tickets": "Day Job(75%), Two Win(25%)"
+      },
+      "Blue Bag": {
+        "id": "Blue Bag",
+        "price": 50.0,
+        "minCount": 1,
+        "maxCount": 3,
+        "tickets": "Day Job(10%), Two Win(15%), Mini Scratch(55%), Apple Tree(20%)"
+      },
+      "Purple Bag": {
+        "id": "Purple Bag",
+        "price": 5000.0,
+        "minCount": 1,
+        "maxCount": 3,
+        "tickets": "Two Win(5%), Mini Scratch(20%), Apple Tree(50%), Quick Cash(20%), Lucky Cat(5%)"
+      },
+      "Gold Bag": {
+        "id": "Gold Bag",
+        "price": 300000.0,
+        "minCount": 2,
+        "maxCount": 5,
+        "tickets": "Mini Scratch(10%), Apple Tree(10%), Quick Cash(15%), Lucky Cat(40%), Sand Dollars(15%), Scratch My Back(10%)"
+      },
+      "Diamond Bag": {
+        "id": "Diamond Bag",
+        "price": 250000000.0,
+        "minCount": 3,
+        "maxCount": 6,
+        "tickets": "Apple Tree(10%), Quick Cash(10%), Lucky Cat(10%), Sand Dollars(25%), Scratch My Back(25%), Snake Eyes(15%), The Bomb(5%)"
+      }
+    }
+  },
+  {
+    "file": "sharedassets2.assets.split0",
+    "serialized_file": "sharedassets2.assets",
+    "path_id": 12,
+    "unity_class": "TextAsset",
+    "byte_start": 7239232,
+    "byte_size": 5880,
+    "raw_sha256": "acb48ae5d2a3262a3dc41178e4c477daa387e2964ee89df0bad4f5f49054891a",
+    "name": "PerkData",
+    "payload_path": "text-assets\\sharedassets2.assets.split0__12__PerkData.json",
+    "payload_sha256": "30bbbcf2fd5370aca1d3f207b959c29c530786fe897650808260a3a9e16be486",
+    "payload_bytes": 5862,
+    "parsed": {
+      "Night Market": {
+        "id": "Night Market",
+        "type": "NightMarket",
+        "description": "Spend your tokens at the night market",
+        "price": 5,
+        "priceIncrease": 1.0,
+        "count": 1,
+        "value": 0.0
+      },
+      "Starter Kit": {
+        "id": "Starter Kit",
+        "type": "StarterKit",
+        "description": "Start with Scratch Bot",
+        "price": 1,
+        "priceIncrease": 1.0,
+        "count": 1,
+        "value": 0.0
+      },
+      "Jackpot Power": {
+        "id": "Jackpot Power",
+        "type": "JackpotPower",
+        "description": "+1 JP on jackpots",
+        "price": 2,
+        "priceIncrease": 2.0,
+        "count": 5,
+        "value": 1.0
+      },
+      "Tool Belt": {
+        "id": "Tool Belt",
+        "type": "ToolBelt",
+        "description": "Start with {y}",
+        "price": 1,
+        "priceIncrease": 2.0,
+        "count": 5,
+        "value": 1.0
+      },
+      "Self Made Millionaire": {
+        "id": "Self Made Millionaire",
+        "type": "SelfMadeMillionaire",
+        "description": "+20% for manually scratched tickets",
+        "price": 2,
+        "priceIncrease": 2.0,
+        "count": 10,
+        "value": 20.0
+      },
+      "Booster Kit": {
+        "id": "Booster Kit",
+        "type": "BoosterKit",
+        "description": "Scratch Bot starts with more capacity, strength and speed",
+        "price": 2,
+        "priceIncrease": 1.5,
+        "count": 5,
+        "value": 1.0
+      },
+      "Recycling": {
+        "id": "Recycling",
+        "type": "Recycling",
+        "description": "Trashing winning tickets gives 3x XP",
+        "price": 1,
+        "priceIncrease": 3.0,
+        "count": 5,
+        "value": 3.0
+      },
+      "Less is More": {
+        "id": "Less is More",
+        "type": "LessIsMore",
+        "description": "+30% on tickets without jackpots",
+        "price": 2,
+        "priceIncrease": 1.5,
+        "count": 10,
+        "value": 30.0
+      },
+      "Ignorance is Bliss": {
+        "id": "Ignorance is Bliss",
+        "type": "IgnoranceIsBliss",
+        "description": "+10% for each completely unscratched symbol spot",
+        "price": 1,
+        "priceIncrease": 2.0,
+        "count": 5,
+        "value": 10.0
+      },
+      "Big Winner": {
+        "id": "Big Winner",
+        "type": "BigWinner",
+        "description": "+15% for jackpots",
+        "price": 1,
+        "priceIncrease": 2.0,
+        "count": 7,
+        "value": 15.0
+      },
+      "Completionist": {
+        "id": "Completionist",
+        "type": "Completionist",
+        "description": "+20% on fully scratched tickets",
+        "price": 3,
+        "priceIncrease": 1.5,
+        "count": 5,
+        "value": 20.0
+      },
+      "Electric Fan": {
+        "id": "Electric Fan",
+        "type": "ElectricFan",
+        "description": "Adds a battery to your fan to keep it blowing for longer",
+        "price": 8,
+        "priceIncrease": 1.0,
+        "count": 1,
+        "value": 0.0
+      },
+      "Clean Freak": {
+        "id": "Clean Freak",
+        "type": "CleanFreak",
+        "description": "+20% on Day Job for every time it's leveled up",
+        "price": 10,
+        "priceIncrease": 1.5,
+        "count": 10,
+        "value": 20.0
+      },
+      "Smart Investment": {
+        "id": "Smart Investment",
+        "type": "SmartInvestment",
+        "description": "+10% per ticket level",
+        "price": 15,
+        "priceIncrease": 2.0,
+        "count": 5,
+        "value": 10.0
+      },
+      "Learn by Doing": {
+        "id": "Learn by Doing",
+        "type": "LearnByDoing",
+        "description": "Manually scratched tickets give 3x XP",
+        "price": 25,
+        "priceIncrease": 2.0,
+        "count": 5,
+        "value": 3.0
+      },
+      "Air Condition": {
+        "id": "Air Condition",
+        "type": "AirCondition",
+        "description": "Start with Fan",
+        "price": 30,
+        "priceIncrease": 1.0,
+        "count": 1,
+        "value": 0.0
+      },
+      "Pet Lover": {
+        "id": "Pet Lover",
+        "type": "PetLover",
+        "description": "Start with Mundo",
+        "price": 50,
+        "priceIncrease": 1.0,
+        "count": 1,
+        "value": 0.0
+      },
+      "Dishwasher": {
+        "id": "Dishwasher",
+        "type": "Dishwasher",
+        "description": "Scratch Bot can wash plates",
+        "price": 40,
+        "priceIncrease": 1.0,
+        "count": 1,
+        "value": 0.0
+      },
+      "Magic": {
+        "id": "Magic",
+        "type": "Magic",
+        "description": "Start with Spell Book",
+        "price": 35,
+        "priceIncrease": 1.0,
+        "count": 1,
+        "value": 0.0
+      },
+      "Shopping Spree": {
+        "id": "Shopping Spree",
+        "type": "ShoppingSpree",
+        "description": "Unlocks bulk buying for tickets",
+        "price": 60,
+        "priceIncrease": 1.0,
+        "count": 1,
+        "value": 0.0
+      },
+      "Refund": {
+        "id": "Refund",
+        "type": "Refund",
+        "description": "5% chance for trashed tickets to be refunded with a new ticket",
+        "price": 10,
+        "priceIncrease": 1.5,
+        "count": 10,
+        "value": 5.0
+      },
+      "Soft Hands": {
+        "id": "Soft Hands",
+        "type": "SoftHands",
+        "description": "20% less chance to break dishes",
+        "price": 5,
+        "priceIncrease": 1.5,
+        "count": 5,
+        "value": 20.0
+      },
+      "Collector": {
+        "id": "Collector",
+        "type": "Collector",
+        "description": "+5% per different type of ticket on the table",
+        "price": 70,
+        "priceIncrease": 1.5,
+        "count": 10,
+        "value": 5.0
+      },
+      "Loan Shark": {
+        "id": "Loan Shark",
+        "type": "LoanShark",
+        "description": "Winnings are multiplied by the amount of loans you have",
+        "price": 150,
+        "priceIncrease": 1.0,
+        "count": 1,
+        "value": 0.0
+      },
+      "Experienced": {
+        "id": "Experienced",
+        "type": "Experienced",
+        "description": "Increase ticket max level by 10",
+        "price": 200,
+        "priceIncrease": 1.5,
+        "count": 5,
+        "value": 10.0
+      },
+      "Picky Eater": {
+        "id": "Picky Eater",
+        "type": "PickyEater",
+        "description": "Mundo trashes bad tickets",
+        "price": 250,
+        "priceIncrease": 1.0,
+        "count": 1,
+        "value": 0.0
+      },
+      "Fully Automated": {
+        "id": "Fully Automated",
+        "type": "FullyAutomated",
+        "description": "Start with Subscription Bot",
+        "price": 350,
+        "priceIncrease": 1.0,
+        "count": 1,
+        "value": 0.0
+      },
+      "Fine Dining": {
+        "id": "Fine Dining",
+        "type": "FineDining",
+        "description": "Adds a jackpot and a super jackpot to Day Job",
+        "price": 120,
+        "priceIncrease": 1.0,
+        "count": 1,
+        "value": 0.0
+      },
+      "Built Different": {
+        "id": "Built Different",
+        "type": "BuiltDifferent",
+        "description": "15% less XP required to level up tickets",
+        "price": 250,
+        "priceIncrease": 1.0,
+        "count": 5,
+        "value": 15.0
+      },
+      "Hotkeys": {
+        "id": "Hotkeys",
+        "type": "Hotkeys",
+        "description": "Claim reward: {claimButton}\nTrash ticket: {trashButton}\nBulk Buy: {multiBuyButtons}\nUse spell: {spellButton}",
+        "price": 1000,
+        "priceIncrease": 1.0,
+        "count": 1,
+        "value": 0.0
+      },
+      "PlateMaster5000": {
+        "id": "PlateMaster5000",
+        "type": "PlateMaster5000",
+        "description": "Day job has no level cap and levels up twice as fast",
+        "price": 750,
+        "priceIncrease": 1.0,
+        "count": 1,
+        "value": 2.0
+      },
+      "Muscle Memory": {
+        "id": "Muscle Memory",
+        "type": "MuscleMemory",
+        "description": "Permanently unlocked after dying once.\n\n+25% on all tickets",
+        "price": 0,
+        "priceIncrease": 1.0,
+        "count": 1,
+        "value": 25.0
+      },
+      "Allowance": {
+        "id": "Allowance",
+        "type": "Allowance",
+        "description": "Permanently unlocked after dying twice.\n\nStart with $100",
+        "price": 0,
+        "priceIncrease": 1.0,
+        "count": 1,
+        "value": 100.0
+      },
+      "Super Lucky": {
+        "id": "Super Lucky",
+        "type": "SuperLucky",
+        "description": "Permanently unlocked after dying three times.\n\nSuper jackpots are less rare ",
+        "price": 0,
+        "priceIncrease": 1.0,
+        "count": 1,
+        "value": 0.0
+      },
+      "Time Travel": {
+        "id": "Time Travel",
+        "type": "TimeTravel",
+        "description": "Permanently unlocked after dying four times.\n\nStart with Egg Timer",
+        "price": 0,
+        "priceIncrease": 1.0,
+        "count": 1,
+        "value": 0.0
+      }
+    }
+  },
+  {
+    "file": "sharedassets2.assets.split0",
+    "serialized_file": "sharedassets2.assets",
+    "path_id": 13,
+    "unity_class": "TextAsset",
+    "byte_start": 7245120,
+    "byte_size": 6420,
+    "raw_sha256": "fab1a97440ee31c13444c40bb034a0f4c7eaa9e7d1193359e7def8ef87b0ecea",
+    "name": "ProgressionGoalData",
+    "payload_path": "text-assets\\sharedassets2.assets.split0__13__ProgressionGoalData.json",
+    "payload_sha256": "26aeb1d3ff144bf2400d5ff51b5766151c90afcaedecadb2f02ef29356330dcb",
+    "payload_bytes": 6391,
+    "parsed": [
+      {
+        "moneyNeeded": 3.0,
+        "rewards": [
+          {
+            "type": "Gadget",
+            "id": "Trash Can",
+            "dialogue": "",
+            "condition": "",
+            "instantClaim": "Allowance"
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 10.0,
+        "rewards": [
+          {
+            "type": "Custom Table Item",
+            "id": "Act 1 Catalog",
+            "dialogue": "dayJob",
+            "condition": "",
+            "instantClaim": "Allowance"
+          },
+          {
+            "type": "Ticket",
+            "id": "Two Win",
+            "dialogue": "",
+            "condition": "",
+            "instantClaim": "Allowance"
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 50.0,
+        "rewards": [
+          {
+            "type": "Custom Table Item",
+            "id": "Upgrade Catalog",
+            "dialogue": "upgrades",
+            "condition": "",
+            "instantClaim": "Allowance"
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 100.0,
+        "rewards": [
+          {
+            "type": "Ticket",
+            "id": "Mini Scratch",
+            "dialogue": "newTicket",
+            "condition": "",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 1000.0,
+        "rewards": [
+          {
+            "type": "Gadget",
+            "id": "Scratch Bot",
+            "dialogue": "scratchBot",
+            "condition": "",
+            "instantClaim": "Starter Kit"
+          },
+          {
+            "type": "Gadget",
+            "id": "Scratch Bot Speed",
+            "dialogue": "",
+            "condition": "",
+            "instantClaim": "Starter Kit"
+          },
+          {
+            "type": "Gadget",
+            "id": "Scratch Bot Capacity",
+            "dialogue": "",
+            "condition": "",
+            "instantClaim": "Starter Kit"
+          },
+          {
+            "type": "Gadget",
+            "id": "Scratch Bot Strength",
+            "dialogue": "",
+            "condition": "",
+            "instantClaim": "Starter Kit"
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 2000.0,
+        "rewards": [
+          {
+            "type": "Ticket",
+            "id": "Apple Tree",
+            "dialogue": "",
+            "condition": "",
+            "instantClaim": ""
+          },
+          {
+            "type": "Dialogue",
+            "id": "appleTreeWorms",
+            "dialogue": "",
+            "condition": "",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 10000.0,
+        "rewards": [
+          {
+            "type": "Ticket",
+            "id": "Quick Cash",
+            "dialogue": "",
+            "condition": "",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 50000.0,
+        "rewards": [
+          {
+            "type": "Gadget",
+            "id": "Fan",
+            "dialogue": "fanUnlock",
+            "condition": "",
+            "instantClaim": "Air Condition"
+          },
+          {
+            "type": "Gadget",
+            "id": "Fan Speed",
+            "dialogue": "",
+            "condition": "",
+            "instantClaim": "Air Condition"
+          },
+          {
+            "type": "Gadget",
+            "id": "Fan Battery",
+            "dialogue": "",
+            "condition": "Electric Fan",
+            "instantClaim": "Air Condition"
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 100000.0,
+        "rewards": [
+          {
+            "type": "Gadget",
+            "id": "Sticky Mat",
+            "dialogue": "stickyMat",
+            "condition": "",
+            "instantClaim": "Air Condition"
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 300000.0,
+        "rewards": [
+          {
+            "type": "Ticket",
+            "id": "Lucky Cat",
+            "dialogue": "",
+            "condition": "",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 50000000.0,
+        "rewards": [
+          {
+            "type": "Ticket",
+            "id": "Final Chance",
+            "dialogue": "",
+            "condition": "Act 1",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 20000000.0,
+        "rewards": [
+          {
+            "type": "Custom Table Item",
+            "id": "Act 2 Catalog",
+            "dialogue": "prestigeUnlock",
+            "condition": "Act 2+",
+            "instantClaim": ""
+          },
+          {
+            "type": "Ticket",
+            "id": "Sand Dollars",
+            "dialogue": "",
+            "condition": "Act 2+",
+            "instantClaim": ""
+          },
+          {
+            "type": "Mechanic",
+            "id": "Prestige Button",
+            "dialogue": "",
+            "condition": "Act 2+",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 100000000.0,
+        "rewards": [
+          {
+            "type": "Gadget",
+            "id": "Badge Collection",
+            "dialogue": "badgeCollection",
+            "condition": "Act 2+",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 500000000.0,
+        "rewards": [
+          {
+            "type": "Ticket",
+            "id": "Scratch My Back",
+            "dialogue": "",
+            "condition": "Act 2+",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 2000000000.0,
+        "rewards": [
+          {
+            "type": "Gadget",
+            "id": "Mundo",
+            "dialogue": "mundo",
+            "condition": "Act 2+",
+            "instantClaim": "Pet Lover"
+          },
+          {
+            "type": "Gadget",
+            "id": "Mundo Speed",
+            "dialogue": "",
+            "condition": "Act 2+",
+            "instantClaim": "Pet Lover"
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 10000000000.0,
+        "rewards": [
+          {
+            "type": "Ticket",
+            "id": "Snake Eyes",
+            "dialogue": "",
+            "condition": "Act 2+",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 200000000000.0,
+        "rewards": [
+          {
+            "type": "Ticket",
+            "id": "The Bomb",
+            "dialogue": "",
+            "condition": "Act 2+",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 5000000000000.0,
+        "rewards": [
+          {
+            "type": "Ticket",
+            "id": "Final Chance_2",
+            "dialogue": "",
+            "condition": "Act 2",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 200000000000000.0,
+        "rewards": [
+          {
+            "type": "Custom Table Item",
+            "id": "Act 3 Catalog",
+            "dialogue": "catalogue3",
+            "condition": "Act 3+",
+            "instantClaim": ""
+          },
+          {
+            "type": "Ticket",
+            "id": "Bank Break",
+            "dialogue": "",
+            "condition": "Act 3+",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 1000000000000000.0,
+        "rewards": [
+          {
+            "type": "Gadget",
+            "id": "Spell Book",
+            "dialogue": "spellBook",
+            "condition": "Act 3+",
+            "instantClaim": "Magic"
+          },
+          {
+            "type": "Gadget",
+            "id": "Spell Charge Speed",
+            "dialogue": "",
+            "condition": "Act 3+",
+            "instantClaim": "Magic"
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 1e+16,
+        "rewards": [
+          {
+            "type": "Ticket",
+            "id": "Xmas Countdown",
+            "dialogue": "",
+            "condition": "Act 3+",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 1e+17,
+        "rewards": [
+          {
+            "type": "Gadget",
+            "id": "Subscription Bot",
+            "dialogue": "subscriptionBot",
+            "condition": "Act 3+",
+            "instantClaim": "Fully Automated"
+          },
+          {
+            "type": "Gadget",
+            "id": "Buying Speed",
+            "dialogue": "",
+            "condition": "Act 3+",
+            "instantClaim": "Fully Automated"
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 5e+17,
+        "rewards": [
+          {
+            "type": "Ticket",
+            "id": "Thrift Store",
+            "dialogue": "",
+            "condition": "Act 3+",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 2e+19,
+        "rewards": [
+          {
+            "type": "Ticket",
+            "id": "Berry Picking",
+            "dialogue": "",
+            "condition": "Act 3+",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 1e+21,
+        "rewards": [
+          {
+            "type": "Ticket",
+            "id": "Final Chance_3",
+            "dialogue": "",
+            "condition": "Act 3",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 1e+23,
+        "rewards": [
+          {
+            "type": "Custom Table Item",
+            "id": "Act 4 Catalog",
+            "dialogue": "catalogue4",
+            "condition": "Act 4+",
+            "instantClaim": ""
+          },
+          {
+            "type": "Ticket",
+            "id": "Trick or Treat",
+            "dialogue": "",
+            "condition": "Act 4+",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 1e+24,
+        "rewards": [
+          {
+            "type": "Gadget",
+            "id": "Egg Timer",
+            "dialogue": "eggTimer",
+            "condition": "Act 4+",
+            "instantClaim": "Time Travel"
+          },
+          {
+            "type": "Gadget",
+            "id": "Timer Capacity",
+            "dialogue": "",
+            "condition": "Act 4+",
+            "instantClaim": "Time Travel"
+          },
+          {
+            "type": "Gadget",
+            "id": "Timer Charge",
+            "dialogue": "",
+            "condition": "Act 4+",
+            "instantClaim": "Time Travel"
+          },
+          {
+            "type": "Gadget",
+            "id": "Warp Speed",
+            "dialogue": "",
+            "condition": "Act 4+",
+            "instantClaim": "Time Travel"
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 4.999999999999999e+24,
+        "rewards": [
+          {
+            "type": "Ticket",
+            "id": "Slot Machine",
+            "dialogue": "",
+            "condition": "Act 4+",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 8e+26,
+        "rewards": [
+          {
+            "type": "Ticket",
+            "id": "To the Moon",
+            "dialogue": "",
+            "condition": "Act 4+",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 3e+28,
+        "rewards": [
+          {
+            "type": "Ticket",
+            "id": "Booster Pack",
+            "dialogue": "",
+            "condition": "Act 4+",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 1e+30,
+        "rewards": [
+          {
+            "type": "Custom Table Item",
+            "id": "Act 5 Catalog",
+            "dialogue": "catalogue5",
+            "condition": "All Challenges Completed",
+            "instantClaim": ""
+          },
+          {
+            "type": "Ticket",
+            "id": "Runestone",
+            "dialogue": "",
+            "condition": "All Challenges Completed",
+            "instantClaim": ""
+          },
+          {
+            "type": "Ticket",
+            "id": "Final Chance_4",
+            "dialogue": "",
+            "condition": "Act 4+",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 1e+37,
+        "rewards": [
+          {
+            "type": "Ticket",
+            "id": "Hand of Death",
+            "dialogue": "",
+            "condition": "All Challenges Completed",
+            "instantClaim": ""
+          }
+        ]
+      },
+      {
+        "moneyNeeded": 1e+41,
+        "rewards": [
+          {
+            "type": "Ticket",
+            "id": "Internal Documents",
+            "dialogue": "",
+            "condition": "All Challenges Completed",
+            "instantClaim": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "sharedassets2.assets.split0",
+    "serialized_file": "sharedassets2.assets",
+    "path_id": 14,
+    "unity_class": "TextAsset",
+    "byte_start": 7251552,
+    "byte_size": 548,
+    "raw_sha256": "56b74c1966ee9bd3482edc666f18bdb5af637a2beec24df47d90a870c9e7e17c",
+    "name": "ShuffleTierData",
+    "payload_path": "text-assets\\sharedassets2.assets.split0__14__ShuffleTierData.json",
+    "payload_sha256": "33e38c793931717c49fd28e623c8ed86b24b8064a991765e10eb10d1ae858170",
+    "payload_bytes": 523,
+    "parsed": {
+      "Tier1": {
+        "id": "Tier1",
+        "price": 10.0,
+        "baseLuck": 3,
+        "tickets": "Two Win, Trick or Treat, Final Chance"
+      },
+      "Tier2": {
+        "id": "Tier2",
+        "price": 2000.0,
+        "baseLuck": 3,
+        "tickets": "Mini Scratch, Apple Tree, Lucky Cat, Thrift Store, To the Moon"
+      },
+      "Tier3": {
+        "id": "Tier3",
+        "price": 400000.0,
+        "baseLuck": 3,
+        "tickets": "Quick Cash, Scratch My Back, The Bomb"
+      },
+      "Tier4": {
+        "id": "Tier4",
+        "price": 80000000.0,
+        "baseLuck": 3,
+        "tickets": "Sand Dollars, Berry Picking, Slot Machine"
+      },
+      "Tier5": {
+        "id": "Tier5",
+        "price": 16000000000.0,
+        "baseLuck": 3,
+        "tickets": "Xmas Countdown"
+      }
+    }
+  },
+  {
+    "file": "sharedassets2.assets.split0",
+    "serialized_file": "sharedassets2.assets",
+    "path_id": 15,
+    "unity_class": "TextAsset",
+    "byte_start": 7252112,
+    "byte_size": 2996,
+    "raw_sha256": "fd374473df758db9651bc223bad55fb13e7f8b1d18c7e2861c69816e3610c43a",
+    "name": "CosmeticsData",
+    "payload_path": "text-assets\\sharedassets2.assets.split0__15__CosmeticsData.json",
+    "payload_sha256": "d48abdcc57745dda4174220961736ce0a959d9debd8b059b0e20cab8dbed3899",
+    "payload_bytes": 2969,
+    "parsed": {
+      "Cream_Phone": {
+        "id": "Cream_Phone",
+        "displayName": "Cream phone",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 0,
+        "price": 3.0
+      },
+      "Blue_Phone": {
+        "id": "Blue_Phone",
+        "displayName": "Blue phone",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 0,
+        "price": 20.0
+      },
+      "Golden_Phone": {
+        "id": "Golden_Phone",
+        "displayName": "Golden phone",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 4428640,
+        "price": 0.0
+      },
+      "Pink_Trash Can": {
+        "id": "Pink_Trash Can",
+        "displayName": "Pink trash can",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 0,
+        "price": 12.0
+      },
+      "Rusty_Trash Can": {
+        "id": "Rusty_Trash Can",
+        "displayName": "Rusty trash can",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 0,
+        "price": 20.0
+      },
+      "Galaxy_Trash Can": {
+        "id": "Galaxy_Trash Can",
+        "displayName": "Galaxy trash can",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 0,
+        "price": 30.0
+      },
+      "Golden_Trash Can": {
+        "id": "Golden_Trash Can",
+        "displayName": "Golden trash can",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 4428640,
+        "price": 0.0
+      },
+      "Golden_Scratch Bot": {
+        "id": "Golden_Scratch Bot",
+        "displayName": "Golden Scratch Bot",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 4428640,
+        "price": 0.0
+      },
+      "Mahogany_Table": {
+        "id": "Mahogany_Table",
+        "displayName": "Mahogany table",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 0,
+        "price": 15.0
+      },
+      "Picnic_Table": {
+        "id": "Picnic_Table",
+        "displayName": "Picnic table",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 0,
+        "price": 25.0
+      },
+      "Astronomy_Table": {
+        "id": "Astronomy_Table",
+        "displayName": "Astronomy table",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 0,
+        "price": 30.0
+      },
+      "Dirty_Table": {
+        "id": "Dirty_Table",
+        "displayName": "Dirty table",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 0,
+        "price": 15.0
+      },
+      "Fancy_Table": {
+        "id": "Fancy_Table",
+        "displayName": "Fancy table",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 0,
+        "price": 80.0
+      },
+      "Golden_Fan": {
+        "id": "Golden_Fan",
+        "displayName": "Golden fan",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 4428640,
+        "price": 0.0
+      },
+      "Love_Fan": {
+        "id": "Love_Fan",
+        "displayName": "Love fan",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 0,
+        "price": 23.0
+      },
+      "Night_Fan": {
+        "id": "Night_Fan",
+        "displayName": "Night fan",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 0,
+        "price": 15.0
+      },
+      "White_Mundo": {
+        "id": "White_Mundo",
+        "displayName": "White Mundo",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 0,
+        "price": 25.0
+      },
+      "Tortoiseshell_Mundo": {
+        "id": "Tortoiseshell_Mundo",
+        "displayName": "Tortoiseshell Mundo",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 0,
+        "price": 45.0
+      },
+      "Grey_Mundo": {
+        "id": "Grey_Mundo",
+        "displayName": "Grey Mundo",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 0,
+        "price": 25.0
+      },
+      "Orange_Mundo": {
+        "id": "Orange_Mundo",
+        "displayName": "Orange Mundo",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 0,
+        "price": 35.0
+      },
+      "Smart_Egg Timer": {
+        "id": "Smart_Egg Timer",
+        "displayName": "Smart egg timer",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 0,
+        "price": 20.0
+      },
+      "Faberge_Egg Timer": {
+        "id": "Faberge_Egg Timer",
+        "displayName": "Faberge egg timer",
+        "unlockCondition": "",
+        "unlockDescription": "",
+        "dlc": 0,
+        "price": 100.0
+      }
+    }
+  },
+  {
+    "file": "sharedassets2.assets.split0",
+    "serialized_file": "sharedassets2.assets",
+    "path_id": 16,
+    "unity_class": "TextAsset",
+    "byte_start": 7255120,
+    "byte_size": 9488,
+    "raw_sha256": "a03c3d960a938054b865a8bfec456f8a0a4ab8bc59d7b862f175e30662bdd700",
+    "name": "UpgradeData",
+    "payload_path": "text-assets\\sharedassets2.assets.split0__16__UpgradeData.json",
+    "payload_sha256": "4be0ffe48f5f34915d6fe5838e08d2597f18623a98397271d5713839be983a4a",
+    "payload_bytes": 9466,
+    "parsed": {
+      "The Machine": {
+        "id": "The Machine",
+        "upgradeCount": 1,
+        "basePrice": 1000.0,
+        "priceIncrease": 1.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 0,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "The Machine"
+      },
+      "Scratch Luck": {
+        "id": "Scratch Luck",
+        "upgradeCount": 60,
+        "basePrice": 200.0,
+        "priceIncrease": 5.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Scratch Luck"
+      },
+      "Scratch Size_Base Coin": {
+        "id": "Scratch Size_Base Coin",
+        "upgradeCount": 2,
+        "basePrice": 25.0,
+        "priceIncrease": 8.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Scratch Size_Base Coin"
+      },
+      "Tin Coin": {
+        "id": "Tin Coin",
+        "upgradeCount": 1,
+        "basePrice": 1000.0,
+        "priceIncrease": 0.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 2.0,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Tin Coin"
+      },
+      "Scratch Size_Tin Coin": {
+        "id": "Scratch Size_Tin Coin",
+        "upgradeCount": 2,
+        "basePrice": 5000.0,
+        "priceIncrease": 4.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Scratch Size_Tin Coin"
+      },
+      "Aluminum Coin": {
+        "id": "Aluminum Coin",
+        "upgradeCount": 1,
+        "basePrice": 200000.0,
+        "priceIncrease": 0.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 2.0,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Aluminum Coin"
+      },
+      "Scratch Size_Aluminum Coin": {
+        "id": "Scratch Size_Aluminum Coin",
+        "upgradeCount": 2,
+        "basePrice": 1000000.0,
+        "priceIncrease": 4.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Scratch Size_Aluminum Coin"
+      },
+      "Copper Coin": {
+        "id": "Copper Coin",
+        "upgradeCount": 1,
+        "basePrice": 100000000.0,
+        "priceIncrease": 0.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 2.0,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Copper Coin"
+      },
+      "Scratch Size_Copper Coin": {
+        "id": "Scratch Size_Copper Coin",
+        "upgradeCount": 2,
+        "basePrice": 500000000.0,
+        "priceIncrease": 4.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Scratch Size_Copper Coin"
+      },
+      "Bronze Coin": {
+        "id": "Bronze Coin",
+        "upgradeCount": 1,
+        "basePrice": 50000000000.0,
+        "priceIncrease": 0.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 2.0,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Bronze Coin"
+      },
+      "Scratch Size_Bronze Coin": {
+        "id": "Scratch Size_Bronze Coin",
+        "upgradeCount": 2,
+        "basePrice": 500000000000.0,
+        "priceIncrease": 4.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Scratch Size_Bronze Coin"
+      },
+      "Iron Coin": {
+        "id": "Iron Coin",
+        "upgradeCount": 1,
+        "basePrice": 500000000000000.0,
+        "priceIncrease": 0.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 2.0,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Iron Coin"
+      },
+      "Scratch Size_Iron Coin": {
+        "id": "Scratch Size_Iron Coin",
+        "upgradeCount": 2,
+        "basePrice": 1e+16,
+        "priceIncrease": 5.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Scratch Size_Iron Coin"
+      },
+      "Steel Coin": {
+        "id": "Steel Coin",
+        "upgradeCount": 1,
+        "basePrice": 5e+19,
+        "priceIncrease": 0.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 2.0,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Steel Coin"
+      },
+      "Scratch Size_Steel Coin": {
+        "id": "Scratch Size_Steel Coin",
+        "upgradeCount": 2,
+        "basePrice": 1e+20,
+        "priceIncrease": 5.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Scratch Size_Steel Coin"
+      },
+      "Titanium Coin": {
+        "id": "Titanium Coin",
+        "upgradeCount": 1,
+        "basePrice": 1e+23,
+        "priceIncrease": 0.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 2.0,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Titanium Coin"
+      },
+      "Scratch Size_Titanium Coin": {
+        "id": "Scratch Size_Titanium Coin",
+        "upgradeCount": 2,
+        "basePrice": 5e+23,
+        "priceIncrease": 5.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Scratch Size_Titanium Coin"
+      },
+      "Tungsten Coin": {
+        "id": "Tungsten Coin",
+        "upgradeCount": 1,
+        "basePrice": 1e+27,
+        "priceIncrease": 0.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 2.0,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Tungsten Coin"
+      },
+      "Scratch Size_Tungsten Coin": {
+        "id": "Scratch Size_Tungsten Coin",
+        "upgradeCount": 2,
+        "basePrice": 1e+28,
+        "priceIncrease": 10.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Scratch Size_Tungsten Coin"
+      },
+      "Trash Can": {
+        "id": "Trash Can",
+        "upgradeCount": 1,
+        "basePrice": 2.0,
+        "priceIncrease": 0.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 0,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Trash Can"
+      },
+      "Scratch Bot": {
+        "id": "Scratch Bot",
+        "upgradeCount": 1,
+        "basePrice": 1000.0,
+        "priceIncrease": 0.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 0,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Scratch Bot"
+      },
+      "Scratch Bot Speed": {
+        "id": "Scratch Bot Speed",
+        "upgradeCount": 30,
+        "basePrice": 5000.0,
+        "priceIncrease": 5.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 0.5,
+        "panelIndex": 0,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Scratch Bot Speed"
+      },
+      "Scratch Bot Capacity": {
+        "id": "Scratch Bot Capacity",
+        "upgradeCount": 10,
+        "basePrice": 2500.0,
+        "priceIncrease": 10.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 3.0,
+        "panelIndex": 0,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Scratch Bot Capacity"
+      },
+      "Scratch Bot Strength": {
+        "id": "Scratch Bot Strength",
+        "upgradeCount": 20,
+        "basePrice": 2000.0,
+        "priceIncrease": 20.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 0,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Scratch Bot Strength"
+      },
+      "Fan": {
+        "id": "Fan",
+        "upgradeCount": 1,
+        "basePrice": 50000.0,
+        "priceIncrease": 0.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 0,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Fan"
+      },
+      "Fan Speed": {
+        "id": "Fan Speed",
+        "upgradeCount": 5,
+        "basePrice": 250000.0,
+        "priceIncrease": 5.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 0.5,
+        "panelIndex": 0,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Fan Speed"
+      },
+      "Fan Battery": {
+        "id": "Fan Battery",
+        "upgradeCount": 5,
+        "basePrice": 100000.0,
+        "priceIncrease": 4.0,
+        "valueIncreaseOperator": 1,
+        "valueIncrease": 2.0,
+        "panelIndex": 0,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Fan Battery"
+      },
+      "Sticky Mat": {
+        "id": "Sticky Mat",
+        "upgradeCount": 1,
+        "basePrice": 50000.0,
+        "priceIncrease": 0.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 0,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Sticky Mat"
+      },
+      "Badge Collection": {
+        "id": "Badge Collection",
+        "upgradeCount": 1,
+        "basePrice": 50000000.0,
+        "priceIncrease": 0.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 0,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Badge Collection"
+      },
+      "Mundo": {
+        "id": "Mundo",
+        "upgradeCount": 1,
+        "basePrice": 2000000000.0,
+        "priceIncrease": 0.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 0,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Mundo"
+      },
+      "Mundo Speed": {
+        "id": "Mundo Speed",
+        "upgradeCount": 10,
+        "basePrice": 10000000000.0,
+        "priceIncrease": 5.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 0.5,
+        "panelIndex": 0,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Mundo Speed"
+      },
+      "Spell Book": {
+        "id": "Spell Book",
+        "upgradeCount": 1,
+        "basePrice": 1000000000000000.0,
+        "priceIncrease": 0.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 0,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Spell Book"
+      },
+      "Spell Charge Speed": {
+        "id": "Spell Charge Speed",
+        "upgradeCount": 10,
+        "basePrice": 1e+16,
+        "priceIncrease": 5.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 0.5,
+        "panelIndex": 0,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Spell Charge Speed"
+      },
+      "Subscription Bot": {
+        "id": "Subscription Bot",
+        "upgradeCount": 1,
+        "basePrice": 1e+17,
+        "priceIncrease": 0.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 0,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Subscription Bot"
+      },
+      "Buying Speed": {
+        "id": "Buying Speed",
+        "upgradeCount": 10,
+        "basePrice": 1e+18,
+        "priceIncrease": 5.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 0.5,
+        "panelIndex": 0,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Buying Speed"
+      },
+      "Egg Timer": {
+        "id": "Egg Timer",
+        "upgradeCount": 1,
+        "basePrice": 1e+24,
+        "priceIncrease": 0.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 0,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Egg Timer"
+      },
+      "Timer Capacity": {
+        "id": "Timer Capacity",
+        "upgradeCount": 10,
+        "basePrice": 4.999999999999999e+24,
+        "priceIncrease": 5.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 0.5,
+        "panelIndex": 0,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Timer Capacity"
+      },
+      "Timer Charge": {
+        "id": "Timer Charge",
+        "upgradeCount": 10,
+        "basePrice": 9.999999999999999e+24,
+        "priceIncrease": 5.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 0.5,
+        "panelIndex": 0,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Timer Charge"
+      },
+      "Warp Speed": {
+        "id": "Warp Speed",
+        "upgradeCount": 3,
+        "basePrice": 1e+27,
+        "priceIncrease": 1000.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 0.5,
+        "panelIndex": 0,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Warp Speed"
+      },
+      "Combo Time": {
+        "id": "Combo Time",
+        "upgradeCount": 5,
+        "basePrice": 5000.0,
+        "priceIncrease": 5.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 0.5,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Combo Time"
+      },
+      "Combo Count": {
+        "id": "Combo Count",
+        "upgradeCount": 4,
+        "basePrice": 50000.0,
+        "priceIncrease": 10.0,
+        "valueIncreaseOperator": 1,
+        "valueIncrease": 2.0,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Combo Count"
+      },
+      "Level Up": {
+        "id": "Level Up",
+        "upgradeCount": 9,
+        "basePrice": 2000.0,
+        "priceIncrease": 10.0,
+        "valueIncreaseOperator": 2,
+        "valueIncrease": 1.0,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Level Up"
+      },
+      "Reset and Multiply": {
+        "id": "Reset and Multiply",
+        "upgradeCount": 3,
+        "basePrice": 5000.0,
+        "priceIncrease": 2.0,
+        "valueIncreaseOperator": 1,
+        "valueIncrease": 2.0,
+        "panelIndex": 1,
+        "icon": "",
+        "OnValueModified": null,
+        "IconID": "Reset and Multiply"
+      }
+    }
+  },
+  {
+    "file": "sharedassets2.assets.split0",
+    "serialized_file": "sharedassets2.assets",
+    "path_id": 17,
+    "unity_class": "TextAsset",
+    "byte_start": 7264608,
+    "byte_size": 12920,
+    "raw_sha256": "1145f58d71511ea9671eeaebd17fde32ab1f7881367e4fe994f96e0d1c59368a",
+    "name": "TicketData",
+    "payload_path": "text-assets\\sharedassets2.assets.split0__17__TicketData.json",
+    "payload_sha256": "2167e89f161bb196a03fe34bd560dd7f63f93213d8cb2f517cb83a9557fa2172",
+    "payload_bytes": 12897,
+    "parsed": {
+      "Loan": {
+        "id": "Loan",
+        "description": "",
+        "price": 0.0,
+        "hardness": 0,
+        "baseLuck": 0,
+        "scratchRatio": 0.8,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Challenge Complete": {
+        "id": "Challenge Complete",
+        "description": "",
+        "price": 0.0,
+        "hardness": 0,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Day Job": {
+        "id": "Day Job",
+        "description": "It's not much but it's honest work",
+        "price": 1.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.98,
+        "xpNeeded": 5,
+        "xpIncreaseMult": 1.5,
+        "valueMultIncrease": 1.5,
+        "catalog": 0,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Two Win": {
+        "id": "Two Win",
+        "description": "Match 2 to WIN",
+        "price": 10.0,
+        "hardness": 0,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 5,
+        "xpIncreaseMult": 1.2,
+        "valueMultIncrease": 1.3,
+        "catalog": 1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 1
+      },
+      "Mini Scratch": {
+        "id": "Mini Scratch",
+        "description": "Match 3 to WIN",
+        "price": 100.0,
+        "hardness": 1,
+        "baseLuck": 1,
+        "scratchRatio": 0.6,
+        "xpNeeded": 10,
+        "xpIncreaseMult": 1.2,
+        "valueMultIncrease": 1.3,
+        "catalog": 1,
+        "blockedSlotsMin": 1,
+        "blockedSlotsMax": 2
+      },
+      "Apple Tree": {
+        "id": "Apple Tree",
+        "description": "Earn $ for each apple you find but watch out for worms!",
+        "price": 2000.0,
+        "hardness": 2,
+        "baseLuck": 3,
+        "scratchRatio": 0.6,
+        "xpNeeded": 10,
+        "xpIncreaseMult": 1.2,
+        "valueMultIncrease": 1.3,
+        "catalog": 1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 4
+      },
+      "Quick Cash": {
+        "id": "Quick Cash",
+        "description": "Match 3 to WIN",
+        "price": 10000.0,
+        "hardness": 3,
+        "baseLuck": 4,
+        "scratchRatio": 0.6,
+        "xpNeeded": 10,
+        "xpIncreaseMult": 1.2,
+        "valueMultIncrease": 1.3,
+        "catalog": 1,
+        "blockedSlotsMin": 1,
+        "blockedSlotsMax": 4
+      },
+      "Lucky Cat": {
+        "id": "Lucky Cat",
+        "description": "Watch out for fish bones!",
+        "price": 300000.0,
+        "hardness": 4,
+        "baseLuck": 6,
+        "scratchRatio": 0.6,
+        "xpNeeded": 10,
+        "xpIncreaseMult": 1.2,
+        "valueMultIncrease": 1.3,
+        "catalog": 1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 4
+      },
+      "Final Chance": {
+        "id": "Final Chance",
+        "description": "Chance to win everything!",
+        "price": 50000000.0,
+        "hardness": 5,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": 1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Sand Dollars": {
+        "id": "Sand Dollars",
+        "description": "Find treasure in the sand. Match 3 to WIN",
+        "price": 20000000.0,
+        "hardness": 5,
+        "baseLuck": 9,
+        "scratchRatio": 0.6,
+        "xpNeeded": 10,
+        "xpIncreaseMult": 1.2,
+        "valueMultIncrease": 1.3,
+        "catalog": 2,
+        "blockedSlotsMin": 2,
+        "blockedSlotsMax": 6
+      },
+      "Scratch My Back": {
+        "id": "Scratch My Back",
+        "description": "Feed the turtle. Its favorite food is jellyfish but be careful because plastic bags look similar",
+        "price": 500000000.0,
+        "hardness": 6,
+        "baseLuck": 11,
+        "scratchRatio": 0.6,
+        "xpNeeded": 10,
+        "xpIncreaseMult": 1.2,
+        "valueMultIncrease": 1.3,
+        "catalog": 2,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 6
+      },
+      "Snake Eyes": {
+        "id": "Snake Eyes",
+        "description": "Match the amount of eyes with dice of that kind but avoid the ones",
+        "price": 10000000000.0,
+        "hardness": 7,
+        "baseLuck": 13,
+        "scratchRatio": 0.85,
+        "xpNeeded": 10,
+        "xpIncreaseMult": 1.2,
+        "valueMultIncrease": 1.3,
+        "catalog": 2,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 1
+      },
+      "The Bomb": {
+        "id": "The Bomb",
+        "description": "Match 2 lights to win!",
+        "price": 200000000000.0,
+        "hardness": 8,
+        "baseLuck": 15,
+        "scratchRatio": 0.6,
+        "xpNeeded": 10,
+        "xpIncreaseMult": 1.2,
+        "valueMultIncrease": 1.3,
+        "catalog": 2,
+        "blockedSlotsMin": 1,
+        "blockedSlotsMax": 6
+      },
+      "Final Chance_2": {
+        "id": "Final Chance_2",
+        "description": "Chance to win everything!",
+        "price": 5000000000000.0,
+        "hardness": 9,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": 2,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Bank Break": {
+        "id": "Bank Break",
+        "description": "Break into the bank vault to see what's inside",
+        "price": 200000000000000.0,
+        "hardness": 9,
+        "baseLuck": 19,
+        "scratchRatio": 0.6,
+        "xpNeeded": 10,
+        "xpIncreaseMult": 1.2,
+        "valueMultIncrease": 1.3,
+        "catalog": 3,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 1
+      },
+      "Xmas Countdown": {
+        "id": "Xmas Countdown",
+        "description": "24 days till Xmas. Match symbols to win! Have you been good this year?",
+        "price": 1e+16,
+        "hardness": 10,
+        "baseLuck": 22,
+        "scratchRatio": 0.6,
+        "xpNeeded": 10,
+        "xpIncreaseMult": 1.2,
+        "valueMultIncrease": 1.3,
+        "catalog": 3,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 12
+      },
+      "Thrift Store": {
+        "id": "Thrift Store",
+        "description": "What fashion treasures can you find in the Clothing Club? Don't bring home moths!",
+        "price": 5e+17,
+        "hardness": 11,
+        "baseLuck": 24,
+        "scratchRatio": 0.6,
+        "xpNeeded": 10,
+        "xpIncreaseMult": 1.2,
+        "valueMultIncrease": 1.3,
+        "catalog": 3,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 4
+      },
+      "Berry Picking": {
+        "id": "Berry Picking",
+        "description": "Pick delicious berries and get multipliers to make your prizes go wild but watch out for worms!",
+        "price": 2e+19,
+        "hardness": 12,
+        "baseLuck": 26,
+        "scratchRatio": 0.6,
+        "xpNeeded": 10,
+        "xpIncreaseMult": 1.2,
+        "valueMultIncrease": 1.3,
+        "catalog": 3,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 8
+      },
+      "Final Chance_3": {
+        "id": "Final Chance_3",
+        "description": "Chance to win everything!",
+        "price": 1e+21,
+        "hardness": 13,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": 3,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Trick or Treat": {
+        "id": "Trick or Treat",
+        "description": "Find the best candy to share. Match 2 to WIN",
+        "price": 6e+22,
+        "hardness": 14,
+        "baseLuck": 31,
+        "scratchRatio": 0.6,
+        "xpNeeded": 10,
+        "xpIncreaseMult": 1.2,
+        "valueMultIncrease": 1.3,
+        "catalog": 4,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 1
+      },
+      "Slot Machine": {
+        "id": "Slot Machine",
+        "description": "Match 3 slots to get a prize and match 3 multipliers to make them even better!",
+        "price": 4.999999999999999e+24,
+        "hardness": 15,
+        "baseLuck": 34,
+        "scratchRatio": 0.6,
+        "xpNeeded": 10,
+        "xpIncreaseMult": 1.2,
+        "valueMultIncrease": 1.3,
+        "catalog": 4,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 3
+      },
+      "To the Moon": {
+        "id": "To the Moon",
+        "description": "Time to win the stock market but look out for market crashes",
+        "price": 8e+26,
+        "hardness": 16,
+        "baseLuck": 37,
+        "scratchRatio": 0.6,
+        "xpNeeded": 10,
+        "xpIncreaseMult": 1.2,
+        "valueMultIncrease": 1.3,
+        "catalog": 4,
+        "blockedSlotsMin": 1,
+        "blockedSlotsMax": 4
+      },
+      "Booster Pack": {
+        "id": "Booster Pack",
+        "description": "Get the rarest cards and multiply them with shiny cards",
+        "price": 3e+28,
+        "hardness": 17,
+        "baseLuck": 40,
+        "scratchRatio": 0.6,
+        "xpNeeded": 10,
+        "xpIncreaseMult": 1.2,
+        "valueMultIncrease": 1.3,
+        "catalog": 4,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 2
+      },
+      "Final Chance_4": {
+        "id": "Final Chance_4",
+        "description": "Chance to win everything!",
+        "price": 1e+30,
+        "hardness": 18,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": 4,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Final Chance_Win": {
+        "id": "Final Chance_Win",
+        "description": "Chance to win everything!",
+        "price": 0.0,
+        "hardness": 18,
+        "baseLuck": 42,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Runestone": {
+        "id": "Runestone",
+        "description": "An ancient stone brimming with magic. Too hard to scratch by hand or machine",
+        "price": 1e+33,
+        "hardness": 99999,
+        "baseLuck": 45,
+        "scratchRatio": 0.6,
+        "xpNeeded": 5,
+        "xpIncreaseMult": 1.2,
+        "valueMultIncrease": 1.3,
+        "catalog": 5,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Hand of Death": {
+        "id": "Hand of Death",
+        "description": "Play a game with death. Match 2 to win, but an ace will cost you your soul!",
+        "price": 1e+37,
+        "hardness": 16,
+        "baseLuck": 52,
+        "scratchRatio": 0.6,
+        "xpNeeded": 10,
+        "xpIncreaseMult": 1.2,
+        "valueMultIncrease": 1.3,
+        "catalog": 5,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Internal Documents": {
+        "id": "Internal Documents",
+        "description": "Letters from an unknown sender. Some of these look really old",
+        "price": 1e+41,
+        "hardness": 17,
+        "baseLuck": 58,
+        "scratchRatio": 0.6,
+        "xpNeeded": 10,
+        "xpIncreaseMult": 1.2,
+        "valueMultIncrease": 1.3,
+        "catalog": 5,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_Day Job": {
+        "id": "Super_Day Job",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_Two Win": {
+        "id": "Super_Two Win",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_Mini Scratch": {
+        "id": "Super_Mini Scratch",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_Apple Tree": {
+        "id": "Super_Apple Tree",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_Quick Cash": {
+        "id": "Super_Quick Cash",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_Lucky Cat": {
+        "id": "Super_Lucky Cat",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_Sand Dollars": {
+        "id": "Super_Sand Dollars",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_Scratch My Back": {
+        "id": "Super_Scratch My Back",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_Snake Eyes": {
+        "id": "Super_Snake Eyes",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_The Bomb": {
+        "id": "Super_The Bomb",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_Bank Break": {
+        "id": "Super_Bank Break",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_Xmas Countdown": {
+        "id": "Super_Xmas Countdown",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_Thrift Store": {
+        "id": "Super_Thrift Store",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_Berry Picking": {
+        "id": "Super_Berry Picking",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_Trick or Treat": {
+        "id": "Super_Trick or Treat",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_Slot Machine": {
+        "id": "Super_Slot Machine",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_To the Moon": {
+        "id": "Super_To the Moon",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_Booster Pack": {
+        "id": "Super_Booster Pack",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_Final Chance_Win": {
+        "id": "Super_Final Chance_Win",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_Runestone": {
+        "id": "Super_Runestone",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_Hand of Death": {
+        "id": "Super_Hand of Death",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      },
+      "Super_Internal Documents": {
+        "id": "Super_Internal Documents",
+        "description": "",
+        "price": 0.0,
+        "hardness": 99999,
+        "baseLuck": 0,
+        "scratchRatio": 0.6,
+        "xpNeeded": 999,
+        "xpIncreaseMult": 1.0,
+        "valueMultIncrease": 1.0,
+        "catalog": -1,
+        "blockedSlotsMin": 0,
+        "blockedSlotsMax": 0
+      }
+    }
+  },
+  {
+    "file": "sharedassets2.assets.split0",
+    "serialized_file": "sharedassets2.assets",
+    "path_id": 18,
+    "unity_class": "TextAsset",
+    "byte_start": 7277536,
+    "byte_size": 28016,
+    "raw_sha256": "2220c84a5ef62e40e4a9582c3c2310be49587d772790655045c4cab9c398813e",
+    "name": "SymbolData",
+    "payload_path": "text-assets\\sharedassets2.assets.split0__18__SymbolData.json",
+    "payload_sha256": "d9af16a81f5c083cf341f6190a05d1646318740d5cb4356de1fdcd043a9c586f",
+    "payload_bytes": 27996,
+    "parsed": {
+      "Signature": {
+        "ticketID": "Loan",
+        "id": "Signature",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 1,
+        "chances": [
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0
+        ],
+        "type": 1
+      },
+      "Challenge Complete Symbol": {
+        "ticketID": "Challenge Complete",
+        "id": "Challenge Complete Symbol",
+        "value": 0.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0
+        ],
+        "type": 0
+      },
+      "Clean": {
+        "ticketID": "Day Job",
+        "id": "Clean",
+        "value": 2.0,
+        "countNeeded": 1,
+        "maxCount": 1,
+        "chances": [
+          850.0,
+          850.0,
+          850.0,
+          850.0,
+          850.0,
+          850.0,
+          850.0
+        ],
+        "type": 1
+      },
+      "Broken": {
+        "ticketID": "Day Job",
+        "id": "Broken",
+        "value": -2.0,
+        "countNeeded": 1,
+        "maxCount": 1,
+        "chances": [
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "type": -1
+      },
+      "Gold Ring_DJ": {
+        "ticketID": "Day Job",
+        "id": "Gold Ring_DJ",
+        "value": 25.0,
+        "countNeeded": 1,
+        "maxCount": 1,
+        "chances": [
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0
+        ],
+        "type": 2
+      },
+      "Lunch Money": {
+        "ticketID": "Two Win",
+        "id": "Lunch Money",
+        "value": 10.0,
+        "countNeeded": 2,
+        "maxCount": 2,
+        "chances": [
+          334.0,
+          334.0,
+          650.0,
+          500.0,
+          100.0,
+          50.0,
+          10.0
+        ],
+        "type": 1
+      },
+      "Bill": {
+        "ticketID": "Two Win",
+        "id": "Bill",
+        "value": 25.0,
+        "countNeeded": 2,
+        "maxCount": 2,
+        "chances": [
+          333.0,
+          333.0,
+          300.0,
+          400.0,
+          500.0,
+          400.0,
+          190.0
+        ],
+        "type": 1
+      },
+      "Money Bag": {
+        "ticketID": "Two Win",
+        "id": "Money Bag",
+        "value": 50.0,
+        "countNeeded": 2,
+        "maxCount": 2,
+        "chances": [
+          333.0,
+          333.0,
+          50.0,
+          100.0,
+          400.0,
+          550.0,
+          800.0
+        ],
+        "type": 2
+      },
+      "Pennies": {
+        "ticketID": "Mini Scratch",
+        "id": "Pennies",
+        "value": 100.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          330.0,
+          330.0,
+          300.0,
+          200.0,
+          100.0,
+          100.0,
+          10.0
+        ],
+        "type": 1
+      },
+      "Purse": {
+        "ticketID": "Mini Scratch",
+        "id": "Purse",
+        "value": 200.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          330.0,
+          330.0,
+          300.0,
+          500.0,
+          200.0,
+          200.0,
+          10.0
+        ],
+        "type": 1
+      },
+      "Two Bills": {
+        "ticketID": "Mini Scratch",
+        "id": "Two Bills",
+        "value": 500.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          330.0,
+          330.0,
+          300.0,
+          200.0,
+          500.0,
+          200.0,
+          280.0
+        ],
+        "type": 1
+      },
+      "Coin Stack": {
+        "ticketID": "Mini Scratch",
+        "id": "Coin Stack",
+        "value": 1000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          10.0,
+          10.0,
+          100.0,
+          100.0,
+          200.0,
+          500.0,
+          700.0
+        ],
+        "type": 2
+      },
+      "Worm": {
+        "ticketID": "Apple Tree",
+        "id": "Worm",
+        "value": -2000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          500.0,
+          420.0,
+          160.0,
+          160.0,
+          140.0,
+          120.0,
+          50.0
+        ],
+        "type": -1
+      },
+      "Leaf": {
+        "ticketID": "Apple Tree",
+        "id": "Leaf",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          143.0,
+          153.0,
+          190.0,
+          160.0,
+          140.0,
+          120.0,
+          50.0
+        ],
+        "type": 0
+      },
+      "Bee": {
+        "ticketID": "Apple Tree",
+        "id": "Bee",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          143.0,
+          153.0,
+          190.0,
+          160.0,
+          140.0,
+          120.0,
+          50.0
+        ],
+        "type": 0
+      },
+      "Flower": {
+        "ticketID": "Apple Tree",
+        "id": "Flower",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          143.0,
+          153.0,
+          190.0,
+          160.0,
+          140.0,
+          120.0,
+          50.0
+        ],
+        "type": 0
+      },
+      "Green Apple": {
+        "ticketID": "Apple Tree",
+        "id": "Green Apple",
+        "value": 1000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          50.0,
+          100.0,
+          155.0,
+          180.0,
+          220.0,
+          220.0,
+          300.0
+        ],
+        "type": 1
+      },
+      "Red Apple": {
+        "ticketID": "Apple Tree",
+        "id": "Red Apple",
+        "value": 2000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          20.0,
+          20.0,
+          110.0,
+          170.0,
+          190.0,
+          220.0,
+          300.0
+        ],
+        "type": 1
+      },
+      "Golden Apple": {
+        "ticketID": "Apple Tree",
+        "id": "Golden Apple",
+        "value": 5000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          1.0,
+          1.0,
+          5.0,
+          10.0,
+          30.0,
+          80.0,
+          200.0
+        ],
+        "type": 2
+      },
+      "Pennies_QC": {
+        "ticketID": "Quick Cash",
+        "id": "Pennies_QC",
+        "value": 5000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          698.0,
+          500.0,
+          250.0,
+          250.0,
+          150.0,
+          10.0,
+          10.0
+        ],
+        "type": 1
+      },
+      "Lunch Money_QC": {
+        "ticketID": "Quick Cash",
+        "id": "Lunch Money_QC",
+        "value": 10000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          100.0,
+          300.0,
+          250.0,
+          200.0,
+          150.0,
+          150.0,
+          50.0
+        ],
+        "type": 1
+      },
+      "Bill_QC": {
+        "ticketID": "Quick Cash",
+        "id": "Bill_QC",
+        "value": 25000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          100.0,
+          100.0,
+          250.0,
+          250.0,
+          250.0,
+          165.0,
+          150.0
+        ],
+        "type": 1
+      },
+      "Bills": {
+        "ticketID": "Quick Cash",
+        "id": "Bills",
+        "value": 50000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          100.0,
+          90.0,
+          230.0,
+          250.0,
+          250.0,
+          250.0,
+          190.0
+        ],
+        "type": 1
+      },
+      "Coin Stack_QC": {
+        "ticketID": "Quick Cash",
+        "id": "Coin Stack_QC",
+        "value": 100000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          1.0,
+          9.0,
+          19.0,
+          49.0,
+          190.0,
+          275.0,
+          250.0
+        ],
+        "type": 1
+      },
+      "Diamond": {
+        "ticketID": "Quick Cash",
+        "id": "Diamond",
+        "value": 1000000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          10.0,
+          150.0,
+          350.0
+        ],
+        "type": 2
+      },
+      "Fishbone": {
+        "ticketID": "Lucky Cat",
+        "id": "Fishbone",
+        "value": -500000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          889.0,
+          500.0,
+          400.0,
+          250.0,
+          100.0,
+          50.0,
+          5.0
+        ],
+        "type": -1
+      },
+      "Fish": {
+        "ticketID": "Lucky Cat",
+        "id": "Fish",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          99.0,
+          389.0,
+          350.0,
+          400.0,
+          390.0,
+          200.0,
+          195.0
+        ],
+        "type": 0
+      },
+      "Pink Flower": {
+        "ticketID": "Lucky Cat",
+        "id": "Pink Flower",
+        "value": 100000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          10.0,
+          100.0,
+          200.0,
+          250.0,
+          400.0,
+          500.0,
+          200.0
+        ],
+        "type": 1
+      },
+      "Paw Print": {
+        "ticketID": "Lucky Cat",
+        "id": "Paw Print",
+        "value": 200000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          1.0,
+          10.0,
+          48.0,
+          95.0,
+          100.0,
+          200.0,
+          350.0
+        ],
+        "type": 1
+      },
+      "Gold Coin": {
+        "ticketID": "Lucky Cat",
+        "id": "Gold Coin",
+        "value": 5000000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          1.0,
+          1.0,
+          2.0,
+          5.0,
+          10.0,
+          50.0,
+          250.0
+        ],
+        "type": 2
+      },
+      "Death": {
+        "ticketID": "Final Chance",
+        "id": "Death",
+        "value": 0.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0
+        ],
+        "type": -1
+      },
+      "Shell": {
+        "ticketID": "Sand Dollars",
+        "id": "Shell",
+        "value": 1000000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          698.0,
+          500.0,
+          250.0,
+          250.0,
+          150.0,
+          10.0,
+          10.0
+        ],
+        "type": 1
+      },
+      "Pennies_SD": {
+        "ticketID": "Sand Dollars",
+        "id": "Pennies_SD",
+        "value": 2000000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          698.0,
+          500.0,
+          250.0,
+          250.0,
+          150.0,
+          10.0,
+          10.0
+        ],
+        "type": 1
+      },
+      "Lunch Money_SD": {
+        "ticketID": "Sand Dollars",
+        "id": "Lunch Money_SD",
+        "value": 5000000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          100.0,
+          300.0,
+          250.0,
+          200.0,
+          150.0,
+          150.0,
+          50.0
+        ],
+        "type": 1
+      },
+      "Gold Ring": {
+        "ticketID": "Sand Dollars",
+        "id": "Gold Ring",
+        "value": 10000000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          100.0,
+          100.0,
+          250.0,
+          250.0,
+          250.0,
+          165.0,
+          150.0
+        ],
+        "type": 1
+      },
+      "Wallet": {
+        "ticketID": "Sand Dollars",
+        "id": "Wallet",
+        "value": 25000000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          100.0,
+          90.0,
+          230.0,
+          250.0,
+          250.0,
+          250.0,
+          190.0
+        ],
+        "type": 1
+      },
+      "Wrist Watch": {
+        "ticketID": "Sand Dollars",
+        "id": "Wrist Watch",
+        "value": 50000000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          1.0,
+          9.0,
+          19.0,
+          49.0,
+          190.0,
+          275.0,
+          250.0
+        ],
+        "type": 1
+      },
+      "Diamond Necklace": {
+        "ticketID": "Sand Dollars",
+        "id": "Diamond Necklace",
+        "value": 100000000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          10.0,
+          150.0,
+          350.0
+        ],
+        "type": 2
+      },
+      "Plastic Bag": {
+        "ticketID": "Scratch My Back",
+        "id": "Plastic Bag",
+        "value": -2000000000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          500.0,
+          420.0,
+          160.0,
+          130.0,
+          80.0,
+          70.0,
+          50.0
+        ],
+        "type": -1
+      },
+      "Crab": {
+        "ticketID": "Scratch My Back",
+        "id": "Crab",
+        "value": 50000000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          330.0,
+          330.0,
+          300.0,
+          130.0,
+          90.0,
+          70.0,
+          50.0
+        ],
+        "type": 1
+      },
+      "Goldfish": {
+        "ticketID": "Scratch My Back",
+        "id": "Goldfish",
+        "value": 200000000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          110.0,
+          140.0,
+          270.0,
+          370.0,
+          400.0,
+          330.0,
+          300.0
+        ],
+        "type": 1
+      },
+      "Coral": {
+        "ticketID": "Scratch My Back",
+        "id": "Coral",
+        "value": 500000000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          59.0,
+          109.0,
+          265.0,
+          360.0,
+          400.0,
+          450.0,
+          400.0
+        ],
+        "type": 1
+      },
+      "Jellyfish": {
+        "ticketID": "Scratch My Back",
+        "id": "Jellyfish",
+        "value": 2000000000.0,
+        "countNeeded": 1,
+        "maxCount": 1,
+        "chances": [
+          1.0,
+          1.0,
+          5.0,
+          10.0,
+          30.0,
+          80.0,
+          200.0
+        ],
+        "type": 2
+      },
+      "One": {
+        "ticketID": "Snake Eyes",
+        "id": "One",
+        "value": -2000000000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          900.0,
+          600.0,
+          200.0,
+          100.0,
+          50.0,
+          1.0,
+          1.0
+        ],
+        "type": -1
+      },
+      "Two": {
+        "ticketID": "Snake Eyes",
+        "id": "Two",
+        "value": 1000000000.0,
+        "countNeeded": 2,
+        "maxCount": 2,
+        "chances": [
+          50.0,
+          100.0,
+          350.0,
+          300.0,
+          50.0,
+          9.0,
+          4.0
+        ],
+        "type": 1
+      },
+      "Three": {
+        "ticketID": "Snake Eyes",
+        "id": "Three",
+        "value": 2000000000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          40.0,
+          100.0,
+          250.0,
+          400.0,
+          200.0,
+          10.0,
+          5.0
+        ],
+        "type": 1
+      },
+      "Four": {
+        "ticketID": "Snake Eyes",
+        "id": "Four",
+        "value": 8000000000.0,
+        "countNeeded": 4,
+        "maxCount": 4,
+        "chances": [
+          5.0,
+          100.0,
+          100.0,
+          50.0,
+          450.0,
+          30.0,
+          40.0
+        ],
+        "type": 1
+      },
+      "Five": {
+        "ticketID": "Snake Eyes",
+        "id": "Five",
+        "value": 40000000000.0,
+        "countNeeded": 5,
+        "maxCount": 5,
+        "chances": [
+          4.0,
+          99.0,
+          50.0,
+          50.0,
+          50.0,
+          750.0,
+          50.0
+        ],
+        "type": 1
+      },
+      "Six": {
+        "ticketID": "Snake Eyes",
+        "id": "Six",
+        "value": 200000000000.0,
+        "countNeeded": 6,
+        "maxCount": 6,
+        "chances": [
+          1.0,
+          1.0,
+          50.0,
+          100.0,
+          200.0,
+          200.0,
+          900.0
+        ],
+        "type": 2
+      },
+      "Explosion": {
+        "ticketID": "The Bomb",
+        "id": "Explosion",
+        "value": -2000000000000.0,
+        "countNeeded": 2,
+        "maxCount": 2,
+        "chances": [
+          249.0,
+          249.0,
+          190.0,
+          160.0,
+          150.0,
+          90.0,
+          50.0
+        ],
+        "type": -1
+      },
+      "Nothing": {
+        "ticketID": "The Bomb",
+        "id": "Nothing",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 6,
+        "chances": [
+          747.0,
+          600.0,
+          570.0,
+          480.0,
+          450.0,
+          270.0,
+          150.0
+        ],
+        "type": 0
+      },
+      "Orange Light": {
+        "ticketID": "The Bomb",
+        "id": "Orange Light",
+        "value": 40000000000.0,
+        "countNeeded": 2,
+        "maxCount": 2,
+        "chances": [
+          2.0,
+          100.0,
+          160.0,
+          170.0,
+          150.0,
+          250.0,
+          250.0
+        ],
+        "type": 1
+      },
+      "Yellow Light": {
+        "ticketID": "The Bomb",
+        "id": "Yellow Light",
+        "value": 600000000000.0,
+        "countNeeded": 2,
+        "maxCount": 2,
+        "chances": [
+          1.0,
+          50.0,
+          75.0,
+          160.0,
+          150.0,
+          250.0,
+          250.0
+        ],
+        "type": 1
+      },
+      "Green Light": {
+        "ticketID": "The Bomb",
+        "id": "Green Light",
+        "value": 2000000000000.0,
+        "countNeeded": 2,
+        "maxCount": 2,
+        "chances": [
+          1.0,
+          1.0,
+          5.0,
+          30.0,
+          100.0,
+          140.0,
+          300.0
+        ],
+        "type": 2
+      },
+      "Death_2": {
+        "ticketID": "Final Chance_2",
+        "id": "Death_2",
+        "value": 0.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0
+        ],
+        "type": -1
+      },
+      "Paperwork": {
+        "ticketID": "Bank Break",
+        "id": "Paperwork",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          420.0,
+          160.0,
+          140.0,
+          120.0,
+          50.0,
+          50.0,
+          10.0
+        ],
+        "type": 0
+      },
+      "Money Stack": {
+        "ticketID": "Bank Break",
+        "id": "Money Stack",
+        "value": 5000000000000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          153.0,
+          160.0,
+          140.0,
+          120.0,
+          50.0,
+          50.0,
+          10.0
+        ],
+        "type": 1
+      },
+      "Bill Stack": {
+        "ticketID": "Bank Break",
+        "id": "Bill Stack",
+        "value": 20000000000000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          153.0,
+          160.0,
+          140.0,
+          120.0,
+          50.0,
+          50.0,
+          50.0
+        ],
+        "type": 1
+      },
+      "Money Bag Stack": {
+        "ticketID": "Bank Break",
+        "id": "Money Bag Stack",
+        "value": 100000000000000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          100.0,
+          180.0,
+          220.0,
+          210.0,
+          300.0,
+          100.0,
+          80.0
+        ],
+        "type": 1
+      },
+      "Diamond Stack": {
+        "ticketID": "Bank Break",
+        "id": "Diamond Stack",
+        "value": 200000000000000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          20.0,
+          170.0,
+          190.0,
+          210.0,
+          300.0,
+          400.0,
+          500.0
+        ],
+        "type": 1
+      },
+      "Fine Art": {
+        "ticketID": "Bank Break",
+        "id": "Fine Art",
+        "value": 500000000000000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          1.0,
+          10.0,
+          30.0,
+          100.0,
+          200.0,
+          300.0,
+          350.0
+        ],
+        "type": 2
+      },
+      "Coal": {
+        "ticketID": "Xmas Countdown",
+        "id": "Coal",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          330.0,
+          330.0,
+          300.0,
+          200.0,
+          100.0,
+          100.0,
+          10.0
+        ],
+        "type": 0
+      },
+      "Snowflake": {
+        "ticketID": "Xmas Countdown",
+        "id": "Snowflake",
+        "value": 100000000000000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          330.0,
+          330.0,
+          300.0,
+          200.0,
+          100.0,
+          100.0,
+          10.0
+        ],
+        "type": 1
+      },
+      "Bell": {
+        "ticketID": "Xmas Countdown",
+        "id": "Bell",
+        "value": 500000000000000.0,
+        "countNeeded": 5,
+        "maxCount": 5,
+        "chances": [
+          330.0,
+          330.0,
+          300.0,
+          200.0,
+          100.0,
+          100.0,
+          10.0
+        ],
+        "type": 1
+      },
+      "Sled": {
+        "ticketID": "Xmas Countdown",
+        "id": "Sled",
+        "value": 1000000000000000.0,
+        "countNeeded": 7,
+        "maxCount": 7,
+        "chances": [
+          330.0,
+          330.0,
+          300.0,
+          500.0,
+          200.0,
+          200.0,
+          10.0
+        ],
+        "type": 1
+      },
+      "Mistletoe": {
+        "ticketID": "Xmas Countdown",
+        "id": "Mistletoe",
+        "value": 1e+16,
+        "countNeeded": 9,
+        "maxCount": 9,
+        "chances": [
+          330.0,
+          330.0,
+          300.0,
+          200.0,
+          500.0,
+          200.0,
+          280.0
+        ],
+        "type": 1
+      },
+      "Present": {
+        "ticketID": "Xmas Countdown",
+        "id": "Present",
+        "value": 5e+16,
+        "countNeeded": 12,
+        "maxCount": 12,
+        "chances": [
+          10.0,
+          10.0,
+          100.0,
+          100.0,
+          200.0,
+          500.0,
+          700.0
+        ],
+        "type": 2
+      },
+      "Moths": {
+        "ticketID": "Thrift Store",
+        "id": "Moths",
+        "value": -5e+17,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          143.0,
+          153.0,
+          190.0,
+          160.0,
+          140.0,
+          120.0,
+          50.0
+        ],
+        "type": -1
+      },
+      "Dirty T-Shirt": {
+        "ticketID": "Thrift Store",
+        "id": "Dirty T-Shirt",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          143.0,
+          153.0,
+          190.0,
+          160.0,
+          140.0,
+          120.0,
+          50.0
+        ],
+        "type": 0
+      },
+      "Straw Hat": {
+        "ticketID": "Thrift Store",
+        "id": "Straw Hat",
+        "value": 5000000000000000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          50.0,
+          100.0,
+          155.0,
+          180.0,
+          220.0,
+          220.0,
+          300.0
+        ],
+        "type": 1
+      },
+      "Wool Sweater": {
+        "ticketID": "Thrift Store",
+        "id": "Wool Sweater",
+        "value": 2e+17,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          20.0,
+          20.0,
+          110.0,
+          170.0,
+          190.0,
+          220.0,
+          300.0
+        ],
+        "type": 1
+      },
+      "Moon Boots": {
+        "ticketID": "Thrift Store",
+        "id": "Moon Boots",
+        "value": 1e+18,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          1.0,
+          1.0,
+          5.0,
+          10.0,
+          30.0,
+          80.0,
+          200.0
+        ],
+        "type": 2
+      },
+      "Worm_BP": {
+        "ticketID": "Berry Picking",
+        "id": "Worm_BP",
+        "value": -2e+20,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          500.0,
+          420.0,
+          160.0,
+          160.0,
+          140.0,
+          120.0,
+          50.0
+        ],
+        "type": -1
+      },
+      "Bee_BP": {
+        "ticketID": "Berry Picking",
+        "id": "Bee_BP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          143.0,
+          153.0,
+          190.0,
+          160.0,
+          140.0,
+          120.0,
+          50.0
+        ],
+        "type": 0
+      },
+      "Gooseberry": {
+        "ticketID": "Berry Picking",
+        "id": "Gooseberry",
+        "value": 5e+17,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          143.0,
+          153.0,
+          190.0,
+          160.0,
+          140.0,
+          120.0,
+          50.0
+        ],
+        "type": 1
+      },
+      "Cherry": {
+        "ticketID": "Berry Picking",
+        "id": "Cherry",
+        "value": 1e+18,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          50.0,
+          100.0,
+          155.0,
+          180.0,
+          220.0,
+          220.0,
+          300.0
+        ],
+        "type": 1
+      },
+      "Strawberry": {
+        "ticketID": "Berry Picking",
+        "id": "Strawberry",
+        "value": 1e+19,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          20.0,
+          20.0,
+          110.0,
+          170.0,
+          190.0,
+          220.0,
+          300.0
+        ],
+        "type": 1
+      },
+      "Blueberry": {
+        "ticketID": "Berry Picking",
+        "id": "Blueberry",
+        "value": 5e+19,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          1.0,
+          1.0,
+          5.0,
+          10.0,
+          30.0,
+          80.0,
+          200.0
+        ],
+        "type": 2
+      },
+      "x1": {
+        "ticketID": "Berry Picking",
+        "id": "x1",
+        "value": 1.0,
+        "countNeeded": 1,
+        "maxCount": 1,
+        "chances": [
+          334.0,
+          334.0,
+          334.0,
+          334.0,
+          334.0,
+          334.0,
+          334.0
+        ],
+        "type": 4
+      },
+      "x2": {
+        "ticketID": "Berry Picking",
+        "id": "x2",
+        "value": 2.0,
+        "countNeeded": 1,
+        "maxCount": 1,
+        "chances": [
+          333.0,
+          333.0,
+          333.0,
+          333.0,
+          333.0,
+          333.0,
+          333.0
+        ],
+        "type": 4
+      },
+      "x3": {
+        "ticketID": "Berry Picking",
+        "id": "x3",
+        "value": 3.0,
+        "countNeeded": 1,
+        "maxCount": 1,
+        "chances": [
+          333.0,
+          333.0,
+          333.0,
+          333.0,
+          333.0,
+          333.0,
+          333.0
+        ],
+        "type": 4
+      },
+      "Death_3": {
+        "ticketID": "Final Chance_3",
+        "id": "Death_3",
+        "value": 0.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0
+        ],
+        "type": -1
+      },
+      "Raw Potato": {
+        "ticketID": "Trick or Treat",
+        "id": "Raw Potato",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          334.0,
+          334.0,
+          650.0,
+          500.0,
+          100.0,
+          50.0,
+          10.0
+        ],
+        "type": 0
+      },
+      "Candy Corn": {
+        "ticketID": "Trick or Treat",
+        "id": "Candy Corn",
+        "value": 1e+22,
+        "countNeeded": 2,
+        "maxCount": 2,
+        "chances": [
+          334.0,
+          334.0,
+          650.0,
+          500.0,
+          100.0,
+          50.0,
+          10.0
+        ],
+        "type": 1
+      },
+      "Caramel": {
+        "ticketID": "Trick or Treat",
+        "id": "Caramel",
+        "value": 1e+23,
+        "countNeeded": 2,
+        "maxCount": 2,
+        "chances": [
+          333.0,
+          333.0,
+          300.0,
+          400.0,
+          500.0,
+          400.0,
+          190.0
+        ],
+        "type": 1
+      },
+      "Chocolate Bar": {
+        "ticketID": "Trick or Treat",
+        "id": "Chocolate Bar",
+        "value": 3e+23,
+        "countNeeded": 2,
+        "maxCount": 2,
+        "chances": [
+          333.0,
+          333.0,
+          50.0,
+          100.0,
+          400.0,
+          550.0,
+          800.0
+        ],
+        "type": 2
+      },
+      "Slot Machine Six": {
+        "ticketID": "Slot Machine",
+        "id": "Slot Machine Six",
+        "value": -6.66e+26,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          698.0,
+          500.0,
+          250.0,
+          250.0,
+          150.0,
+          10.0,
+          10.0
+        ],
+        "type": -1
+      },
+      "Cherry_Slot": {
+        "ticketID": "Slot Machine",
+        "id": "Cherry_Slot",
+        "value": 1e+23,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          100.0,
+          300.0,
+          250.0,
+          200.0,
+          150.0,
+          150.0,
+          50.0
+        ],
+        "type": 1
+      },
+      "Clover": {
+        "ticketID": "Slot Machine",
+        "id": "Clover",
+        "value": 5e+23,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          100.0,
+          100.0,
+          250.0,
+          250.0,
+          250.0,
+          165.0,
+          150.0
+        ],
+        "type": 1
+      },
+      "Coin Stack_Slot": {
+        "ticketID": "Slot Machine",
+        "id": "Coin Stack_Slot",
+        "value": 3e+24,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          100.0,
+          90.0,
+          230.0,
+          250.0,
+          250.0,
+          250.0,
+          190.0
+        ],
+        "type": 1
+      },
+      "Seven": {
+        "ticketID": "Slot Machine",
+        "id": "Seven",
+        "value": 2.5e+25,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          10.0,
+          150.0,
+          350.0
+        ],
+        "type": 2
+      },
+      "SlotX2": {
+        "ticketID": "Slot Machine",
+        "id": "SlotX2",
+        "value": 2.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          1.0,
+          9.0,
+          19.0,
+          49.0,
+          190.0,
+          275.0,
+          250.0
+        ],
+        "type": 4
+      },
+      "SlotX3": {
+        "ticketID": "Slot Machine",
+        "id": "SlotX3",
+        "value": 3.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          1.0,
+          9.0,
+          19.0,
+          49.0,
+          190.0,
+          275.0,
+          250.0
+        ],
+        "type": 4
+      },
+      "Market Crash": {
+        "ticketID": "To the Moon",
+        "id": "Market Crash",
+        "value": -9.99e+26,
+        "countNeeded": 1,
+        "maxCount": 3,
+        "chances": [
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0
+        ],
+        "type": -1
+      },
+      "No Growth": {
+        "ticketID": "To the Moon",
+        "id": "No Growth",
+        "value": 0.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          330.0,
+          330.0,
+          300.0,
+          200.0,
+          100.0,
+          100.0,
+          10.0
+        ],
+        "type": 0
+      },
+      "Slow Growth": {
+        "ticketID": "To the Moon",
+        "id": "Slow Growth",
+        "value": 7.999999999999999e+25,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          330.0,
+          330.0,
+          300.0,
+          500.0,
+          200.0,
+          200.0,
+          10.0
+        ],
+        "type": 1
+      },
+      "Good Growth": {
+        "ticketID": "To the Moon",
+        "id": "Good Growth",
+        "value": 8e+26,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          330.0,
+          330.0,
+          300.0,
+          200.0,
+          500.0,
+          200.0,
+          280.0
+        ],
+        "type": 1
+      },
+      "Stonks": {
+        "ticketID": "To the Moon",
+        "id": "Stonks",
+        "value": 2e+27,
+        "countNeeded": 1,
+        "maxCount": 3,
+        "chances": [
+          10.0,
+          10.0,
+          100.0,
+          100.0,
+          200.0,
+          500.0,
+          700.0
+        ],
+        "type": 2
+      },
+      "Extinction": {
+        "ticketID": "Booster Pack",
+        "id": "Extinction",
+        "value": -1.0000000000000001e+29,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          500.0,
+          420.0,
+          160.0,
+          160.0,
+          140.0,
+          120.0,
+          50.0
+        ],
+        "type": -1
+      },
+      "Chicken": {
+        "ticketID": "Booster Pack",
+        "id": "Chicken",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          143.0,
+          153.0,
+          190.0,
+          160.0,
+          140.0,
+          120.0,
+          50.0
+        ],
+        "type": 0
+      },
+      "Dino Egg": {
+        "ticketID": "Booster Pack",
+        "id": "Dino Egg",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          143.0,
+          153.0,
+          190.0,
+          160.0,
+          140.0,
+          120.0,
+          50.0
+        ],
+        "type": 0
+      },
+      "Dino Footprint": {
+        "ticketID": "Booster Pack",
+        "id": "Dino Footprint",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          143.0,
+          153.0,
+          190.0,
+          160.0,
+          140.0,
+          120.0,
+          50.0
+        ],
+        "type": 0
+      },
+      "Triceratops": {
+        "ticketID": "Booster Pack",
+        "id": "Triceratops",
+        "value": 1e+27,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          143.0,
+          153.0,
+          190.0,
+          160.0,
+          140.0,
+          120.0,
+          50.0
+        ],
+        "type": 1
+      },
+      "Brachiosaurus": {
+        "ticketID": "Booster Pack",
+        "id": "Brachiosaurus",
+        "value": 1.5e+28,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          50.0,
+          100.0,
+          155.0,
+          180.0,
+          220.0,
+          220.0,
+          300.0
+        ],
+        "type": 1
+      },
+      "T-Rex": {
+        "ticketID": "Booster Pack",
+        "id": "T-Rex",
+        "value": 5.0000000000000005e+28,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          1.0,
+          1.0,
+          5.0,
+          10.0,
+          30.0,
+          80.0,
+          200.0
+        ],
+        "type": 2
+      },
+      "Shiny Footprint": {
+        "ticketID": "Booster Pack",
+        "id": "Shiny Footprint",
+        "value": 2.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          20.0,
+          20.0,
+          110.0,
+          170.0,
+          190.0,
+          220.0,
+          300.0
+        ],
+        "type": 4
+      },
+      "Shiny Egg": {
+        "ticketID": "Booster Pack",
+        "id": "Shiny Egg",
+        "value": 3.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          20.0,
+          20.0,
+          110.0,
+          170.0,
+          190.0,
+          220.0,
+          300.0
+        ],
+        "type": 4
+      },
+      "Death_4": {
+        "ticketID": "Final Chance_4",
+        "id": "Death_4",
+        "value": 0.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0
+        ],
+        "type": -1
+      },
+      "Death_Win": {
+        "ticketID": "Final Chance_Win",
+        "id": "Death_Win",
+        "value": 0.0,
+        "countNeeded": 3,
+        "maxCount": 2,
+        "chances": [
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0
+        ],
+        "type": -1
+      },
+      "SuperJPCEverything": {
+        "ticketID": "Final Chance_Win",
+        "id": "SuperJPCEverything",
+        "value": 1.0,
+        "countNeeded": 1,
+        "maxCount": 1,
+        "chances": [
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0
+        ],
+        "type": 3
+      },
+      "Eye": {
+        "ticketID": "Runestone",
+        "id": "Eye",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 1,
+        "chances": [
+          420.0,
+          160.0,
+          140.0,
+          120.0,
+          50.0,
+          50.0,
+          10.0
+        ],
+        "type": 0
+      },
+      "Hex": {
+        "ticketID": "Runestone",
+        "id": "Hex",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 1,
+        "chances": [
+          153.0,
+          160.0,
+          140.0,
+          120.0,
+          50.0,
+          50.0,
+          10.0
+        ],
+        "type": 0
+      },
+      "Row": {
+        "ticketID": "Runestone",
+        "id": "Row",
+        "value": 2e+31,
+        "countNeeded": 1,
+        "maxCount": 1,
+        "chances": [
+          153.0,
+          160.0,
+          140.0,
+          120.0,
+          50.0,
+          50.0,
+          50.0
+        ],
+        "type": 1
+      },
+      "Snake": {
+        "ticketID": "Runestone",
+        "id": "Snake",
+        "value": 3e+32,
+        "countNeeded": 1,
+        "maxCount": 1,
+        "chances": [
+          20.0,
+          170.0,
+          190.0,
+          210.0,
+          300.0,
+          400.0,
+          400.0
+        ],
+        "type": 1
+      },
+      "Wheel": {
+        "ticketID": "Runestone",
+        "id": "Wheel",
+        "value": 1e+33,
+        "countNeeded": 1,
+        "maxCount": 1,
+        "chances": [
+          1.0,
+          10.0,
+          30.0,
+          100.0,
+          200.0,
+          270.0,
+          350.0
+        ],
+        "type": 2
+      },
+      "Ace": {
+        "ticketID": "Hand of Death",
+        "id": "Ace",
+        "value": -1e+37,
+        "countNeeded": 1,
+        "maxCount": 1,
+        "chances": [
+          600.0,
+          200.0,
+          200.0,
+          100.0,
+          40.0,
+          30.0,
+          20.0
+        ],
+        "type": -1
+      },
+      "FiveCard": {
+        "ticketID": "Hand of Death",
+        "id": "FiveCard",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 1,
+        "chances": [
+          100.0,
+          200.0,
+          100.0,
+          100.0,
+          80.0,
+          70.0,
+          50.0
+        ],
+        "type": 0
+      },
+      "Eight": {
+        "ticketID": "Hand of Death",
+        "id": "Eight",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 1,
+        "chances": [
+          100.0,
+          200.0,
+          100.0,
+          100.0,
+          80.0,
+          70.0,
+          50.0
+        ],
+        "type": 0
+      },
+      "Jack": {
+        "ticketID": "Hand of Death",
+        "id": "Jack",
+        "value": 2e+35,
+        "countNeeded": 2,
+        "maxCount": 2,
+        "chances": [
+          150.0,
+          200.0,
+          300.0,
+          250.0,
+          90.0,
+          70.0,
+          50.0
+        ],
+        "type": 1
+      },
+      "Queen": {
+        "ticketID": "Hand of Death",
+        "id": "Queen",
+        "value": 3e+36,
+        "countNeeded": 2,
+        "maxCount": 2,
+        "chances": [
+          40.0,
+          150.0,
+          200.0,
+          300.0,
+          350.0,
+          310.0,
+          330.0
+        ],
+        "type": 1
+      },
+      "King": {
+        "ticketID": "Hand of Death",
+        "id": "King",
+        "value": 1e+37,
+        "countNeeded": 2,
+        "maxCount": 2,
+        "chances": [
+          10.0,
+          50.0,
+          100.0,
+          200.0,
+          360.0,
+          450.0,
+          500.0
+        ],
+        "type": 2
+      },
+      "Loan": {
+        "ticketID": "Internal Documents",
+        "id": "Loan",
+        "value": -1e+43,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          500.0,
+          330.0,
+          250.0,
+          130.0,
+          50.0,
+          50.0,
+          30.0
+        ],
+        "type": -1
+      },
+      "Redacted": {
+        "ticketID": "Internal Documents",
+        "id": "Redacted",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          300.0,
+          330.0,
+          250.0,
+          120.0,
+          50.0,
+          50.0,
+          50.0
+        ],
+        "type": 0
+      },
+      "Certificate": {
+        "ticketID": "Internal Documents",
+        "id": "Certificate",
+        "value": 1e+39,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          179.0,
+          235.0,
+          300.0,
+          350.0,
+          300.0,
+          250.0,
+          120.0
+        ],
+        "type": 1
+      },
+      "Blueprint": {
+        "ticketID": "Internal Documents",
+        "id": "Blueprint",
+        "value": 2.5e+40,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          20.0,
+          100.0,
+          190.0,
+          350.0,
+          400.0,
+          450.0,
+          500.0
+        ],
+        "type": 1
+      },
+      "The Map": {
+        "ticketID": "Internal Documents",
+        "id": "The Map",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          1.0,
+          5.0,
+          10.0,
+          50.0,
+          100.0,
+          200.0,
+          300.0
+        ],
+        "type": 2
+      },
+      "Broken_SJP": {
+        "ticketID": "Super_Day Job",
+        "id": "Broken_SJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ],
+        "type": -1
+      },
+      "Gold Plate_SJP": {
+        "ticketID": "Super_Day Job",
+        "id": "Gold Plate_SJP",
+        "value": 2500.0,
+        "countNeeded": 3,
+        "maxCount": 0,
+        "chances": [
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0
+        ],
+        "type": 3
+      },
+      "Lunch Money_SJP": {
+        "ticketID": "Super_Two Win",
+        "id": "Lunch Money_SJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ],
+        "type": -1
+      },
+      "Money Bag_SJP": {
+        "ticketID": "Super_Two Win",
+        "id": "Money Bag_SJP",
+        "value": 5000.0,
+        "countNeeded": 3,
+        "maxCount": 0,
+        "chances": [
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0
+        ],
+        "type": 3
+      },
+      "Pennies_SJP": {
+        "ticketID": "Super_Mini Scratch",
+        "id": "Pennies_SJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ],
+        "type": -1
+      },
+      "Coin Stack_SJP": {
+        "ticketID": "Super_Mini Scratch",
+        "id": "Coin Stack_SJP",
+        "value": 100000.0,
+        "countNeeded": 3,
+        "maxCount": 0,
+        "chances": [
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0
+        ],
+        "type": 3
+      },
+      "Worm_SJP": {
+        "ticketID": "Super_Apple Tree",
+        "id": "Worm_SJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ],
+        "type": -1
+      },
+      "Golden Apple_SJP": {
+        "ticketID": "Super_Apple Tree",
+        "id": "Golden Apple_SJP",
+        "value": 2500000.0,
+        "countNeeded": 3,
+        "maxCount": 0,
+        "chances": [
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0
+        ],
+        "type": 3
+      },
+      "Pennies_QC_SJP": {
+        "ticketID": "Super_Quick Cash",
+        "id": "Pennies_QC_SJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ],
+        "type": -1
+      },
+      "Diamond_SJP": {
+        "ticketID": "Super_Quick Cash",
+        "id": "Diamond_SJP",
+        "value": 100000000.0,
+        "countNeeded": 3,
+        "maxCount": 0,
+        "chances": [
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0
+        ],
+        "type": 3
+      },
+      "Fish_SJP": {
+        "ticketID": "Super_Lucky Cat",
+        "id": "Fish_SJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ],
+        "type": -1
+      },
+      "Gold Coin_SJP": {
+        "ticketID": "Super_Lucky Cat",
+        "id": "Gold Coin_SJP",
+        "value": 500000000.0,
+        "countNeeded": 3,
+        "maxCount": 0,
+        "chances": [
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0
+        ],
+        "type": 3
+      },
+      "Pennies_SD_SJP": {
+        "ticketID": "Super_Sand Dollars",
+        "id": "Pennies_SD_SJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ],
+        "type": -1
+      },
+      "Diamond Necklace_SJP": {
+        "ticketID": "Super_Sand Dollars",
+        "id": "Diamond Necklace_SJP",
+        "value": 10000000000.0,
+        "countNeeded": 3,
+        "maxCount": 0,
+        "chances": [
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0
+        ],
+        "type": 3
+      },
+      "Plastic Bag_SJP": {
+        "ticketID": "Super_Scratch My Back",
+        "id": "Plastic Bag_SJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ],
+        "type": -1
+      },
+      "Jellyfish_SJP": {
+        "ticketID": "Super_Scratch My Back",
+        "id": "Jellyfish_SJP",
+        "value": 50000000000.0,
+        "countNeeded": 3,
+        "maxCount": 0,
+        "chances": [
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0
+        ],
+        "type": 3
+      },
+      "OneSJP": {
+        "ticketID": "Super_Snake Eyes",
+        "id": "OneSJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ],
+        "type": -1
+      },
+      "SixSJP": {
+        "ticketID": "Super_Snake Eyes",
+        "id": "SixSJP",
+        "value": 1000000000000.0,
+        "countNeeded": 3,
+        "maxCount": 0,
+        "chances": [
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0
+        ],
+        "type": 3
+      },
+      "Explosion_SJP": {
+        "ticketID": "Super_The Bomb",
+        "id": "Explosion_SJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ],
+        "type": -1
+      },
+      "Green Light_SJP": {
+        "ticketID": "Super_The Bomb",
+        "id": "Green Light_SJP",
+        "value": 10000000000000.0,
+        "countNeeded": 3,
+        "maxCount": 0,
+        "chances": [
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0
+        ],
+        "type": 3
+      },
+      "PaperworkSJP": {
+        "ticketID": "Super_Bank Break",
+        "id": "PaperworkSJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ],
+        "type": -1
+      },
+      "Fine ArtSJP": {
+        "ticketID": "Super_Bank Break",
+        "id": "Fine ArtSJP",
+        "value": 5e+16,
+        "countNeeded": 3,
+        "maxCount": 0,
+        "chances": [
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0
+        ],
+        "type": 3
+      },
+      "Coal_SJP": {
+        "ticketID": "Super_Xmas Countdown",
+        "id": "Coal_SJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ],
+        "type": -1
+      },
+      "Present_SJP": {
+        "ticketID": "Super_Xmas Countdown",
+        "id": "Present_SJP",
+        "value": 5e+18,
+        "countNeeded": 3,
+        "maxCount": 0,
+        "chances": [
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0
+        ],
+        "type": 3
+      },
+      "MothsSJP": {
+        "ticketID": "Super_Thrift Store",
+        "id": "MothsSJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ],
+        "type": -1
+      },
+      "Moon BootsSJP": {
+        "ticketID": "Super_Thrift Store",
+        "id": "Moon BootsSJP",
+        "value": 1e+20,
+        "countNeeded": 3,
+        "maxCount": 0,
+        "chances": [
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0
+        ],
+        "type": 3
+      },
+      "Leaf_SJP": {
+        "ticketID": "Super_Berry Picking",
+        "id": "Leaf_SJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ],
+        "type": -1
+      },
+      "Blueberry_SJP": {
+        "ticketID": "Super_Berry Picking",
+        "id": "Blueberry_SJP",
+        "value": 5e+21,
+        "countNeeded": 3,
+        "maxCount": 0,
+        "chances": [
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0
+        ],
+        "type": 3
+      },
+      "Raw Potato_SJP": {
+        "ticketID": "Super_Trick or Treat",
+        "id": "Raw Potato_SJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ],
+        "type": -1
+      },
+      "Chocolate Bar_SJP": {
+        "ticketID": "Super_Trick or Treat",
+        "id": "Chocolate Bar_SJP",
+        "value": 3e+25,
+        "countNeeded": 3,
+        "maxCount": 0,
+        "chances": [
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0
+        ],
+        "type": 3
+      },
+      "Slot Machine Six_SJP": {
+        "ticketID": "Super_Slot Machine",
+        "id": "Slot Machine Six_SJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ],
+        "type": -1
+      },
+      "Seven_SJP": {
+        "ticketID": "Super_Slot Machine",
+        "id": "Seven_SJP",
+        "value": 5e+27,
+        "countNeeded": 3,
+        "maxCount": 0,
+        "chances": [
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0
+        ],
+        "type": 3
+      },
+      "Market CrashSJP": {
+        "ticketID": "Super_To the Moon",
+        "id": "Market CrashSJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ],
+        "type": -1
+      },
+      "StonksSJP": {
+        "ticketID": "Super_To the Moon",
+        "id": "StonksSJP",
+        "value": 1.0000000000000001e+29,
+        "countNeeded": 3,
+        "maxCount": 0,
+        "chances": [
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0
+        ],
+        "type": 3
+      },
+      "ChickenSJP": {
+        "ticketID": "Super_Booster Pack",
+        "id": "ChickenSJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ],
+        "type": -1
+      },
+      "T-RexSJP": {
+        "ticketID": "Super_Booster Pack",
+        "id": "T-RexSJP",
+        "value": 1e+31,
+        "countNeeded": 3,
+        "maxCount": 0,
+        "chances": [
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0
+        ],
+        "type": 3
+      },
+      "DeathSJP": {
+        "ticketID": "Super_Final Chance_Win",
+        "id": "DeathSJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          667.0,
+          667.0,
+          667.0,
+          667.0,
+          667.0,
+          667.0,
+          667.0
+        ],
+        "type": -1
+      },
+      "EverythingSJP": {
+        "ticketID": "Super_Final Chance_Win",
+        "id": "EverythingSJP",
+        "value": 1.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          333.0,
+          333.0,
+          333.0,
+          333.0,
+          333.0,
+          333.0,
+          333.0
+        ],
+        "type": 3
+      },
+      "EyeSJP": {
+        "ticketID": "Super_Runestone",
+        "id": "EyeSJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ],
+        "type": -1
+      },
+      "WheelSJP": {
+        "ticketID": "Super_Runestone",
+        "id": "WheelSJP",
+        "value": 2e+35,
+        "countNeeded": 3,
+        "maxCount": 0,
+        "chances": [
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0
+        ],
+        "type": 3
+      },
+      "AceSJP": {
+        "ticketID": "Super_Hand of Death",
+        "id": "AceSJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ],
+        "type": -1
+      },
+      "KingSJP": {
+        "ticketID": "Super_Hand of Death",
+        "id": "KingSJP",
+        "value": 5e+39,
+        "countNeeded": 3,
+        "maxCount": 0,
+        "chances": [
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0
+        ],
+        "type": 3
+      },
+      "LoanSJP": {
+        "ticketID": "Super_Internal Documents",
+        "id": "LoanSJP",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ],
+        "type": -1
+      },
+      "BlueprintSJP": {
+        "ticketID": "Super_Internal Documents",
+        "id": "BlueprintSJP",
+        "value": 1e+42,
+        "countNeeded": 3,
+        "maxCount": 0,
+        "chances": [
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0,
+          600.0
+        ],
+        "type": 3
+      }
+    }
+  },
+  {
+    "file": "sharedassets2.assets.split0",
+    "serialized_file": "sharedassets2.assets",
+    "path_id": 19,
+    "unity_class": "TextAsset",
+    "byte_start": 7305552,
+    "byte_size": 8392,
+    "raw_sha256": "88c5a10a974ba4106bb6ccfd51bde436b15b71465f31795fe654639d4ab89fbd",
+    "name": "DialogueData",
+    "payload_path": "text-assets\\sharedassets2.assets.split0__19__DialogueData.json",
+    "payload_sha256": "750ee454dca827ee78224b985785b21fe3d8da99517fcdc28f46cad8d36db991",
+    "payload_bytes": 8372,
+    "parsed": {
+      "dayJob": {
+        "id": "dayJob",
+        "lines": [
+          {
+            "voice": "",
+            "id": "dayJob_1"
+          },
+          {
+            "voice": "",
+            "id": "dayJob_2"
+          },
+          {
+            "voice": "",
+            "id": "dayJob_3"
+          }
+        ]
+      },
+      "upgrades": {
+        "id": "upgrades",
+        "lines": [
+          {
+            "voice": "",
+            "id": "upgrades_1"
+          },
+          {
+            "voice": "",
+            "id": "upgrades_2"
+          },
+          {
+            "voice": "",
+            "id": "upgrades_3"
+          },
+          {
+            "voice": "",
+            "id": "upgrades_4"
+          },
+          {
+            "voice": "",
+            "id": "upgrades_5"
+          }
+        ]
+      },
+      "newTicket": {
+        "id": "newTicket",
+        "lines": [
+          {
+            "voice": "",
+            "id": "newTicket_1"
+          },
+          {
+            "voice": "",
+            "id": "newTicket_2"
+          },
+          {
+            "voice": "",
+            "id": "newTicket_3"
+          }
+        ]
+      },
+      "scratchBot": {
+        "id": "scratchBot",
+        "lines": [
+          {
+            "voice": "",
+            "id": "scratchBot_1"
+          }
+        ]
+      },
+      "stickyMat": {
+        "id": "stickyMat",
+        "lines": [
+          {
+            "voice": "",
+            "id": "stickyMat_1"
+          },
+          {
+            "voice": "",
+            "id": "stickyMat_2"
+          },
+          {
+            "voice": "",
+            "id": "stickyMat_3"
+          }
+        ]
+      },
+      "trashCanTutorial": {
+        "id": "trashCanTutorial",
+        "lines": [
+          {
+            "voice": "",
+            "id": "trashCanTutorial_1"
+          },
+          {
+            "voice": "",
+            "id": "trashCanTutorial_2"
+          }
+        ]
+      },
+      "trashingStoryItem": {
+        "id": "trashingStoryItem",
+        "lines": [
+          {
+            "voice": "",
+            "id": "trashingStoryItem_1"
+          }
+        ]
+      },
+      "death1": {
+        "id": "death1",
+        "lines": [
+          {
+            "voice": "",
+            "id": "death1_1"
+          },
+          {
+            "voice": "",
+            "id": "death1_2"
+          },
+          {
+            "voice": "",
+            "id": "death1_3"
+          },
+          {
+            "voice": "",
+            "id": "death1_4"
+          }
+        ]
+      },
+      "bankrupt": {
+        "id": "bankrupt",
+        "lines": [
+          {
+            "voice": "",
+            "id": "bankrupt_1"
+          },
+          {
+            "voice": "",
+            "id": "bankrupt_2"
+          },
+          {
+            "voice": "",
+            "id": "bankrupt_3"
+          }
+        ]
+      },
+      "fanUnlock": {
+        "id": "fanUnlock",
+        "lines": [
+          {
+            "voice": "",
+            "id": "fanUnlock_1"
+          },
+          {
+            "voice": "",
+            "id": "fanUnlock_2"
+          },
+          {
+            "voice": "",
+            "id": "fanUnlock_3"
+          }
+        ]
+      },
+      "moneyTrouble": {
+        "id": "moneyTrouble",
+        "lines": [
+          {
+            "voice": "",
+            "id": "moneyTrouble_1"
+          },
+          {
+            "voice": "",
+            "id": "moneyTrouble_2"
+          },
+          {
+            "voice": "",
+            "id": "moneyTrouble_3"
+          },
+          {
+            "voice": "",
+            "id": "moneyTrouble_4"
+          }
+        ]
+      },
+      "notBankrupt": {
+        "id": "notBankrupt",
+        "lines": [
+          {
+            "voice": "",
+            "id": "notBankrupt_1"
+          },
+          {
+            "voice": "",
+            "id": "notBankrupt_2"
+          },
+          {
+            "voice": "",
+            "id": "notBankrupt_3"
+          }
+        ]
+      },
+      "tooManyLoans": {
+        "id": "tooManyLoans",
+        "lines": [
+          {
+            "voice": "",
+            "id": "tooManyLoans_1"
+          },
+          {
+            "voice": "",
+            "id": "tooManyLoans_2"
+          }
+        ]
+      },
+      "badgeCollection": {
+        "id": "badgeCollection",
+        "lines": [
+          {
+            "voice": "",
+            "id": "badgeCollection_1"
+          },
+          {
+            "voice": "",
+            "id": "badgeCollection_2"
+          },
+          {
+            "voice": "",
+            "id": "badgeCollection_3"
+          }
+        ]
+      },
+      "totalBankruptcyWarning": {
+        "id": "totalBankruptcyWarning",
+        "lines": [
+          {
+            "voice": "",
+            "id": "totalBankruptcyWarning_1"
+          }
+        ]
+      },
+      "totalBankruptcy": {
+        "id": "totalBankruptcy",
+        "lines": [
+          {
+            "voice": "",
+            "id": "totalBankruptcy_1"
+          }
+        ]
+      },
+      "appleTreeWorms": {
+        "id": "appleTreeWorms",
+        "lines": [
+          {
+            "voice": "",
+            "id": "appleTreeWorms_1"
+          },
+          {
+            "voice": "",
+            "id": "appleTreeWorms_2"
+          },
+          {
+            "voice": "",
+            "id": "appleTreeWorms_3"
+          }
+        ]
+      },
+      "firstLoan": {
+        "id": "firstLoan",
+        "lines": [
+          {
+            "voice": "",
+            "id": "firstLoan_1"
+          },
+          {
+            "voice": "",
+            "id": "firstLoan_2"
+          },
+          {
+            "voice": "",
+            "id": "firstLoan_3"
+          },
+          {
+            "voice": "",
+            "id": "firstLoan_4"
+          }
+        ]
+      },
+      "prestigeUnlock": {
+        "id": "prestigeUnlock",
+        "lines": [
+          {
+            "voice": "",
+            "id": "prestigeUnlock_1"
+          },
+          {
+            "voice": "",
+            "id": "prestigeUnlock_2"
+          },
+          {
+            "voice": "",
+            "id": "prestigeUnlock_3"
+          },
+          {
+            "voice": "",
+            "id": "prestigeUnlock_4"
+          }
+        ]
+      },
+      "death2": {
+        "id": "death2",
+        "lines": [
+          {
+            "voice": "",
+            "id": "death2_1"
+          },
+          {
+            "voice": "",
+            "id": "death2_2"
+          },
+          {
+            "voice": "",
+            "id": "death2_3"
+          },
+          {
+            "voice": "",
+            "id": "death2_4"
+          },
+          {
+            "voice": "",
+            "id": "death2_5"
+          }
+        ]
+      },
+      "theMachine": {
+        "id": "theMachine",
+        "lines": [
+          {
+            "voice": "blue",
+            "id": "theMachine_1"
+          },
+          {
+            "voice": "blue",
+            "id": "theMachine_2"
+          },
+          {
+            "voice": "blue",
+            "id": "theMachine_3"
+          },
+          {
+            "voice": "blue",
+            "id": "theMachine_4"
+          },
+          {
+            "voice": "blue",
+            "id": "theMachine_5"
+          },
+          {
+            "voice": "blue",
+            "id": "theMachine_6"
+          }
+        ]
+      },
+      "ending": {
+        "id": "ending",
+        "lines": [
+          {
+            "voice": "",
+            "id": "ending_1"
+          },
+          {
+            "voice": "",
+            "id": "ending_2"
+          },
+          {
+            "voice": "",
+            "id": "ending_3"
+          },
+          {
+            "voice": "",
+            "id": "ending_4"
+          },
+          {
+            "voice": "",
+            "id": "ending_5"
+          },
+          {
+            "voice": "",
+            "id": "ending_6"
+          }
+        ]
+      },
+      "death3": {
+        "id": "death3",
+        "lines": [
+          {
+            "voice": "",
+            "id": "death3_1"
+          },
+          {
+            "voice": "",
+            "id": "death3_2"
+          },
+          {
+            "voice": "",
+            "id": "death3_3"
+          },
+          {
+            "voice": "",
+            "id": "death3_4"
+          },
+          {
+            "voice": "",
+            "id": "death3_5"
+          },
+          {
+            "voice": "",
+            "id": "death3_6"
+          },
+          {
+            "voice": "blue",
+            "id": "death3_7"
+          }
+        ]
+      },
+      "death4": {
+        "id": "death4",
+        "lines": [
+          {
+            "voice": "",
+            "id": "death4_1"
+          },
+          {
+            "voice": "",
+            "id": "death4_2"
+          },
+          {
+            "voice": "blue",
+            "id": "death4_3"
+          },
+          {
+            "voice": "",
+            "id": "death4_4"
+          },
+          {
+            "voice": "",
+            "id": "death4_5"
+          },
+          {
+            "voice": "",
+            "id": "death4_6"
+          },
+          {
+            "voice": "blue",
+            "id": "death4_7"
+          },
+          {
+            "voice": "blue",
+            "id": "death4_8"
+          },
+          {
+            "voice": "",
+            "id": "death4_9"
+          }
+        ]
+      },
+      "death5": {
+        "id": "death5",
+        "lines": [
+          {
+            "voice": "",
+            "id": "death5_1"
+          },
+          {
+            "voice": "",
+            "id": "death5_2"
+          },
+          {
+            "voice": "blue",
+            "id": "death5_3"
+          },
+          {
+            "voice": "blue",
+            "id": "death5_4"
+          },
+          {
+            "voice": "",
+            "id": "death5_5"
+          },
+          {
+            "voice": "",
+            "id": "death5_6"
+          }
+        ]
+      },
+      "mundo": {
+        "id": "mundo",
+        "lines": [
+          {
+            "voice": "",
+            "id": "mundo_1"
+          },
+          {
+            "voice": "",
+            "id": "mundo_2"
+          },
+          {
+            "voice": "",
+            "id": "mundo_3"
+          }
+        ]
+      },
+      "catalogue3": {
+        "id": "catalogue3",
+        "lines": [
+          {
+            "voice": "",
+            "id": "catalogue3_1"
+          },
+          {
+            "voice": "",
+            "id": "catalogue3_2"
+          },
+          {
+            "voice": "",
+            "id": "catalogue3_3"
+          }
+        ]
+      },
+      "spellBook": {
+        "id": "spellBook",
+        "lines": [
+          {
+            "voice": "",
+            "id": "spellBook_1"
+          },
+          {
+            "voice": "",
+            "id": "spellBook_2"
+          },
+          {
+            "voice": "",
+            "id": "spellBook_3"
+          },
+          {
+            "voice": "",
+            "id": "spellBook_4"
+          }
+        ]
+      },
+      "subscriptionBot": {
+        "id": "subscriptionBot",
+        "lines": [
+          {
+            "voice": "",
+            "id": "subscriptionBot_1"
+          },
+          {
+            "voice": "",
+            "id": "subscriptionBot_2"
+          },
+          {
+            "voice": "",
+            "id": "subscriptionBot_3"
+          }
+        ]
+      },
+      "catalogue4": {
+        "id": "catalogue4",
+        "lines": [
+          {
+            "voice": "",
+            "id": "catalogue4_1"
+          },
+          {
+            "voice": "",
+            "id": "catalogue4_2"
+          },
+          {
+            "voice": "",
+            "id": "catalogue4_3"
+          }
+        ]
+      },
+      "eggTimer": {
+        "id": "eggTimer",
+        "lines": [
+          {
+            "voice": "",
+            "id": "eggTimer_1"
+          },
+          {
+            "voice": "",
+            "id": "eggTimer_2"
+          },
+          {
+            "voice": "",
+            "id": "eggTimer_3"
+          },
+          {
+            "voice": "",
+            "id": "eggTimer_4"
+          }
+        ]
+      },
+      "catalogue5": {
+        "id": "catalogue5",
+        "lines": [
+          {
+            "voice": "blue",
+            "id": "catalogue5_1"
+          },
+          {
+            "voice": "blue",
+            "id": "catalogue5_2"
+          },
+          {
+            "voice": "blue",
+            "id": "catalogue5_3"
+          }
+        ]
+      },
+      "theMap": {
+        "id": "theMap",
+        "lines": [
+          {
+            "voice": "blue",
+            "id": "theMap_1"
+          },
+          {
+            "voice": "blue",
+            "id": "theMap_2"
+          },
+          {
+            "voice": "blue",
+            "id": "theMap_3"
+          },
+          {
+            "voice": "blue",
+            "id": "theMap_4"
+          },
+          {
+            "voice": "blue",
+            "id": "theMap_5"
+          }
+        ]
+      },
+      "beachEnding": {
+        "id": "beachEnding",
+        "lines": [
+          {
+            "voice": "blue",
+            "id": "beachEnding_1"
+          },
+          {
+            "voice": "blue",
+            "id": "beachEnding_2"
+          },
+          {
+            "voice": "blue",
+            "id": "beachEnding_3"
+          },
+          {
+            "voice": "blue",
+            "id": "beachEnding_4"
+          },
+          {
+            "voice": "blue",
+            "id": "beachEnding_5"
+          },
+          {
+            "voice": "blue",
+            "id": "beachEnding_6"
+          },
+          {
+            "voice": "blue",
+            "id": "beachEnding_7"
+          },
+          {
+            "voice": "blue",
+            "id": "beachEnding_8"
+          },
+          {
+            "voice": "blue",
+            "id": "beachEnding_9"
+          }
+        ]
+      },
+      "Honor System_intro": {
+        "id": "Honor System_intro",
+        "lines": [
+          {
+            "voice": "",
+            "id": "Honor System_intro_1"
+          },
+          {
+            "voice": "",
+            "id": "Honor System_intro_2"
+          },
+          {
+            "voice": "",
+            "id": "Honor System_intro_3"
+          },
+          {
+            "voice": "",
+            "id": "Honor System_intro_4"
+          }
+        ]
+      },
+      "2048 Mode_intro": {
+        "id": "2048 Mode_intro",
+        "lines": [
+          {
+            "voice": "",
+            "id": "2048 Mode_intro_1"
+          },
+          {
+            "voice": "",
+            "id": "2048 Mode_intro_2"
+          },
+          {
+            "voice": "",
+            "id": "2048 Mode_intro_3"
+          }
+        ]
+      },
+      "2048 Mode_upgradeIntro": {
+        "id": "2048 Mode_upgradeIntro",
+        "lines": [
+          {
+            "voice": "",
+            "id": "2048 Mode_upgradeIntro_1"
+          },
+          {
+            "voice": "",
+            "id": "2048 Mode_upgradeIntro_2"
+          },
+          {
+            "voice": "",
+            "id": "2048 Mode_upgradeIntro_3"
+          },
+          {
+            "voice": "",
+            "id": "2048 Mode_upgradeIntro_4"
+          }
+        ]
+      },
+      "Limited Run_intro": {
+        "id": "Limited Run_intro",
+        "lines": [
+          {
+            "voice": "",
+            "id": "Limited Run_intro_1"
+          },
+          {
+            "voice": "",
+            "id": "Limited Run_intro_2"
+          },
+          {
+            "voice": "",
+            "id": "Limited Run_intro_3"
+          },
+          {
+            "voice": "",
+            "id": "Limited Run_intro_4"
+          }
+        ]
+      },
+      "Limited Run_upgradeIntro": {
+        "id": "Limited Run_upgradeIntro",
+        "lines": [
+          {
+            "voice": "",
+            "id": "Limited Run_upgradeIntro_1"
+          },
+          {
+            "voice": "",
+            "id": "Limited Run_upgradeIntro_2"
+          },
+          {
+            "voice": "",
+            "id": "Limited Run_upgradeIntro_3"
+          }
+        ]
+      },
+      "Lucky Bag_intro": {
+        "id": "Lucky Bag_intro",
+        "lines": [
+          {
+            "voice": "",
+            "id": "Lucky Bag_intro_1"
+          },
+          {
+            "voice": "",
+            "id": "Lucky Bag_intro_2"
+          },
+          {
+            "voice": "",
+            "id": "Lucky Bag_intro_3"
+          },
+          {
+            "voice": "",
+            "id": "Lucky Bag_intro_4"
+          },
+          {
+            "voice": "",
+            "id": "Lucky Bag_intro_5"
+          },
+          {
+            "voice": "",
+            "id": "Lucky Bag_intro_6"
+          },
+          {
+            "voice": "",
+            "id": "Lucky Bag_intro_7"
+          }
+        ]
+      },
+      "Print Error_intro": {
+        "id": "Print Error_intro",
+        "lines": [
+          {
+            "voice": "",
+            "id": "Print Error_intro_1"
+          },
+          {
+            "voice": "",
+            "id": "Print Error_intro_2"
+          },
+          {
+            "voice": "",
+            "id": "Print Error_intro_3"
+          },
+          {
+            "voice": "",
+            "id": "Print Error_intro_4"
+          },
+          {
+            "voice": "",
+            "id": "Print Error_intro_5"
+          },
+          {
+            "voice": "",
+            "id": "Print Error_intro_6"
+          },
+          {
+            "voice": "",
+            "id": "Print Error_intro_7"
+          }
+        ]
+      },
+      "Shuffle_intro": {
+        "id": "Shuffle_intro",
+        "lines": [
+          {
+            "voice": "",
+            "id": "Shuffle_intro_1"
+          },
+          {
+            "voice": "",
+            "id": "Shuffle_intro_2"
+          }
+        ]
+      },
+      "Gadget Only_intro": {
+        "id": "Gadget Only_intro",
+        "lines": [
+          {
+            "voice": "",
+            "id": "Gadget Only_intro_1"
+          },
+          {
+            "voice": "",
+            "id": "Gadget Only_intro_2"
+          },
+          {
+            "voice": "",
+            "id": "Gadget Only_intro_3"
+          },
+          {
+            "voice": "",
+            "id": "Gadget Only_intro_4"
+          },
+          {
+            "voice": "",
+            "id": "Gadget Only_intro_5"
+          },
+          {
+            "voice": "",
+            "id": "Gadget Only_intro_6"
+          },
+          {
+            "voice": "",
+            "id": "Gadget Only_intro_7"
+          },
+          {
+            "voice": "",
+            "id": "Gadget Only_intro_8"
+          }
+        ]
+      },
+      "Scratcher IRL_intro": {
+        "id": "Scratcher IRL_intro",
+        "lines": [
+          {
+            "voice": "",
+            "id": "Scratcher IRL_intro_1"
+          },
+          {
+            "voice": "",
+            "id": "Scratcher IRL_intro_2"
+          },
+          {
+            "voice": "",
+            "id": "Scratcher IRL_intro_3"
+          }
+        ]
+      },
+      "Ticket Furnace_intro": {
+        "id": "Ticket Furnace_intro",
+        "lines": [
+          {
+            "voice": "",
+            "id": "Ticket Furnace_intro_1"
+          },
+          {
+            "voice": "",
+            "id": "Ticket Furnace_intro_2"
+          },
+          {
+            "voice": "",
+            "id": "Ticket Furnace_intro_3"
+          },
+          {
+            "voice": "",
+            "id": "Ticket Furnace_intro_4"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "file": "sharedassets2.assets.split0",
+    "serialized_file": "sharedassets2.assets",
+    "path_id": 20,
+    "unity_class": "TextAsset",
+    "byte_start": 7313952,
+    "byte_size": 3548,
+    "raw_sha256": "dc0ebf0b68872fa3a900bfa1acba86db867cfaa2f927b7c6fb6f28e4b2200561",
+    "name": "ChallengeData",
+    "payload_path": "text-assets\\sharedassets2.assets.split0__20__ChallengeData.json",
+    "payload_sha256": "fd3c8b26c4220cc1ff44bf9465aed1640ea487fbff9dfcd88e995fd9d070d027",
+    "payload_bytes": 3522,
+    "parsed": {
+      "Honor System": {
+        "id": "Honor System",
+        "description": "Start with 3 really bad loans, no trash can and symbols are hidden until fully scratched",
+        "icon": "",
+        "goal": "50K",
+        "rules": "StartingMoney: -44999, StartingLoans: 3, LoanValue: 15000, HiddenSymbols, BlockedTrashCan, DebtEndsRun",
+        "reward": "JP: 50",
+        "unlockConditions": "Act: 1",
+        "music": "Catalog4"
+      },
+      "2048 Mode": {
+        "id": "2048 Mode",
+        "description": "You can only buy plates, but they merge into higher tier tickets",
+        "icon": "",
+        "goal": "2T",
+        "rules": "Gadget: Sticky Mat, Perk: Shopping Spree, DayJobOnly, BaseLuck: Scratch My Back=10 + Snake Eyes=11 + The Bomb=13, CombineTickets",
+        "reward": "BiggerSponge: 1",
+        "unlockConditions": "Act: 2",
+        "music": "Catalog3"
+      },
+      "Limited Run": {
+        "id": "Limited Run",
+        "description": "You can only buy 15 tickets, but you start with $8,000 and everything unlocked up until Apple Tree",
+        "icon": "",
+        "goal": "200K",
+        "rules": "Gadget: Trash Can, Upgrade: Tin Coin + Aluminum Coin, NoDayJob, MaxTickets: 15, HeadStart: 8000, SpecialUpgrades, NoCoinUpgrades",
+        "reward": "TicketStartLevel: 2",
+        "unlockConditions": "Act: 2, Challenges: 1",
+        "music": "Catalog4"
+      },
+      "Lucky Bag": {
+        "id": "Lucky Bag",
+        "description": "You can only buy lucky bags which contain a random selection of tickets",
+        "icon": "",
+        "goal": "5T",
+        "rules": "HeadStart: 5, LuckyBags, BaseLuck: Snake Eyes=12 + The Bomb=13, Perk: Hotkeys + Picky Eater",
+        "reward": "JP: 250",
+        "unlockConditions": "Act: 3, Challenges: 1",
+        "music": "Catalog2"
+      },
+      "Print Error": {
+        "id": "Print Error",
+        "description": "Tickets are printed by a printer. If the printer is low on ink there might be print errors, and if it runs out of ink it's game over",
+        "icon": "",
+        "goal": "50T",
+        "rules": "TicketPriceMult: 0.5, IncomeBoost: 3, PrinterInk: 50, StartingInkPrice: 10000, InkPriceIncrease: 40, NoLoans, BaseLuck: Scratch My Back=10 + Snake Eyes=11 + The Bomb=14",
+        "reward": "Allowance: 10000",
+        "unlockConditions": "Act: 3, Challenges: 2",
+        "music": "DayJob"
+      },
+      "Shuffle": {
+        "id": "Shuffle",
+        "description": "Tickets have random symbols from other tickets",
+        "icon": "",
+        "goal": "1T",
+        "rules": "Gadget: Trash Can, Shuffled, NoSuperJackpots, LuckPriceIncrease: 50, MaxLuckLevel: 6, Upgrade: Tin Coin + Scratch Size_Tin Coin",
+        "reward": "JP: 1000",
+        "unlockConditions": "Act: 4, Challenges: 3",
+        "music": "Catalog2"
+      },
+      "Gadget Only": {
+        "id": "Gadget Only",
+        "description": "Tickets can only be bought, scratched and claimed by gadgets",
+        "icon": "",
+        "goal": "1No",
+        "rules": "Gadget: Scratch Bot + Fan + Mundo + Egg Timer + Subscription Bot, UnlockGadgetUpgrades, Perk: Dishwasher + Electric Fan + Booster Kit, AutoBuyerOnly, IncomeBoost: 11, NoSuperJackpots, SymbolValue: Worm_BP=-2Qi + Slot Machine Six=-666Sx + Extinction=-10Oc, NoManualScratch, NoTicketHandling, NoTrashCan, DebtEndsRun",
+        "reward": "MundoStarterKit: 5",
+        "unlockConditions": "Act: 4, Challenges: 4",
+        "music": "Catalog3"
+      },
+      "Scratcher IRL": {
+        "id": "Scratcher IRL",
+        "description": "No luck upgrades, but jackpots pay 1000 times more and super jackpots 1,000,000 times more",
+        "icon": "",
+        "goal": "5.50No",
+        "rules": "NoLuckUpgrades, CustomLuck, JackpotMult: 1K, SuperJackpotMult: 1M",
+        "reward": "InfiniteFanBattery",
+        "unlockConditions": "Credits, Challenges: 5",
+        "music": "Catalog4"
+      },
+      "Ticket Furnace": {
+        "id": "Ticket Furnace",
+        "description": "Feed the furnace to stay alive. Use your most expensive unlocked ticket to refuel the furnace to 100%",
+        "icon": "",
+        "goal": "1Sx",
+        "rules": "Gadget: Trash Can, Perk: Hotkeys, IncomeBoost: 21, TicketFurnace, FuelDepletionMult: 1, StartingFuel: 60",
+        "reward": "Catalog: 5, JPMultiplier: 5",
+        "unlockConditions": "Credits, Challenges: 8",
+        "music": "FinalChance"
+      }
+    }
+  },
+  {
+    "file": "sharedassets2.assets.split0",
+    "serialized_file": "sharedassets2.assets",
+    "path_id": 21,
+    "unity_class": "TextAsset",
+    "byte_start": 7317504,
+    "byte_size": 792,
+    "raw_sha256": "4d4098a1da81fa4a7683e709f50ac38de53a02009ab09ad5b3136e26d50f3694",
+    "name": "LoanData",
+    "payload_path": "text-assets\\sharedassets2.assets.split0__21__LoanData.json",
+    "payload_sha256": "4ff493b7bd9bfc2c43e2e79096b11a379556db89419a254c6ae74008bcd8b90d",
+    "payload_bytes": 773,
+    "parsed": {
+      "Income reduction": {
+        "id": "Income reduction",
+        "description": "Your income is reduced by {x}%",
+        "lowValue": 10.0,
+        "mediumValue": 20.0,
+        "highValue": 30.0
+      },
+      "Ticket price increase": {
+        "id": "Ticket price increase",
+        "description": "Tickets are {x}% more expensive",
+        "lowValue": 10.0,
+        "mediumValue": 20.0,
+        "highValue": 30.0
+      },
+      "Smaller scratch size": {
+        "id": "Smaller scratch size",
+        "description": "Your scratch size is reduced by {x}",
+        "lowValue": 1.0,
+        "mediumValue": 2.0,
+        "highValue": 3.0
+      },
+      "Scratch bot slowed": {
+        "id": "Scratch bot slowed",
+        "description": "Scratch Bot speed is reduced by {x}%",
+        "lowValue": 30.0,
+        "mediumValue": 60.0,
+        "highValue": 90.0
+      },
+      "Wrong delivery": {
+        "id": "Wrong delivery",
+        "description": "1 in {x} tickets will be different from what you ordered",
+        "lowValue": 20.0,
+        "mediumValue": 10.0,
+        "highValue": 5.0
+      }
+    }
+  },
+  {
+    "file": "sharedassets2.assets.split0",
+    "serialized_file": "sharedassets2.assets",
+    "path_id": 22,
+    "unity_class": "TextAsset",
+    "byte_start": 7318304,
+    "byte_size": 4184,
+    "raw_sha256": "97d08743cc6d994f2d2926e0f394890e76da363ba7b55fe7b08df14fa06f60d8",
+    "name": "ShuffleSymbolData",
+    "payload_path": "text-assets\\sharedassets2.assets.split0__22__ShuffleSymbolData.json",
+    "payload_sha256": "a92a373746963acf1bb33f1d6ddb786021ebdc12a1d119ef7dde177c26c149a7",
+    "payload_bytes": 4154,
+    "parsed": {
+      "Worm": {
+        "ticketID": "Shuffle",
+        "id": "Worm",
+        "value": -2000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0
+        ],
+        "type": -1
+      },
+      "Fishbone": {
+        "ticketID": "Shuffle",
+        "id": "Fishbone",
+        "value": -50000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0
+        ],
+        "type": -1
+      },
+      "Plastic Bag": {
+        "ticketID": "Shuffle",
+        "id": "Plastic Bag",
+        "value": -30000000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0
+        ],
+        "type": -1
+      },
+      "Leaf": {
+        "ticketID": "Shuffle",
+        "id": "Leaf",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          25.0,
+          20.0,
+          20.0,
+          10.0,
+          5.0,
+          10.0,
+          10.0
+        ],
+        "type": 0
+      },
+      "Bee": {
+        "ticketID": "Shuffle",
+        "id": "Bee",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          25.0,
+          20.0,
+          20.0,
+          10.0,
+          5.0,
+          10.0,
+          10.0
+        ],
+        "type": 0
+      },
+      "Fish": {
+        "ticketID": "Shuffle",
+        "id": "Fish",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          25.0,
+          20.0,
+          20.0,
+          10.0,
+          5.0,
+          10.0,
+          10.0
+        ],
+        "type": 0
+      },
+      "Coal": {
+        "ticketID": "Shuffle",
+        "id": "Coal",
+        "value": 0.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          25.0,
+          20.0,
+          20.0,
+          10.0,
+          5.0,
+          10.0,
+          10.0
+        ],
+        "type": 0
+      },
+      "x2": {
+        "ticketID": "Shuffle",
+        "id": "x2",
+        "value": 2.0,
+        "countNeeded": 1,
+        "maxCount": 1,
+        "chances": [
+          20.0,
+          50.0,
+          100.0,
+          65.0,
+          65.0,
+          95.0,
+          95.0
+        ],
+        "type": 4
+      },
+      "x3": {
+        "ticketID": "Shuffle",
+        "id": "x3",
+        "value": 3.0,
+        "countNeeded": 1,
+        "maxCount": 1,
+        "chances": [
+          10.0,
+          10.0,
+          50.0,
+          50.0,
+          50.0,
+          70.0,
+          75.0
+        ],
+        "type": 4
+      },
+      "Red Apple": {
+        "ticketID": "Shuffle",
+        "id": "Red Apple",
+        "value": 200.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          100.0,
+          20.0,
+          20.0,
+          10.0,
+          5.0,
+          10.0,
+          10.0
+        ],
+        "type": 1
+      },
+      "Golden Apple": {
+        "ticketID": "Shuffle",
+        "id": "Golden Apple",
+        "value": 5000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          20.0,
+          100.0,
+          100.0,
+          10.0,
+          5.0,
+          10.0,
+          10.0
+        ],
+        "type": 2
+      },
+      "Cherry": {
+        "ticketID": "Shuffle",
+        "id": "Cherry",
+        "value": 1000000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          5.0,
+          5.0,
+          50.0,
+          50.0,
+          10.0,
+          10.0,
+          10.0
+        ],
+        "type": 1
+      },
+      "Jellyfish": {
+        "ticketID": "Shuffle",
+        "id": "Jellyfish",
+        "value": 30000000.0,
+        "countNeeded": 1,
+        "maxCount": 1,
+        "chances": [
+          5.0,
+          5.0,
+          10.0,
+          55.0,
+          50.0,
+          20.0,
+          20.0
+        ],
+        "type": 2
+      },
+      "Blueberry": {
+        "ticketID": "Shuffle",
+        "id": "Blueberry",
+        "value": 500000000.0,
+        "countNeeded": 1,
+        "maxCount": 0,
+        "chances": [
+          0.0,
+          0.0,
+          5.0,
+          5.0,
+          20.0,
+          50.0,
+          50.0
+        ],
+        "type": 2
+      },
+      "Bill": {
+        "ticketID": "Shuffle",
+        "id": "Bill",
+        "value": 50.0,
+        "countNeeded": 2,
+        "maxCount": 2,
+        "chances": [
+          400.0,
+          20.0,
+          20.0,
+          20.0,
+          5.0,
+          10.0,
+          10.0
+        ],
+        "type": 1
+      },
+      "Money Bag": {
+        "ticketID": "Shuffle",
+        "id": "Money Bag",
+        "value": 50000.0,
+        "countNeeded": 2,
+        "maxCount": 2,
+        "chances": [
+          35.0,
+          100.0,
+          20.0,
+          20.0,
+          5.0,
+          10.0,
+          10.0
+        ],
+        "type": 2
+      },
+      "Caramel": {
+        "ticketID": "Shuffle",
+        "id": "Caramel",
+        "value": 20000000.0,
+        "countNeeded": 2,
+        "maxCount": 2,
+        "chances": [
+          10.0,
+          20.0,
+          50.0,
+          100.0,
+          10.0,
+          10.0,
+          10.0
+        ],
+        "type": 1
+      },
+      "Pennies": {
+        "ticketID": "Shuffle",
+        "id": "Pennies",
+        "value": 10000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          25.0,
+          350.0,
+          20.0,
+          10.0,
+          5.0,
+          10.0,
+          10.0
+        ],
+        "type": 1
+      },
+      "Bills": {
+        "ticketID": "Shuffle",
+        "id": "Bills",
+        "value": 50000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          25.0,
+          20.0,
+          20.0,
+          10.0,
+          5.0,
+          10.0,
+          10.0
+        ],
+        "type": 1
+      },
+      "Shell": {
+        "ticketID": "Shuffle",
+        "id": "Shell",
+        "value": 500000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          25.0,
+          20.0,
+          200.0,
+          20.0,
+          10.0,
+          10.0,
+          10.0
+        ],
+        "type": 1
+      },
+      "Clover": {
+        "ticketID": "Shuffle",
+        "id": "Clover",
+        "value": 25000000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          20.0,
+          20.0,
+          100.0,
+          250.0,
+          10.0,
+          50.0,
+          50.0
+        ],
+        "type": 1
+      },
+      "Wallet": {
+        "ticketID": "Shuffle",
+        "id": "Wallet",
+        "value": 50000000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          20.0,
+          20.0,
+          25.0,
+          200.0,
+          160.0,
+          50.0,
+          50.0
+        ],
+        "type": 1
+      },
+      "Crab": {
+        "ticketID": "Shuffle",
+        "id": "Crab",
+        "value": 500000000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          20.0,
+          20.0,
+          20.0,
+          10.0,
+          200.0,
+          100.0,
+          50.0
+        ],
+        "type": 1
+      },
+      "Coin Stack": {
+        "ticketID": "Shuffle",
+        "id": "Coin Stack",
+        "value": 1000000000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          20.0,
+          20.0,
+          20.0,
+          10.0,
+          120.0,
+          100.0,
+          50.0
+        ],
+        "type": 2
+      },
+      "Coral": {
+        "ticketID": "Shuffle",
+        "id": "Coral",
+        "value": 25000000000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          20.0,
+          15.0,
+          10.0,
+          10.0,
+          5.0,
+          100.0,
+          100.0
+        ],
+        "type": 1
+      },
+      "Diamond": {
+        "ticketID": "Shuffle",
+        "id": "Diamond",
+        "value": 50000000000.0,
+        "countNeeded": 3,
+        "maxCount": 3,
+        "chances": [
+          20.0,
+          15.0,
+          10.0,
+          10.0,
+          5.0,
+          100.0,
+          100.0
+        ],
+        "type": 2
+      },
+      "Bell": {
+        "ticketID": "Shuffle",
+        "id": "Bell",
+        "value": 10000000000.0,
+        "countNeeded": 5,
+        "maxCount": 5,
+        "chances": [
+          20.0,
+          15.0,
+          10.0,
+          10.0,
+          200.0,
+          100.0,
+          50.0
+        ],
+        "type": 1
+      },
+      "Mistletoe": {
+        "ticketID": "Shuffle",
+        "id": "Mistletoe",
+        "value": 1e+16,
+        "countNeeded": 9,
+        "maxCount": 9,
+        "chances": [
+          20.0,
+          15.0,
+          10.0,
+          5.0,
+          5.0,
+          5.0,
+          150.0
+        ],
+        "type": 1
+      }
+    }
+  },
+  {
+    "file": "sharedassets2.assets.split0",
+    "serialized_file": "sharedassets2.assets",
+    "path_id": 23,
+    "unity_class": "TextAsset",
+    "byte_start": 7322496,
+    "byte_size": 2104,
+    "raw_sha256": "635c7e8a0177503564eb6583586d33afa06032856f0103f4e3a0055e3944ab42",
+    "name": "NoLuckSymbolChanceData",
+    "payload_path": "text-assets\\sharedassets2.assets.split0__23__NoLuckSymbolChanceData.json",
+    "payload_sha256": "9e0b78f4ccd8b42bacc81ac6b924ca7c5108ae9f0a427e8f7e02a5895101d51c",
+    "payload_bytes": 2070,
+    "parsed": {
+      "Loan": {
+        "Signature": 1000.0
+      },
+      "Day Job": {
+        "Clean": 850.0,
+        "Broken": 100.0,
+        "Gold Ring_DJ": 50.0
+      },
+      "Two Win": {
+        "Lunch Money": 650.0,
+        "Bill": 300.0,
+        "Money Bag": 80.0
+      },
+      "Mini Scratch": {
+        "Pennies": 300.0,
+        "Purse": 300.0,
+        "Two Bills": 300.0,
+        "Coin Stack": 150.0
+      },
+      "Apple Tree": {
+        "Worm": 160.0,
+        "Leaf": 190.0,
+        "Bee": 190.0,
+        "Flower": 190.0,
+        "Green Apple": 155.0,
+        "Red Apple": 110.0,
+        "Golden Apple": 3.0
+      },
+      "Quick Cash": {
+        "Pennies_QC": 150.0,
+        "Lunch Money_QC": 150.0,
+        "Bill_QC": 250.0,
+        "Bills": 250.0,
+        "Coin Stack_QC": 200.0,
+        "Diamond": 150.0
+      },
+      "Lucky Cat": {
+        "Fishbone": 400.0,
+        "Fish": 350.0,
+        "Pink Flower": 200.0,
+        "Paw Print": 48.0,
+        "Gold Coin": 3.0
+      },
+      "Sand Dollars": {
+        "Shell": 150.0,
+        "Pennies_SD": 150.0,
+        "Lunch Money_SD": 150.0,
+        "Gold Ring": 250.0,
+        "Wallet": 250.0,
+        "Wrist Watch": 190.0,
+        "Diamond Necklace": 155.0
+      },
+      "Scratch My Back": {
+        "Plastic Bag": 160.0,
+        "Crab": 300.0,
+        "Goldfish": 270.0,
+        "Coral": 265.0,
+        "Jellyfish": 2.0
+      },
+      "Snake Eyes": {
+        "One": 200.0,
+        "Two": 350.0,
+        "Three": 250.0,
+        "Four": 100.0,
+        "Five": 50.0,
+        "Six": 500.0
+      },
+      "The Bomb": {
+        "Explosion": 190.0,
+        "Nothing": 570.0,
+        "Orange Light": 160.0,
+        "Yellow Light": 75.0,
+        "Green Light": 45.0
+      },
+      "Bank Break": {
+        "Paperwork": 140.0,
+        "Money Stack": 140.0,
+        "Bill Stack": 140.0,
+        "Money Bag Stack": 220.0,
+        "Diamond Stack": 190.0,
+        "Fine Art": 15.0
+      },
+      "Xmas Countdown": {
+        "Coal": 100.0,
+        "Snowflake": 100.0,
+        "Bell": 100.0,
+        "Sled": 200.0,
+        "Mistletoe": 200.0,
+        "Present": 830.0
+      },
+      "Thrift Store": {
+        "Moths": 190.0,
+        "Dirty T-Shirt": 190.0,
+        "Straw Hat": 155.0,
+        "Wool Sweater": 110.0,
+        "Moon Boots": 2.0
+      },
+      "Berry Picking": {
+        "Worm_BP": 160.0,
+        "Bee_BP": 190.0,
+        "Gooseberry": 190.0,
+        "Cherry": 155.0,
+        "Strawberry": 110.0,
+        "Blueberry": 3.0,
+        "x1": 334.0,
+        "x2": 333.0,
+        "x3": 333.0
+      },
+      "Trick or Treat": {
+        "Raw Potato": 650.0,
+        "Candy Corn": 650.0,
+        "Caramel": 300.0,
+        "Chocolate Bar": 120.0
+      },
+      "Slot Machine": {
+        "Slot Machine Six": 150.0,
+        "Cherry_Slot": 150.0,
+        "Clover": 250.0,
+        "Coin Stack_Slot": 250.0,
+        "Seven": 160.0,
+        "SlotX2": 190.0,
+        "SlotX3": 190.0
+      },
+      "To the Moon": {
+        "Market Crash": 10.0,
+        "No Growth": 300.0,
+        "Slow Growth": 300.0,
+        "Good Growth": 300.0,
+        "Stonks": 3.0
+      },
+      "Booster Pack": {
+        "Extinction": 160.0,
+        "Chicken": 190.0,
+        "Dino Egg": 190.0,
+        "Dino Footprint": 190.0,
+        "Triceratops": 190.0,
+        "Brachiosaurus": 155.0,
+        "T-Rex": 4.0,
+        "Shiny Footprint": 110.0,
+        "Shiny Egg": 110.0
+      }
+    }
+  },
+  {
+    "file": "sharedassets2.assets.split0",
+    "serialized_file": "sharedassets2.assets",
+    "path_id": 24,
+    "unity_class": "TextAsset",
+    "byte_start": 7324608,
+    "byte_size": 7060,
+    "raw_sha256": "44668b1515f836b535c32769b86248df188ede40fb122f75f18dbd64951bbdbd",
+    "name": "AchievementData",
+    "payload_path": "text-assets\\sharedassets2.assets.split0__24__AchievementData.json",
+    "payload_sha256": "3a045f9a9f4d257493a04f34068f9b53eadbe5a217b33c1e884a0bb015746503",
+    "payload_bytes": 7036,
+    "parsed": {
+      "Death_1": {
+        "id": "Death_1",
+        "displayName": "Gambling never pays off",
+        "description": "Die",
+        "tokens": 5.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Death_2": {
+        "id": "Death_2",
+        "displayName": "A losing bet",
+        "description": "Die twice",
+        "tokens": 5.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Death_3": {
+        "id": "Death_3",
+        "displayName": "Go for broke",
+        "description": "Die three times",
+        "tokens": 5.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Death_4": {
+        "id": "Death_4",
+        "displayName": "House always wins",
+        "description": "Die four times",
+        "tokens": 5.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Take Loan": {
+        "id": "Take Loan",
+        "displayName": "Don't read the fine print",
+        "description": "Take a loan",
+        "tokens": 2.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Super Jackpot": {
+        "id": "Super Jackpot",
+        "displayName": "What are the odds?",
+        "description": "Win a super jackpot",
+        "tokens": 20.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Broken Plates": {
+        "id": "Broken Plates",
+        "displayName": "Bad luck",
+        "description": "Crack 2 plates in a row",
+        "tokens": 12.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Jackpot on First Ticket": {
+        "id": "Jackpot on First Ticket",
+        "displayName": "Good luck",
+        "description": "Get a jackpot on the first ticket you scratch",
+        "tokens": 5.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Trash Jackpot": {
+        "id": "Trash Jackpot",
+        "displayName": "Why?",
+        "description": "Trash a Jackpot ticket",
+        "tokens": 3.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Bad kitty": {
+        "id": "Bad kitty",
+        "displayName": "Bad kitty",
+        "description": "Have mundo bankrupt you",
+        "tokens": 15.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Lucky cat": {
+        "id": "Lucky cat",
+        "displayName": "Lucky cat",
+        "description": "Have mundo scratch a super jackpot",
+        "tokens": 10.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Win your job": {
+        "id": "Win your job",
+        "displayName": "Win your job",
+        "description": "Win a jackpot on Day Job",
+        "tokens": 5.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "One of each please": {
+        "id": "One of each please",
+        "displayName": "One of each please",
+        "description": "Have all different tickets from all 4 catalogues on the table at once",
+        "tokens": 20.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Winning streak": {
+        "id": "Winning streak",
+        "displayName": "Winning streak",
+        "description": "Win a jackpot on all tickets from all 4 catalogues",
+        "tokens": 35.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Skip a catalogue": {
+        "id": "Skip a catalogue",
+        "displayName": "Skip a Catalogue",
+        "description": "Scratch final chance with a catalogue still on the table",
+        "tokens": 25.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Spend all the worlds money": {
+        "id": "Spend all the worlds money",
+        "displayName": "Spend all the worlds money",
+        "description": "Buy something more expensive than the global economy",
+        "tokens": 5.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Nap time": {
+        "id": "Nap time",
+        "displayName": "Nap time",
+        "description": "Make 1Sx while idle for at least 5 min",
+        "tokens": 10.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Lucky ticket": {
+        "id": "Lucky ticket",
+        "displayName": "Lucky ticket",
+        "description": "Win a prize that is 1000 times larger than the ticket cost",
+        "tokens": 15.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Big win": {
+        "id": "Big win",
+        "displayName": "Big win",
+        "description": "Win a prize that is 10.000 times larger than the ticket cost",
+        "tokens": 25.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "High level gambling": {
+        "id": "High level gambling",
+        "displayName": "High level gambling",
+        "description": "Win a prize that is 100.000 times larger than the ticket cost",
+        "tokens": 35.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Clicker minigame": {
+        "id": "Clicker minigame",
+        "displayName": "Clicker minigame",
+        "description": "Have a stack of 100 or more scratched tickets in Scratch Bot",
+        "tokens": 15.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Idle game": {
+        "id": "Idle game",
+        "displayName": "Idle game",
+        "description": "Start with all automation gadgets unlocked",
+        "tokens": 8.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Visit the Night Market": {
+        "id": "Visit the Night Market",
+        "displayName": "Visit the Night Market",
+        "description": "Buy and equip a cosmetic",
+        "tokens": 8.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Walk-in-closet": {
+        "id": "Walk-in-closet",
+        "displayName": "Walk-in-closet",
+        "description": "Buy all cosmetics",
+        "tokens": 15.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Honest work": {
+        "id": "Honest work",
+        "displayName": "Honest work",
+        "description": "Have $2000 without buying a scratch-off",
+        "tokens": 30.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Workaholic": {
+        "id": "Workaholic",
+        "displayName": "Workaholic",
+        "description": "Have $20M without buying a scratch-off",
+        "tokens": 60.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Soul Siphon": {
+        "id": "Soul Siphon",
+        "displayName": "Soul Siphon",
+        "description": "Create an artificial soul",
+        "tokens": 15.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Wizard": {
+        "id": "Wizard",
+        "displayName": "Wizard",
+        "description": "Use magic to scratch a ticket",
+        "tokens": 15.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Time machine": {
+        "id": "Time machine",
+        "displayName": "Time machine",
+        "description": "Upgrade Egg Timer to x5 speed",
+        "tokens": 20.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Scratch Final Chance Without Dying": {
+        "id": "Scratch Final Chance Without Dying",
+        "displayName": "Win everything?",
+        "description": "Scratch final chance without dying",
+        "tokens": 60.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Faithful Servant": {
+        "id": "Faithful Servant",
+        "displayName": "Faithful Servant",
+        "description": "Give the winning Final Chance to the corporation",
+        "tokens": 75.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": false
+      },
+      "Speedrun": {
+        "id": "Speedrun",
+        "displayName": "Speedrun",
+        "description": "Reach the ending in 30 min or less after prestige",
+        "tokens": 20.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Max out skill tree": {
+        "id": "Max out skill tree",
+        "displayName": "Max out skill tree",
+        "description": "Buy all prestige upgrades",
+        "tokens": 75.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Challenge_1": {
+        "id": "Challenge_1",
+        "displayName": "Challenge Apprentice",
+        "description": "Complete 1 challenge",
+        "tokens": 20.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Challenge_5": {
+        "id": "Challenge_5",
+        "displayName": "Challenge Novice",
+        "description": "Complete 5 challenges",
+        "tokens": 35.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Challenge_All": {
+        "id": "Challenge_All",
+        "displayName": "Challenge Master",
+        "description": "Complete all challenges",
+        "tokens": 50.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Beach Ending": {
+        "id": "Beach Ending",
+        "displayName": "No more gambling",
+        "description": "Find and scratch the Scritchy Scratchy Headquarters",
+        "tokens": 75.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      },
+      "Achievement Hunter": {
+        "id": "Achievement Hunter",
+        "displayName": "Achievement Hunter",
+        "description": "Get all achievements in the game",
+        "tokens": 100.0,
+        "extraReward": "",
+        "hidden": false,
+        "smallPopup": true
+      }
+    }
+  },
+  {
+    "file": "sharedassets2.assets.split0",
+    "serialized_file": "sharedassets2.assets",
+    "path_id": 25,
+    "unity_class": "TextAsset",
+    "byte_start": 7331680,
+    "byte_size": 1876,
+    "raw_sha256": "eaed12f05005d8e6fd3f08f05dfc710da8c848908cd895540a9e9d38abf43c44",
+    "name": "MachineTiersData",
+    "payload_path": "text-assets\\sharedassets2.assets.split0__25__MachineTiersData.json",
+    "payload_sha256": "fba66320504a74bb3a854f8155cc1ec006725d119ecf377e17f39139d510f758",
+    "payload_bytes": 1850,
+    "parsed": {
+      "0": {
+        "price": 5.0,
+        "paymentCount": 5,
+        "souls": 1,
+        "bonusIncome": 1.1
+      },
+      "1": {
+        "price": 100.0,
+        "paymentCount": 5,
+        "souls": 2,
+        "bonusIncome": 1.2
+      },
+      "2": {
+        "price": 2000.0,
+        "paymentCount": 8,
+        "souls": 4,
+        "bonusIncome": 1.3
+      },
+      "3": {
+        "price": 40000.0,
+        "paymentCount": 8,
+        "souls": 6,
+        "bonusIncome": 1.4
+      },
+      "4": {
+        "price": 800000.0,
+        "paymentCount": 10,
+        "souls": 8,
+        "bonusIncome": 1.5
+      },
+      "5": {
+        "price": 16000000.0,
+        "paymentCount": 10,
+        "souls": 10,
+        "bonusIncome": 1.6
+      },
+      "6": {
+        "price": 320000000.0,
+        "paymentCount": 13,
+        "souls": 12,
+        "bonusIncome": 1.7
+      },
+      "7": {
+        "price": 6400000000.0,
+        "paymentCount": 13,
+        "souls": 14,
+        "bonusIncome": 1.8
+      },
+      "8": {
+        "price": 128000000000.0,
+        "paymentCount": 15,
+        "souls": 16,
+        "bonusIncome": 1.9
+      },
+      "9": {
+        "price": 2560000000000.0,
+        "paymentCount": 15,
+        "souls": 18,
+        "bonusIncome": 2.0
+      },
+      "10": {
+        "price": 51200000000000.0,
+        "paymentCount": 20,
+        "souls": 20,
+        "bonusIncome": 2.1
+      },
+      "11": {
+        "price": 1000000000000000.0,
+        "paymentCount": 20,
+        "souls": 22,
+        "bonusIncome": 2.2
+      },
+      "12": {
+        "price": 2e+16,
+        "paymentCount": 25,
+        "souls": 24,
+        "bonusIncome": 2.3
+      },
+      "13": {
+        "price": 4e+17,
+        "paymentCount": 25,
+        "souls": 26,
+        "bonusIncome": 2.4
+      },
+      "14": {
+        "price": 8e+18,
+        "paymentCount": 30,
+        "souls": 28,
+        "bonusIncome": 2.5
+      },
+      "15": {
+        "price": 1.6e+20,
+        "paymentCount": 30,
+        "souls": 30,
+        "bonusIncome": 2.6
+      },
+      "16": {
+        "price": 3.2e+21,
+        "paymentCount": 35,
+        "souls": 32,
+        "bonusIncome": 2.7
+      },
+      "17": {
+        "price": 6.4e+22,
+        "paymentCount": 35,
+        "souls": 34,
+        "bonusIncome": 2.8
+      },
+      "18": {
+        "price": 1.28e+24,
+        "paymentCount": 40,
+        "souls": 36,
+        "bonusIncome": 2.9
+      },
+      "19": {
+        "price": 2.5600000000000002e+25,
+        "paymentCount": 40,
+        "souls": 38,
+        "bonusIncome": 3.0
+      },
+      "20": {
+        "price": 5.12e+26,
+        "paymentCount": 45,
+        "souls": 40,
+        "bonusIncome": 3.1
+      },
+      "21": {
+        "price": 1e+28,
+        "paymentCount": 45,
+        "souls": 42,
+        "bonusIncome": 3.2
+      },
+      "22": {
+        "price": 2.0000000000000002e+29,
+        "paymentCount": 50,
+        "souls": 44,
+        "bonusIncome": 3.3
+      },
+      "23": {
+        "price": 4e+30,
+        "paymentCount": 50,
+        "souls": 46,
+        "bonusIncome": 3.4
+      },
+      "24": {
+        "price": 8e+31,
+        "paymentCount": 50,
+        "souls": 48,
+        "bonusIncome": 3.5
+      },
+      "25": {
+        "price": 1.6e+33,
+        "paymentCount": 50,
+        "souls": 50,
+        "bonusIncome": 3.6
+      }
+    }
+  }
+]

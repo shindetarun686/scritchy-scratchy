@@ -1,0 +1,19 @@
+{
+  "apk": "C:\\Users\\shind\\OneDrive\\Desktop\\scratch\\Scritchy-Scratchy-v1.2.98-unlocked-apkvision.apk",
+  "apk_sha256": "b4faa79f03c3b856aa736a430dd19f53608c768e2e862d6b8cde1e830c73cdb8",
+  "reference": "User-supplied unlocked APK; official-release equivalence is not established",
+  "inputs": [
+    {
+      "member": "assets/bin/Data/Managed/Metadata/global-metadata.dat",
+      "snapshot": "C:\\Users\\shind\\AppData\\Local\\Temp\\scritchy-original-rules-20261208\\global-metadata.dat",
+      "bytes": 11992848,
+      "sha256": "ec165f57f405fd3242e80ad161bce2813d1403dc77bfbac99233487bc3ccbadd"
+    },
+    {
+      "member": "lib/arm64-v8a/libil2cpp.so",
+      "snapshot": "C:\\Users\\shind\\AppData\\Local\\Temp\\scritchy-original-rules-20261208\\libil2cpp.so",
+      "bytes": 84338752,
+      "sha256": "15c4b1f873eb5263d27a0653a32aadf6a6fc400918f5ab8971021279fa96e1fd"
+    }
+  ]
+}

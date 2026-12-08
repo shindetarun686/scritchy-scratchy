@@ -1,0 +1,65 @@
+{"metadata_index": 57578, "token": "0x6000aa6", "slot": 2725, "name": "Ticket::GetLuckIndex", "address": "0x2255404"}
+EXTENT 0xfc (next module pointer; may include padding or omit cold blocks)
+02255404  stp      x30, x21, [sp, #-0x20]!
+02255408  stp      x20, x19, [sp, #0x10]
+0225540c  adrp     x20, #0x4e3c000
+02255410  mov      x19, x0
+02255414  ldrb     w8, [x20, #0xd33]
+02255418  tbnz     w8, #0, #0x2255454
+0225541c  adrp     x0, #0x4b5b000
+02255420  ldr      x0, [x0, #0x2d0]
+02255424  bl       #0x20bca2c ; 
+02255428  adrp     x0, #0x4b5b000
+0225542c  ldr      x0, [x0, #0xef0]
+02255430  bl       #0x20bca2c ; 
+02255434  adrp     x0, #0x4b60000
+02255438  ldr      x0, [x0, #0x3a0]
+0225543c  bl       #0x20bca2c ; 
+02255440  adrp     x0, #0x4b5a000
+02255444  ldr      x0, [x0, #0xc78]
+02255448  bl       #0x20bca2c ; 
+0225544c  mov      w8, #1
+02255450  strb     w8, [x20, #0xd33]
+02255454  ldr      x8, [x19, #0x138]
+02255458  cbz      x8, #0x22554fc
+0225545c  ldr      x0, [x8, #0x50]
+02255460  cbz      x0, #0x22554fc
+02255464  adrp     x8, #0x4b60000
+02255468  mov      w1, wzr
+0225546c  ldr      x8, [x8, #0x3a0]
+02255470  ldr      x2, [x8]
+02255474  bl       #0x3727b6c ; 
+02255478  cbz      x0, #0x22554fc
+0225547c  ldr      x8, [x0, #0x30]
+02255480  cbz      x8, #0x22554fc
+02255484  adrp     x9, #0x4b5a000
+02255488  ldr      x9, [x9, #0xc78]
+0225548c  ldr      w20, [x8, #0x18]
+02255490  ldr      x0, [x9]
+02255494  bl       #0x2bc2264 ; 
+02255498  cbz      x0, #0x22554fc
+0225549c  ldr      x0, [x0, #0x68]
+022554a0  cbz      x0, #0x22554fc
+022554a4  adrp     x21, #0x4b5b000
+022554a8  mov      x1, xzr
+022554ac  ldr      x21, [x21, #0x2d0]
+022554b0  bl       #0x221afc0 ; PlayerScratching::get_ScratchLuck
+022554b4  ldr      x8, [x19, #0x138]
+022554b8  mov      w19, w0
+022554bc  mov      x1, xzr
+022554c0  mov      x0, x8
+022554c4  bl       #0x21d1718 ; 
+022554c8  ldr      x8, [x21]
+022554cc  mov      w21, w0
+022554d0  ldr      w9, [x8, #0xe4]
+022554d4  cbnz     w9, #0x22554e0
+022554d8  mov      x0, x8
+022554dc  bl       #0x20bcba8 ; 
+022554e0  mov      w0, w20
+022554e4  mov      w1, w19
+022554e8  mov      w2, w21
+022554ec  ldp      x20, x19, [sp, #0x10]
+022554f0  mov      x3, xzr
+022554f4  ldp      x30, x21, [sp], #0x20
+022554f8  b        #0x21ee600 ; Helper::GetMappedIndex
+022554fc  bl       #0x20bccd4 ; 

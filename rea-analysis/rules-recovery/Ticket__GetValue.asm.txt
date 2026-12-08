@@ -1,0 +1,243 @@
+{"metadata_index": 57566, "token": "0x6000a9a", "slot": 2713, "name": "Ticket::GetValue", "address": "0x22538d8"}
+EXTENT 0x3c4 (next module pointer; may include padding or omit cold blocks)
+022538d8  sub      sp, sp, #0xe0
+022538dc  str      d10, [sp, #0x60]
+022538e0  stp      d9, d8, [sp, #0x70]
+022538e4  stp      x29, x30, [sp, #0x80]
+022538e8  stp      x28, x27, [sp, #0x90]
+022538ec  stp      x26, x25, [sp, #0xa0]
+022538f0  stp      x24, x23, [sp, #0xb0]
+022538f4  stp      x22, x21, [sp, #0xc0]
+022538f8  stp      x20, x19, [sp, #0xd0]
+022538fc  adrp     x19, #0x4e3c000
+02253900  mov      w22, w2
+02253904  mov      x20, x0
+02253908  ldrb     w8, [x19, #0xd27]
+0225390c  str      w3, [sp, #4]
+02253910  str      x1, [sp, #0x68]
+02253914  tbnz     w8, #0, #0x22539b0
+02253918  adrp     x0, #0x4b5d000
+0225391c  ldr      x0, [x0, #0x708]
+02253920  bl       #0x20bca2c ; 
+02253924  adrp     x0, #0x4b5d000
+02253928  ldr      x0, [x0, #0x720]
+0225392c  bl       #0x20bca2c ; 
+02253930  adrp     x0, #0x4b5d000
+02253934  ldr      x0, [x0, #0x728]
+02253938  bl       #0x20bca2c ; 
+0225393c  adrp     x0, #0x4b5d000
+02253940  ldr      x0, [x0, #0x730]
+02253944  bl       #0x20bca2c ; 
+02253948  adrp     x0, #0x4b5d000
+0225394c  ldr      x0, [x0, #0x748]
+02253950  bl       #0x20bca2c ; 
+02253954  adrp     x0, #0x4b5d000
+02253958  ldr      x0, [x0, #0x750]
+0225395c  bl       #0x20bca2c ; 
+02253960  adrp     x0, #0x4b60000
+02253964  ldr      x0, [x0, #0x470]
+02253968  bl       #0x20bca2c ; 
+0225396c  adrp     x0, #0x4b5b000
+02253970  ldr      x0, [x0, #0x30]
+02253974  bl       #0x20bca2c ; 
+02253978  adrp     x0, #0x4b60000
+0225397c  ldr      x0, [x0, #0x478]
+02253980  bl       #0x20bca2c ; 
+02253984  adrp     x0, #0x4b60000
+02253988  ldr      x0, [x0, #0x480]
+0225398c  bl       #0x20bca2c ; 
+02253990  adrp     x0, #0x4b60000
+02253994  ldr      x0, [x0, #0x488]
+02253998  bl       #0x20bca2c ; 
+0225399c  adrp     x0, #0x4b5a000
+022539a0  ldr      x0, [x0, #0xd68]
+022539a4  bl       #0x20bca2c ; 
+022539a8  mov      w8, #1
+022539ac  strb     w8, [x19, #0xd27]
+022539b0  movi     v0.2d, #0000000000000000
+022539b4  ldr      x8, [sp, #0x68]
+022539b8  and      w1, w22, #1
+022539bc  mov      x0, x20
+022539c0  str      xzr, [sp, #0x50]
+022539c4  strb     wzr, [x8]
+022539c8  stp      q0, q0, [sp, #0x30]
+022539cc  bl       #0x2253c9c ; Ticket::GetSymbolCountDict
+022539d0  cbz      x0, #0x2253c00
+022539d4  adrp     x8, #0x4b5d000
+022539d8  adrp     x28, #0x4b5d000
+022539dc  adrp     x29, #0x4b60000
+022539e0  ldr      x8, [x8, #0x708]
+022539e4  adrp     x26, #0x4b60000
+022539e8  adrp     x27, #0x4b60000
+022539ec  adrp     x19, #0x4b60000
+022539f0  ldr      x28, [x28, #0x728]
+022539f4  ldr      x29, [x29, #0x488]
+022539f8  ldr      x26, [x26, #0x478]
+022539fc  ldr      x27, [x27, #0x480]
+02253a00  ldr      x19, [x19, #0x470]
+02253a04  ldr      x1, [x8]
+02253a08  add      x8, sp, #8
+02253a0c  bl       #0x3139b3c ; 
+02253a10  movi     d8, #0000000000000000
+02253a14  ldr      x8, [sp, #0x28]
+02253a18  fmov     d10, #1.00000000
+02253a1c  ldur     q0, [sp, #8]
+02253a20  ldur     q1, [sp, #0x18]
+02253a24  str      x8, [sp, #0x50]
+02253a28  add      x8, sp, #0x30
+02253a2c  stp      q0, q1, [sp, #0x30]
+02253a30  stp      xzr, x8, [sp, #8]
+02253a34  ldr      x1, [x28]
+02253a38  add      x0, sp, #0x30
+02253a3c  bl       #0x3316950 ; 
+02253a40  tbz      w0, #0, #0x2253b60
+02253a44  ldp      x24, x21, [sp, #0x40]
+02253a48  ldr      x0, [x29]
+02253a4c  bl       #0x20bccc4 ; 
+02253a50  mov      x1, xzr
+02253a54  mov      x23, x0
+02253a58  bl       #0x3ad69e0 ; 
+02253a5c  cbz      x23, #0x2253be4
+02253a60  mov      x22, x23
+02253a64  str      x24, [x22, #0x10]!
+02253a68  mov      x0, x22
+02253a6c  mov      x1, x24
+02253a70  bl       #0x20bc9d8 ; 
+02253a74  ldr      x24, [x20, #0xb8]
+02253a78  ldr      x0, [x26]
+02253a7c  bl       #0x20bccc4 ; 
+02253a80  mov      x25, x0
+02253a84  ldr      x2, [x27]
+02253a88  mov      x1, x23
+02253a8c  mov      x3, xzr
+02253a90  bl       #0x29db36c ; 
+02253a94  cbz      x24, #0x2253be8
+02253a98  ldr      x2, [x19]
+02253a9c  mov      x0, x24
+02253aa0  mov      x1, x25
+02253aa4  bl       #0x3728498 ; 
+02253aa8  ldr      x8, [x22]
+02253aac  cbz      x8, #0x2253be0
+02253ab0  ldr      w8, [x8, #0x38]
+02253ab4  cmp      w8, #4
+02253ab8  b.ne     #0x2253b14
+02253abc  cbz      x0, #0x2253bf4
+02253ac0  bl       #0x224d2b0 ; SymbolSlot::GetValue
+02253ac4  ldr      x8, [x22]
+02253ac8  cbz      x8, #0x2253bec
+02253acc  adrp     x9, #0x4b5b000
+02253ad0  fmov     d9, d0
+02253ad4  ldr      x9, [x9, #0x30]
+02253ad8  ldr      w23, [x8, #0x28]
+02253adc  ldr      x0, [x9]
+02253ae0  ldr      w9, [x0, #0xe4]
+02253ae4  cbnz     w9, #0x2253aec
+02253ae8  bl       #0x20bcba8 ; 
+02253aec  sdiv     w8, w21, w23
+02253af0  scvtf    d0, w8
+02253af4  fmul     d1, d9, d0
+02253af8  fmov     d0, #1.00000000
+02253afc  mov      x0, xzr
+02253b00  bl       #0x3a95be0 ; 
+02253b04  fmul     d10, d10, d0
+02253b08  ldr      x8, [x22]
+02253b0c  cbnz     x8, #0x2253b38
+02253b10  b        #0x2253bf8 ; 
+02253b14  cbz      x0, #0x2253bfc
+02253b18  bl       #0x224d2b0 ; SymbolSlot::GetValue
+02253b1c  ldr      x8, [x22]
+02253b20  cbz      x8, #0x2253bf0
+02253b24  ldr      w9, [x8, #0x28]
+02253b28  sdiv     w9, w21, w9
+02253b2c  scvtf    d1, w9
+02253b30  fmul     d0, d0, d1
+02253b34  fadd     d8, d8, d0
+02253b38  ldr      w9, [x8, #0x28]
+02253b3c  cmp      w9, w21
+02253b40  b.gt     #0x2253a34
+02253b44  ldr      w8, [x8, #0x38]
+02253b48  cmp      w8, #2
+02253b4c  b.ne     #0x2253a34
+02253b50  ldr      x8, [sp, #0x68]
+02253b54  mov      w9, #1
+02253b58  strb     w9, [x8]
+02253b5c  b        #0x2253a34 ; 
+02253b60  adrp     x8, #0x4b5d000
+02253b64  add      x0, sp, #0x30
+02253b68  ldr      x8, [x8, #0x720]
+02253b6c  ldr      x1, [x8]
+02253b70  bl       #0x3316a74 ; 
+02253b74  ldr      x8, [x20, #0x138]
+02253b78  cbz      x8, #0x2253c00
+02253b7c  ldr      x0, [x8, #0x10]
+02253b80  adrp     x8, #0x4b5a000
+02253b84  mov      x2, xzr
+02253b88  ldr      x8, [x8, #0xd68]
+02253b8c  ldr      x1, [x8]
+02253b90  bl       #0x3929ae8 ; 
+02253b94  tbnz     w0, #0, #0x2253bb4
+02253b98  ldr      w8, [sp, #4]
+02253b9c  mov      x0, x20
+02253ba0  and      w1, w8, #1
+02253ba4  bl       #0x2253f10 ; Ticket::GetMult
+02253ba8  fmul     d1, d10, d8
+02253bac  fcvt     d0, s0
+02253bb0  fmul     d8, d1, d0
+02253bb4  fmov     d0, d8
+02253bb8  ldp      x20, x19, [sp, #0xd0]
+02253bbc  ldp      x22, x21, [sp, #0xc0]
+02253bc0  ldr      d10, [sp, #0x60]
+02253bc4  ldp      x24, x23, [sp, #0xb0]
+02253bc8  ldp      x26, x25, [sp, #0xa0]
+02253bcc  ldp      x28, x27, [sp, #0x90]
+02253bd0  ldp      x29, x30, [sp, #0x80]
+02253bd4  ldp      d9, d8, [sp, #0x70]
+02253bd8  add      sp, sp, #0xe0
+02253bdc  ret      
+02253be0  bl       #0x20bccd4 ; 
+02253be4  bl       #0x20bccd4 ; 
+02253be8  bl       #0x20bccd4 ; 
+02253bec  bl       #0x20bccd4 ; 
+02253bf0  bl       #0x20bccd4 ; 
+02253bf4  bl       #0x20bccd4 ; 
+02253bf8  bl       #0x20bccd4 ; 
+02253bfc  bl       #0x20bccd4 ; 
+02253c00  bl       #0x20bccd4 ; 
+02253c04  b        #0x2253c44 ; 
+02253c08  b        #0x2253c44 ; 
+02253c0c  b        #0x2253c44 ; 
+02253c10  b        #0x2253c44 ; 
+02253c14  b        #0x2253c44 ; 
+02253c18  b        #0x2253c44 ; 
+02253c1c  b        #0x2253c44 ; 
+02253c20  b        #0x2253c44 ; 
+02253c24  b        #0x2253c44 ; 
+02253c28  b        #0x2253c44 ; 
+02253c2c  b        #0x2253c44 ; 
+02253c30  b        #0x2253c44 ; 
+02253c34  b        #0x2253c44 ; 
+02253c38  b        #0x2253c44 ; 
+02253c3c  b        #0x2253c44 ; 
+02253c40  b        #0x2253c44 ; 
+02253c44  mov      x21, x0
+02253c48  cmp      w1, #1
+02253c4c  b.ne     #0x2253c88
+02253c50  mov      x0, x21
+02253c54  bl       #0x48a0040 ; 
+02253c58  ldr      x21, [x0]
+02253c5c  str      x21, [sp, #8]
+02253c60  bl       #0x48a0050 ; 
+02253c64  adrp     x8, #0x4b5d000
+02253c68  ldr      x0, [sp, #0x10]
+02253c6c  ldr      x8, [x8, #0x720]
+02253c70  ldr      x1, [x8]
+02253c74  bl       #0x3316a74 ; 
+02253c78  cbz      x21, #0x2253b74
+02253c7c  mov      x0, x21
+02253c80  bl       #0x20bcccc ; 
+02253c84  mov      x21, x0
+02253c88  add      x0, sp, #8
+02253c8c  bl       #0x1dc77bc ; 
+02253c90  mov      x0, x21
+02253c94  bl       #0x21ab53c ; 
+02253c98  bl       #0x1dc6c00 ; 

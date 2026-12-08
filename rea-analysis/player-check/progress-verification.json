@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checks": [
+    "full desk blocks purchase without charge",
+    "partial scratch persisted",
+    "restart restored wallet and pending tickets",
+    "restored ticket completed and paid once"
+  ],
+  "before": {
+    "coins": 4,
+    "completed": 3
+  },
+  "after": {
+    "coins": 3,
+    "completed": 4,
+    "pending": 2
+  }
+}

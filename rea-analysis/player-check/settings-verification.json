@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checks": [
+    "settings opens without placeholder alert",
+    "music slider persisted",
+    "gadgets screen opens",
+    "unaffordable upgrade did not charge"
+  ],
+  "music_before": 0.008875739760696888,
+  "music_test": 0.7892012000083923,
+  "music_restored": 0.01627218909561634
+}

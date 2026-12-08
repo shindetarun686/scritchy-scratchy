@@ -1,0 +1,11 @@
+{
+  "arguments": [],
+  "loaderUrl": "unity/Build/unity.loader.js",
+  "dataUrl": "unity/Build/unity.data",
+  "frameworkUrl": "unity/Build/unity.framework.js",
+  "codeUrl": "unity/Build/unity.wasm",
+  "streamingAssetsUrl": "unity/StreamingAssets",
+  "companyName": "Local Reconstruction",
+  "productName": "Scritchy Recreation",
+  "productVersion": "1.0"
+}

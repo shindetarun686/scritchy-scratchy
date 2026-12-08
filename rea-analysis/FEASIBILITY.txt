@@ -1,0 +1,120 @@
+Scritchy Scratchy APK: initial reverse-engineering feasibility
+Date: 2026-12-07
+
+Scope: Static feasibility for recreation, behavior changes and asset extraction.
+The game was not installed or executed. No APK patches were made.
+
+FRESH REA APK PASS
+REA bound the APK successfully. APK SHA-256:
+b4faa79f03c3b856aa736a430dd19f53608c768e2e862d6b8cde1e830c73cdb8
+The complete ZIP inventory covers 1,852 file entries with no integrity
+contradictions. REA retained 1,823 content-addressed nodes and 1,851 edges.
+Key verified entries include AndroidManifest.xml (19,192 bytes),
+globalgamemanagers (1,369,332 bytes), global-metadata.dat (11,992,848 bytes),
+boot.config (192 bytes), and arm64-v8a/libil2cpp.so (84,338,752 bytes).
+APK inventory parent Evidence: ev_274826f7397d2214d1b22bf9a36a6472b69bdafc2dc2d99268584439e8da6653
+APK inventory view Evidence: ev_35359748ad7c1814cd2adf2a7902aa6643cb1d7fdd72f7287e9fa138d8f62411
+
+REA decoded global-metadata.dat as Unity IL2CPP metadata version 31. The
+metadata contains 111 images, 14,261 types, 93,701 methods, 57,838 fields,
+17,994 properties, 102,760 parameters and 18,372 string literals.
+Metadata summary Evidence: ev_ad3c2acf67206948d13af119830d0407da1f990a8dd4545830884ee25b7367fc
+
+UNITYFS ASSET PASS
+REA identified Addressables bundles as UnityFS containers. Three representative
+bundles were extracted with containment and integrity verification into
+rea-analysis/extracted-bundles: the monoscripts bundle, shared localization
+assets, and English localization strings. Extraction Evidence:
+ev_0f4fdc01872649ebf3b0300ab674002b6a0124f9f7fc61263e1b31ac2a7713bd
+REA then inspected the shared localization bundle and confirmed UnityFS format
+version 8, Unity engine version 6000.0.83f1, two data blocks and an available
+directory. Its serialized objects were not decoded by the current REA UnityFS
+provider, so the next asset step is to select larger gameplay bundles and use a
+Unity asset decoder for textures, sprites, audio and serialized objects.
+
+OBSERVED
+Input: Scritchy-Scratchy-v1.2.98-unlocked-apkvision.apk (212,618,645 bytes).
+ZIP inspection: 1,851 entries; 1,308 entries under assets/bin/Data/,
+365,487,112 uncompressed bytes in that directory.
+Unity IL2CPP build with arm64-v8a libil2cpp.so (84,338,752 bytes),
+libunity.so, global-metadata.dat, Unity data and Addressables bundles.
+The archive also contains libAPKVISION.so, libpairipcore.so and libstub.so.
+Names alone do not establish these libraries' behavior or protection effects.
+
+REA decoded unencrypted metadata version 31:
+111 assembly images, 14,261 types, 93,701 methods, 18,372 string literals.
+These totals include engine and third-party code.
+Assembly-CSharp.dll contains 505 types, including compiler-generated types.
+Readable game types include Ticket, TicketData, SymbolSlot, PlayerScratching,
+PlayerWallet, PlayerCashOut, UpgradeShop, UpgradeData, PrestigeManager,
+ProgressionManager, SaveData, SaveManager, AndroidSaveStorage and ScratchBot.
+SDK assembly names include Unity Purchasing, Authentication and CloudCode;
+presence does not establish active use or server authority.
+
+ASSESSMENT (INFERENCES)
+Recreation: technically plausible. Readable game structure and packaged data
+provide a strong starting point. Rules, timing, rendering and interactions
+still need asset/native analysis and runtime comparison. This is not recovery
+of an original editable Unity project or original C# source.
+Behavior changes: likely feasible in selected local systems, but no specific
+patch is proven. Need reliable native address mapping and focused function
+analysis, followed by rebuild/signing and runtime verification.
+Asset extraction: promising because Unity data and bundles are present.
+Raw metadata and native-library extraction succeeded; textures, sprites,
+audio, scenes and serialized gameplay data have not yet been decoded.
+Exact source/project recovery and complete service reproduction: not established.
+An APK alone does not supply server implementation, editor history or all
+original source-level information.
+
+BLOCKERS AND LIMITS
+REA's Android package decompiler is unavailable: REA_JADX_MCP_JAR is unset.
+Automatic metadata/native linking failed with code-gen-modules-not-found:
+a loader-owned module name pointer could match another module record.
+Metadata-only decoding succeeded. Function addresses and bodies remain unverified.
+The filename describes a modified/unlocked distribution. No original APK was
+provided for comparison; original-versus-modified behavior is unknown.
+No malware verdict, signature verification or runtime behavior claim is made.
+
+EVIDENCE
+Metadata SHA-256:
+ec165f57f405fd3242e80ad161bce2813d1403dc77bfbac99233487bc3ccbadd
+Complete metadata parent:
+ev_ba711cfca17e34b8f16f68010b6482b303c568ec7cece77c5ab9c52e1ca1591e
+Assembly images:
+ev_13f4d753d15d3218e6a53ce631af54669c7ba9252f49d215c30924afa5d22fd1
+Game type rows 7602-7701:
+ev_2e8025f0dc0a502634a414bcc80f2d7504a79c9034e1223c7a2735b85250fde3
+Game type rows 7702-8106:
+ev_3977f3c570a1e92a48bdd44b9a63121b9c8f6777d070631ade355ef3445c4ae5
+
+NEXT WORK
+Decode representative sprites/audio and serialized TicketData/UpgradeData.
+Resolve native registration ambiguity and inspect ticket generation/payout,
+scratching, wallet and saving functions. Compare with observed game behavior.
+Then implement one representative scratch-ticket loop to measure reconstruction
+fidelity before expanding to the whole game.
+
+RUNTIME FOLLOW-UP (2026-12-07)
+Started existing BlueStacks Pie64 instance and installed supplied APK.
+Package: com.fundaygames.scritchyscratchy; version 1.2.98.
+Launched UnityPlayerGameActivity. Runtime logs report Unity 6000.0.83f1,
+IL2CPP arm64-v8a on BlueStacks Android 9/API 28.
+After startup completed, the main menu was observed, then Play was opened.
+Observed gameplay screen: coin count 1, ticket count 0/3, Tickets/Gadgets tabs,
+Day Job ticket priced at $1 (Lvl 0), scratch table, red telephone and settings.
+Music log reported DayJob. Google Play authentication repeatedly canceled,
+but local gameplay loaded. Emulator left open.
+Saved runtime-startup.log, scritchy-screen-now.png and scritchy-play2.png
+beside this report.
+
+LOCAL UNITY DECODING (2026-12-07)
+Installed UnityPy 1.25.4 and loaded the extracted Unity Data directory.
+UnityPy found 40,129 serialized objects: 1,135 Sprite objects, 1,076 Texture2D
+objects, 114 AudioClips, 12,449 MonoBehaviours, 7,335 GameObjects and 6,446
+RectTransforms. It exported 2,211 images and an object/audio manifest to
+rea-analysis/exported-assets. The contact sheet is
+rea-analysis/exported-assets/sprites-preview.jpg and the searchable manifest is
+rea-analysis/exported-assets/asset-manifest.csv. The preview contains ticket
+art, desk objects, coins, gadgets, phone and UI fragments, confirming the
+playable visual assets are present in the APK.
+

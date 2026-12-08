@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "package": "local.reconstruction.scritchy",
+  "activity": "com.unity3d.player.UnityPlayerGameActivity",
+  "apk_bytes": 35084461,
+  "screen": [
+    1600,
+    900
+  ],
+  "checks": [
+    "APK package and signature valid",
+    "installed separately from original",
+    "player initialized",
+    "buy, touch scratch and collect produced coins=2 pending=0 completed=1"
+  ]
+}
