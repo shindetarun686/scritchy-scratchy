@@ -1,0 +1,23 @@
+{"metadata_index": 57529, "token": "0x6000a75", "slot": 2676, "name": "Ticket::IsSuperJackpotTicket", "address": "0x224f720"}
+EXTENT 0x54 (next candidate pointer; not a proven complete function extent)
+0224f720  str      x30, [sp, #-0x20]!
+0224f724  stp      x20, x19, [sp, #0x10]
+0224f728  adrp     x20, #0x4e3c000
+0224f72c  mov      x19, x0
+0224f730  ldrb     w8, [x20, #0xd08]
+0224f734  tbnz     w8, #0, #0x224f74c
+0224f738  adrp     x0, #0x4b60000
+0224f73c  ldr      x0, [x0, #0x2a0]
+0224f740  bl       #0x20bca2c ;
+0224f744  mov      w8, #1
+0224f748  strb     w8, [x20, #0xd08]
+0224f74c  cbz      x19, #0x224f770
+0224f750  adrp     x8, #0x4b60000
+0224f754  mov      x0, x19
+0224f758  mov      x2, xzr
+0224f75c  ldr      x8, [x8, #0x2a0]
+0224f760  ldp      x20, x19, [sp, #0x10]
+0224f764  ldr      x1, [x8]
+0224f768  ldr      x30, [sp], #0x20
+0224f76c  b        #0x3929b5c ;
+0224f770  bl       #0x20bccd4 ;

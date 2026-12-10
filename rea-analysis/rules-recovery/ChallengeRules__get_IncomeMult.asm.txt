@@ -1,0 +1,15 @@
+{"metadata_index": 55206, "token": "0x6000162", "slot": 353, "name": "ChallengeRules::get_IncomeMult", "address": "0x21d08e0"}
+EXTENT 0x34 (next candidate pointer; not a proven complete function extent)
+021d08e0  str      d8, [sp, #-0x10]!
+021d08e4  str      x30, [sp, #8]
+021d08e8  fmov     d0, #1.00000000
+021d08ec  mov      w0, #0x16
+021d08f0  bl       #0x21ce42c ; ChallengeRules::GetValue
+021d08f4  mov      x0, xzr
+021d08f8  fmov     d8, d0
+021d08fc  bl       #0x21d5f60 ; SpecialUpgrades::get_WinningsMult
+021d0900  fcvt     s1, d8
+021d0904  ldr      x30, [sp, #8]
+021d0908  fmul     s0, s0, s1
+021d090c  ldr      d8, [sp], #0x10
+021d0910  ret

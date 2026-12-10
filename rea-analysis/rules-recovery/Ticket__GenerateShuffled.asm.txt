@@ -8,18 +8,18 @@ EXTENT 0x80 (next module pointer; may include padding or omit cold blocks)
 02252410  tbnz     w8, #0, #0x2252428
 02252414  adrp     x0, #0x4b5d000
 02252418  ldr      x0, [x0, #0xa8]
-0225241c  bl       #0x20bca2c ; 
+0225241c  bl       #0x20bca2c ;
 02252420  mov      w8, #1
 02252424  strb     w8, [x20, #0xd1c]
 02252428  ldr      x0, [x19, #0x138]
 0225242c  mov      x1, xzr
-02252430  bl       #0x21d58f8 ; 
+02252430  bl       #0x21d58f8 ; Shuffle::GetSymbolChances
 02252434  cbz      x0, #0x2252478
 02252438  adrp     x8, #0x4b5d000
 0225243c  mov      x20, x0
 02252440  ldr      x8, [x8, #0xa8]
 02252444  ldr      x1, [x8]
-02252448  bl       #0x314a9b0 ; 
+02252448  bl       #0x314a9b0 ;
 0225244c  cbz      w0, #0x225246c
 02252450  mov      x0, x19
 02252454  mov      x1, x20
@@ -30,5 +30,5 @@ EXTENT 0x80 (next module pointer; may include padding or omit cold blocks)
 02252468  b        #0x2252ba0 ; Ticket::ApplyVariantSprites
 0225246c  ldp      x20, x19, [sp, #0x10]
 02252470  ldr      x30, [sp], #0x20
-02252474  ret      
-02252478  bl       #0x20bccd4 ; 
+02252474  ret
+02252478  bl       #0x20bccd4 ;

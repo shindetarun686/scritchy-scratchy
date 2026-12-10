@@ -1,0 +1,99 @@
+{
+  "scope": "Sampled visual comparison of user-identified original v1.2.98 footage with the current reconstruction.",
+  "video_sha256": "29f2a89f5f0f731d0c7bce48f5eb49b95fa2a91d17a3460ef465665e345c0646",
+  "duration_seconds": 44.13677777777778,
+  "sample_frames": 45,
+  "event_frames": 45,
+  "source_retained": "rea-analysis/video-reference-2026-12-09/source-recording.mp4",
+  "report": "rea-analysis/video-reference-2026-12-09/COMPARISON.md",
+  "current_build_verification": "rea-analysis/rules-recovery/slot-layout-verification.json",
+  "coverage": [
+    "menu transition",
+    "progressed desk",
+    "one successful Day Job cleaning and collection",
+    "cosmetics browsing",
+    "Gadgets inventory",
+    "pause and return to menu"
+  ],
+  "findings": [
+    {
+      "id": "V01",
+      "priority": "high"
+    },
+    {
+      "id": "V02",
+      "priority": "high"
+    },
+    {
+      "id": "V03",
+      "priority": "high"
+    },
+    {
+      "id": "V04",
+      "priority": "high"
+    },
+    {
+      "id": "V05",
+      "priority": "high"
+    },
+    {
+      "id": "V06",
+      "priority": "high"
+    },
+    {
+      "id": "V07",
+      "priority": "medium"
+    },
+    {
+      "id": "V08",
+      "priority": "medium"
+    },
+    {
+      "id": "V09",
+      "priority": "medium"
+    },
+    {
+      "id": "V10",
+      "priority": "medium"
+    },
+    {
+      "id": "V11",
+      "priority": "medium"
+    },
+    {
+      "id": "V12",
+      "priority": "medium"
+    }
+  ],
+  "verified_wallet_trace": [
+    61,
+    60,
+    70
+  ],
+  "verified_goal_trace": [
+    691,
+    701
+  ],
+  "rules_changed": false,
+  "runtime_changed": false,
+  "audio_analyzed": false,
+  "limitations": [
+    "Sampled recording, not instrumentation of original code",
+    "Different save states and viewport sizes in comparison screenshots",
+    "Later ticket families and major progression systems not demonstrated"
+  ],
+  "original_asset_candidates": [
+    {
+      "path": "rea-analysis/exported-assets/10963_Sprite_10963.png",
+      "sha256": "a4e6a2c76bb0da963efa1cd29f8f5c6588b03c163a6a205d478179429403dea0"
+    },
+    {
+      "path": "rea-analysis/exported-assets/13738_Sprite_13738.png",
+      "sha256": "91066b7eec14d759b22b55747b2d6b0023d438326a28f9393994af3d9b5ebb18"
+    },
+    {
+      "path": "rea-analysis/exported-assets/08646_Sprite_8646.png",
+      "sha256": "7c7b3ab5f1ea46744b816c0c259b70f5471678dce28f6439b74e86833b86f3c4"
+    }
+  ]
+}

@@ -1,6 +1,11 @@
 SCRITCHY SCRATCHY WORKSPACE TRANSFER
 Prepared: 8 December 2026
 
+Latest rules pass: source tables and provenance are now in the Unity project's
+Assets/Resources/OriginalRules and rea-analysis/rules-recovery. The updated web
+export passed browser checks in web-check-recovered-rules. The Windows/APK
+downloads are earlier builds and do not contain the newest rule changes.
+
 COPY THESE TOGETHER
 
 Copy the scratch folder to the new PC. A different drive, folder, or Windows

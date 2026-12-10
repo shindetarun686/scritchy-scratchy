@@ -1,11 +1,15 @@
 """Dump selected shipped AArch64 bytes using the separately recorded candidate map."""
-import io,json,sys
+import io,json,sys,re
 from pathlib import Path
 from elftools.elf.elffile import ELFFile
 from capstone import Cs,CS_ARCH_ARM64,CS_MODE_LITTLE_ENDIAN
 root=Path(__file__).parent/'rules-recovery'
 methods=json.loads((root/'native-game-method-candidates.json').read_text())['methods']
-raw=(Path.home()/'AppData/Local/Temp/scritchy-original-rules-20261208/libil2cpp.so').read_bytes()
+binary=Path(__file__).parent/'libil2cpp.so'
+if not binary.exists():binary=Path.home()/'AppData/Local/Temp/scritchy-original-rules-20261208/libil2cpp.so'
+raw=binary.read_bytes()
+import hashlib
+assert hashlib.sha256(raw).hexdigest()=='15c4b1f873eb5263d27a0653a32aadf6a6fc400918f5ab8971021279fa96e1fd','Unexpected native artifact identity'
 segments=[s for s in ELFFile(io.BytesIO(raw)).iter_segments() if s['p_type']=='PT_LOAD']
 def offset(va):
     for s in segments:
@@ -26,5 +30,5 @@ for m in methods:
         if ins.mnemonic in ('bl','b') and ins.op_str.startswith('#'):
             annotation=' ; '+','.join(names.get(int(ins.op_str[1:],16),[]))
         lines.append(f'{ins.address:08x}  {ins.mnemonic:8} {ins.op_str}{annotation}')
-    dest=root/(m['name'].replace('::','__')+'.asm.txt');dest.write_text('\n'.join(lines))
+    dest=root/(re.sub(r'[^A-Za-z0-9_.-]','_',m['name'].replace('::','__'))+'.asm.txt');dest.write_text('\n'.join(line.rstrip() for line in lines),newline='\n')
     print('ASM',m['name'],hex(va),length,flush=True)

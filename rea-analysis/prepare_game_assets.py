@@ -6,7 +6,7 @@ workspace=root.parent
 rows=list(csv.DictReader((root/'exported-assets/asset-manifest.csv').open(encoding='utf-8-sig')))
 byid={int(r['index']):r for r in rows}
 dest=workspace/'ScritchyScratchyRebuild2/Assets/Resources/GameArt';dest.mkdir(parents=True,exist_ok=True)
-selected={'logo':39103,'desk':39091,'glow':39100,'discord':39088,'phone-base':39429,'phone-top':39484,'phone-dial':39458,'gear':39457,'coin':39388,'plate':13738,'sponge':8646,'dayjob':774,'quickcash':39337,'mini':39514,'apple':39544,'twowin':39359,'snake':39468,'ticket':10875,'halloween':758,'bank':15871,'turtle':39439,'bomb':39453,'final':13052,'bot':15142,'clover':5116}
+selected={'logo':39103,'desk':39091,'glow':39100,'discord':39088,'phone-base':39429,'phone-top':39484,'phone-dial':39458,'gear':39457,'coin':39388,'plate':13738,'sponge':8646,'dayjob-food':10963,'dayjob':774,'quickcash':39337,'mini':39514,'apple':39544,'twowin':39359,'snake':39468,'ticket':10875,'halloween':758,'bank':15871,'turtle':39439,'bomb':39453,'final':13052,'bot':15142,'clover':5116}
 mapping=[]
 for name,index in selected.items():
     row=byid[index];p=root/'exported-assets'/Path(row['path']).name

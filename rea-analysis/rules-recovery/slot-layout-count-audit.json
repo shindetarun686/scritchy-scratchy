@@ -1,0 +1,116 @@
+{
+  "scope": "Static imported-table comparison; Unity execution and browser results are recorded separately in slot-layout-verification.json.",
+  "generator": "GameState.SlotCount reads OriginalRules.Layout(id).slots.Length for mapped definitions.",
+  "baseline": "generator-slot-count-audit.json",
+  "corrected_count": 17,
+  "resolved": [
+    {
+      "ticket": "Challenge Complete",
+      "previous_generated_slots": 1,
+      "new_generated_slots": 3,
+      "recovered_prefab_slots": 3
+    },
+    {
+      "ticket": "Apple Tree",
+      "previous_generated_slots": 7,
+      "new_generated_slots": 5,
+      "recovered_prefab_slots": 5
+    },
+    {
+      "ticket": "Quick Cash",
+      "previous_generated_slots": 6,
+      "new_generated_slots": 7,
+      "recovered_prefab_slots": 7
+    },
+    {
+      "ticket": "Final Chance",
+      "previous_generated_slots": 1,
+      "new_generated_slots": 3,
+      "recovered_prefab_slots": 3
+    },
+    {
+      "ticket": "Sand Dollars",
+      "previous_generated_slots": 7,
+      "new_generated_slots": 9,
+      "recovered_prefab_slots": 9
+    },
+    {
+      "ticket": "Scratch My Back",
+      "previous_generated_slots": 5,
+      "new_generated_slots": 7,
+      "recovered_prefab_slots": 7
+    },
+    {
+      "ticket": "The Bomb",
+      "previous_generated_slots": 5,
+      "new_generated_slots": 8,
+      "recovered_prefab_slots": 8
+    },
+    {
+      "ticket": "Bank Break",
+      "previous_generated_slots": 6,
+      "new_generated_slots": 1,
+      "recovered_prefab_slots": 1
+    },
+    {
+      "ticket": "Xmas Countdown",
+      "previous_generated_slots": 6,
+      "new_generated_slots": 24,
+      "recovered_prefab_slots": 24
+    },
+    {
+      "ticket": "Berry Picking",
+      "previous_generated_slots": 9,
+      "new_generated_slots": 10,
+      "recovered_prefab_slots": 10
+    },
+    {
+      "ticket": "Trick or Treat",
+      "previous_generated_slots": 4,
+      "new_generated_slots": 3,
+      "recovered_prefab_slots": 3
+    },
+    {
+      "ticket": "Slot Machine",
+      "previous_generated_slots": 7,
+      "new_generated_slots": 9,
+      "recovered_prefab_slots": 9
+    },
+    {
+      "ticket": "Booster Pack",
+      "previous_generated_slots": 9,
+      "new_generated_slots": 6,
+      "recovered_prefab_slots": 6
+    },
+    {
+      "ticket": "Final Chance_Win",
+      "previous_generated_slots": 2,
+      "new_generated_slots": 3,
+      "recovered_prefab_slots": 3
+    },
+    {
+      "ticket": "Runestone",
+      "previous_generated_slots": 5,
+      "new_generated_slots": 1,
+      "recovered_prefab_slots": 1
+    },
+    {
+      "ticket": "Hand of Death",
+      "previous_generated_slots": 6,
+      "new_generated_slots": 3,
+      "recovered_prefab_slots": 3
+    },
+    {
+      "ticket": "Internal Documents",
+      "previous_generated_slots": 5,
+      "new_generated_slots": 1,
+      "recovered_prefab_slots": 1
+    }
+  ],
+  "remaining_mismatches_for_these_17": [],
+  "limitations": [
+    "25 definitions directly mapped to 27 recovered templates",
+    "Other special variants retain provisional fallback counts",
+    "Original runtime trace comparison remains outstanding"
+  ]
+}

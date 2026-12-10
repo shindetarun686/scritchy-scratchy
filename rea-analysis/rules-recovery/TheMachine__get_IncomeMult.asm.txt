@@ -1,0 +1,43 @@
+{"metadata_index": 57299, "token": "0x600098f", "slot": 2446, "name": "TheMachine::get_IncomeMult", "address": "0x2246514"}
+EXTENT 0xa4 (next candidate pointer; not a proven complete function extent)
+02246514  str      x30, [sp, #-0x20]!
+02246518  stp      x20, x19, [sp, #0x10]
+0224651c  adrp     x20, #0x4e3c000
+02246520  mov      x19, x0
+02246524  ldrb     w8, [x20, #0xc90]
+02246528  tbnz     w8, #0, #0x224654c
+0224652c  adrp     x0, #0x4b5f000
+02246530  ldr      x0, [x0, #0xf88]
+02246534  bl       #0x20bca2c ;
+02246538  adrp     x0, #0x4b5f000
+0224653c  ldr      x0, [x0, #0xf90]
+02246540  bl       #0x20bca2c ;
+02246544  mov      w8, #1
+02246548  strb     w8, [x20, #0xc90]
+0224654c  bl       #0x22463d4 ; TheMachine::get_CurrentTier
+02246550  cbz      w0, #0x22465a4
+02246554  ldr      x20, [x19, #0xa0]
+02246558  bl       #0x22463d4 ; TheMachine::get_CurrentTier
+0224655c  ldr      x8, [x19, #0xa0]
+02246560  cbz      x8, #0x22465b4
+02246564  cbz      x20, #0x22465b4
+02246568  ldr      w8, [x8, #0x18]
+0224656c  adrp     x9, #0x4b5f000
+02246570  sub      w10, w0, #1
+02246574  ldr      x9, [x9, #0xf90]
+02246578  mov      x0, x20
+0224657c  sub      w8, w8, #1
+02246580  cmp      w10, w8
+02246584  ldr      x2, [x9]
+02246588  csel     w8, w10, w8, lt
+0224658c  cmp      w10, #0
+02246590  csel     w1, wzr, w8, lt
+02246594  bl       #0x3727b6c ;
+02246598  cbz      x0, #0x22465b4
+0224659c  ldr      s0, [x0, #0x20]
+022465a0  b        #0x22465a8 ;
+022465a4  fmov     s0, #1.00000000
+022465a8  ldp      x20, x19, [sp, #0x10]
+022465ac  ldr      x30, [sp], #0x20
+022465b0  ret
+022465b4  bl       #0x20bccd4 ;

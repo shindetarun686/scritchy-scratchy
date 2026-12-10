@@ -1,0 +1,191 @@
+{"metadata_index": 57551, "token": "0x6000a8b", "slot": 2698, "name": "Ticket::Generate", "address": "0x2251dcc"}
+EXTENT 0x2f4 (next candidate pointer; not a proven complete function extent)
+02251dcc  sub      sp, sp, #0x60
+02251dd0  str      x30, [sp, #0x10]
+02251dd4  stp      x26, x25, [sp, #0x20]
+02251dd8  stp      x24, x23, [sp, #0x30]
+02251ddc  stp      x22, x21, [sp, #0x40]
+02251de0  stp      x20, x19, [sp, #0x50]
+02251de4  adrp     x21, #0x4e3c000
+02251de8  adrp     x20, #0x4b5c000
+02251dec  mov      x19, x0
+02251df0  ldrb     w8, [x21, #0xd1a]
+02251df4  ldr      x20, [x20, #0x3c0]
+02251df8  tbnz     w8, #0, #0x2251e88
+02251dfc  adrp     x0, #0x4b5a000
+02251e00  ldr      x0, [x0, #0xea8]
+02251e04  bl       #0x20bca2c ;
+02251e08  adrp     x0, #0x4b5b000
+02251e0c  ldr      x0, [x0, #0xea8]
+02251e10  bl       #0x20bca2c ;
+02251e14  adrp     x0, #0x4b5b000
+02251e18  ldr      x0, [x0, #0xeb0]
+02251e1c  bl       #0x20bca2c ;
+02251e20  adrp     x0, #0x4b5b000
+02251e24  ldr      x0, [x0, #0xec8]
+02251e28  bl       #0x20bca2c ;
+02251e2c  adrp     x0, #0x4b60000
+02251e30  ldr      x0, [x0, #0x390]
+02251e34  bl       #0x20bca2c ;
+02251e38  adrp     x0, #0x4b5b000
+02251e3c  ldr      x0, [x0, #0x2d0]
+02251e40  bl       #0x20bca2c ;
+02251e44  adrp     x0, #0x4b5d000
+02251e48  ldr      x0, [x0, #0x108]
+02251e4c  bl       #0x20bca2c ;
+02251e50  adrp     x0, #0x4b5d000
+02251e54  ldr      x0, [x0, #0x110]
+02251e58  bl       #0x20bca2c ;
+02251e5c  adrp     x0, #0x4b5a000
+02251e60  ldr      x0, [x0, #0xde8]
+02251e64  bl       #0x20bca2c ;
+02251e68  adrp     x0, #0x4b5c000
+02251e6c  ldr      x0, [x0, #0x3c0]
+02251e70  bl       #0x20bca2c ;
+02251e74  adrp     x0, #0x4b60000
+02251e78  ldr      x0, [x0, #0x398]
+02251e7c  bl       #0x20bca2c ;
+02251e80  mov      w8, #1
+02251e84  strb     w8, [x21, #0xd1a]
+02251e88  mov      w0, #-0xffffffff80000000
+02251e8c  mov      w1, #0x7fffffff
+02251e90  mov      x2, xzr
+02251e94  str      xzr, [sp, #0x18]
+02251e98  str      xzr, [sp, #8]
+02251e9c  bl       #0x4598ba4 ;
+02251ea0  ldr      x8, [x20]
+02251ea4  str      w0, [x19, #0x148]
+02251ea8  mov      x0, x8
+02251eac  bl       #0x2bc2264 ;
+02251eb0  cbz      x0, #0x22520bc
+02251eb4  add      x2, sp, #0x18
+02251eb8  mov      x1, x19
+02251ebc  mov      x3, xzr
+02251ec0  bl       #0x22282b4 ; ProgressionManager::CheckGenerateCustomTicket
+02251ec4  tbz      w0, #0, #0x2251edc
+02251ec8  ldr      x1, [sp, #0x18]
+02251ecc  ldr      w2, [x19, #0x148]
+02251ed0  mov      x0, x19
+02251ed4  bl       #0x225227c ; Ticket::GenerateCustom
+02251ed8  b        #0x22520a0 ;
+02251edc  ldr      x0, [x19, #0x138]
+02251ee0  cbz      x0, #0x2251efc
+02251ee4  mov      x1, xzr
+02251ee8  bl       #0x21d5810 ; Shuffle::UsesShuffledSymbols
+02251eec  tbz      w0, #0, #0x2251f2c
+02251ef0  mov      x0, x19
+02251ef4  bl       #0x22523fc ; Ticket::GenerateShuffled
+02251ef8  b        #0x22520a0 ;
+02251efc  adrp     x8, #0x4b5a000
+02251f00  ldr      x8, [x8, #0xea8]
+02251f04  ldr      x0, [x8]
+02251f08  ldr      w8, [x0, #0xe4]
+02251f0c  cbnz     w8, #0x2251f14
+02251f10  bl       #0x20bcba8 ;
+02251f14  adrp     x8, #0x4b60000
+02251f18  mov      x1, xzr
+02251f1c  ldr      x8, [x8, #0x398]
+02251f20  ldr      x0, [x8]
+02251f24  bl       #0x455ff50 ;
+02251f28  b        #0x22520a0 ;
+02251f2c  adrp     x24, #0x4b5a000
+02251f30  ldr      x24, [x24, #0xde8]
+02251f34  ldr      x0, [x24]
+02251f38  bl       #0x2bc2264 ;
+02251f3c  cbz      x0, #0x22520bc
+02251f40  mov      x1, x19
+02251f44  mov      x2, xzr
+02251f48  bl       #0x22126c8 ; PerkManager::GetSymbolChances
+02251f4c  adrp     x8, #0x4b5b000
+02251f50  mov      x20, x0
+02251f54  ldr      x8, [x8, #0xec8]
+02251f58  ldr      x8, [x8]
+02251f5c  mov      x0, x8
+02251f60  bl       #0x20bccc4 ;
+02251f64  adrp     x8, #0x4b5b000
+02251f68  mov      x21, x0
+02251f6c  ldr      x8, [x8, #0xeb0]
+02251f70  ldr      x1, [x8]
+02251f74  bl       #0x3149f80 ;
+02251f78  cbz      x20, #0x22520bc
+02251f7c  ldr      w8, [x20, #0x18]
+02251f80  cmp      w8, #1
+02251f84  b.lt     #0x2251ff0
+02251f88  adrp     x25, #0x4b5d000
+02251f8c  adrp     x26, #0x4b5b000
+02251f90  mov      w22, wzr
+02251f94  ldr      x25, [x25, #0x110]
+02251f98  ldr      x26, [x26, #0xea8]
+02251f9c  ldr      x2, [x25]
+02251fa0  mov      x0, x20
+02251fa4  mov      w1, w22
+02251fa8  bl       #0x3727b6c ;
+02251fac  cbz      x0, #0x22520bc
+02251fb0  ldr      x2, [x25]
+02251fb4  ldr      x23, [x0, #0x10]
+02251fb8  mov      x0, x20
+02251fbc  mov      w1, w22
+02251fc0  bl       #0x3727b6c ;
+02251fc4  cbz      x0, #0x22520bc
+02251fc8  cbz      x21, #0x22520bc
+02251fcc  ldr      s0, [x0, #0x18]
+02251fd0  ldr      x2, [x26]
+02251fd4  mov      x0, x21
+02251fd8  mov      x1, x23
+02251fdc  bl       #0x314acf8 ;
+02251fe0  ldr      w8, [x20, #0x18]
+02251fe4  add      w22, w22, #1
+02251fe8  cmp      w22, w8
+02251fec  b.lt     #0x2251f9c
+02251ff0  mov      x0, x19
+02251ff4  mov      x1, x21
+02251ff8  bl       #0x225247c ; Ticket::GenerateSymbols
+02251ffc  ldr      x0, [x24]
+02252000  bl       #0x2bc2264 ;
+02252004  ldr      x8, [x19, #0x138]
+02252008  cbz      x8, #0x22520bc
+0225200c  cbz      x0, #0x22520bc
+02252010  ldr      x1, [x8, #0x10]
+02252014  add      x3, sp, #8
+02252018  mov      w2, #1
+0225201c  mov      x4, xzr
+02252020  bl       #0x2212eac ; PerkManager::TryGetSuperJackpotChanceChance
+02252024  tbz      w0, #0, #0x2252098
+02252028  mov      x0, xzr
+0225202c  bl       #0x4598c2c ;
+02252030  ldr      x8, [sp, #8]
+02252034  cbz      x8, #0x22520bc
+02252038  ldr      s1, [x8, #0x18]
+0225203c  mov      w8, #0x447a0000
+02252040  fmov     s2, w8
+02252044  fdiv     s1, s1, s2
+02252048  fcmp     s0, s1
+0225204c  b.pl     #0x2252098
+02252050  adrp     x8, #0x4b5b000
+02252054  ldr      x8, [x8, #0x2d0]
+02252058  ldr      x20, [x19, #0xb8]
+0225205c  ldr      x0, [x8]
+02252060  ldr      w8, [x0, #0xe4]
+02252064  cbnz     w8, #0x225206c
+02252068  bl       #0x20bcba8 ;
+0225206c  adrp     x8, #0x4b60000
+02252070  mov      x0, x20
+02252074  ldr      x8, [x8, #0x390]
+02252078  ldr      x1, [x8]
+0225207c  bl       #0x25766bc ;
+02252080  ldr      x8, [sp, #8]
+02252084  cbz      x8, #0x22520bc
+02252088  cbz      x0, #0x22520bc
+0225208c  ldr      x1, [x8, #0x10]
+02252090  mov      x2, x19
+02252094  bl       #0x224e6dc ; SymbolSlot::UpdateData
+02252098  mov      x0, x19
+0225209c  bl       #0x2252ba0 ; Ticket::ApplyVariantSprites
+022520a0  ldp      x20, x19, [sp, #0x50]
+022520a4  ldr      x30, [sp, #0x10]
+022520a8  ldp      x22, x21, [sp, #0x40]
+022520ac  ldp      x24, x23, [sp, #0x30]
+022520b0  ldp      x26, x25, [sp, #0x20]
+022520b4  add      sp, sp, #0x60
+022520b8  ret
+022520bc  bl       #0x20bccd4 ;

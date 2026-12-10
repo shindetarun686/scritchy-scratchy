@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "scope": "Recovered payout calculation layer and browser baseline; acquisition flows and whole-game parity remain incomplete.",
+  "editor_log": "rea-analysis/Logs/modifier-validation.log",
+  "web_build_log": "rea-analysis/Logs/modifier-web-build.log",
+  "web_build_errors": 0,
+  "browser_report": "rea-analysis/web-check-payout-modifiers/verification.json",
+  "browser_checks": [
+    "Unity WebGL loaded",
+    "partial scratch could not settle Day Job",
+    "browser reload restored partially scratched pending plate",
+    "first tutorial Day Job paid $2 after full scratching",
+    "browser reload restored wallet and completion",
+    "no uncaught JavaScript errors or failed asset responses"
+  ],
+  "source_sha256": {
+    "ScritchyScratchyRebuild2/Assets/Scripts/GameState.cs": "cf49e33f127d40f94e45d746de84225808014a2596721bab4f14c7dbb5e0d9f7",
+    "ScritchyScratchyRebuild2/Assets/Scripts/PayoutModifiers.cs": "b1bdd426b51b6d75c87629c1630e3c66b4fb3a0140d0125b207118746bd7d1c6",
+    "ScritchyScratchyRebuild2/Assets/Scripts/OriginalRules.cs": "4d2d9cae39a026a269bf416eb952bdf7b841a1b40ade7e491922d81eddd48210",
+    "ScritchyScratchyRebuild2/Assets/Scripts/MainMenuBootstrap.cs": "7592a066171e8c64f8c98b0228ea7268842e8ca0ee7709b3398f83287f15e97d",
+    "ScritchyScratchyRebuild2/Assets/Editor/ReconstructionBuild.cs": "b25175d0bfe5935bf7ea882b66d3067e77b3741482c21823da0a0f40521fc75e"
+  },
+  "web_sha256": {
+    "unity.data": "dce336bce7dcb1c83298a3f54c27cc86876201b00ce7e1eede06d889350bc0f4",
+    "unity.framework.js": "caefa659065f9b0a009bc9ab23fa1ebd8a71c38e001a788bbbda870bab3be8b5",
+    "unity.loader.js": "aa84d54ef00e0a2660a7da2449687ea8e1320f8615da372a08da57b2e57d0181",
+    "unity.wasm": "68d0cdd2e196c4feb67f52d442e88c8555727e230e362d4d0763a0057c5834b1"
+  },
+  "remaining": "rules-recovery/PAYOUT_MODIFIERS.md; generator-slot-count-audit.json; original APK runtime comparisons outstanding"
+}

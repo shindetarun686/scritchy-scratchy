@@ -1,0 +1,21 @@
+{"metadata_index": 57597, "token": "0x6000ab9", "slot": 2744, "name": "<>c::<GenerateSymbols>b__121_1", "address": "0x225602c"}
+EXTENT 0x4c (next candidate pointer; not a proven complete function extent)
+0225602c  str      x30, [sp, #-0x20]!
+02256030  stp      x20, x19, [sp, #0x10]
+02256034  adrp     x20, #0x4e3c000
+02256038  mov      x19, x1
+0225603c  ldrb     w8, [x20, #0xd3c]
+02256040  tbnz     w8, #0, #0x2256058
+02256044  adrp     x0, #0x4b5d000
+02256048  ldr      x0, [x0, #0xe8]
+0225604c  bl       #0x20bca2c ;
+02256050  mov      w8, #1
+02256054  strb     w8, [x20, #0xd3c]
+02256058  cbz      x19, #0x2256074
+0225605c  ldr      w8, [x19, #0x38]
+02256060  ldp      x20, x19, [sp, #0x10]
+02256064  cmp      w8, #4
+02256068  cset     w0, eq
+0225606c  ldr      x30, [sp], #0x20
+02256070  ret
+02256074  bl       #0x20bccd4 ;

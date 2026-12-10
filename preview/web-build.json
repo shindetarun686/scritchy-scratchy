@@ -1,9 +1,9 @@
 {
   "arguments": [],
-  "loaderUrl": "unity/Build/unity.loader.js",
-  "dataUrl": "unity/Build/unity.data",
-  "frameworkUrl": "unity/Build/unity.framework.js",
-  "codeUrl": "unity/Build/unity.wasm",
+  "loaderUrl": "unity/Build/unity.loader.js?v=644612a52b1b",
+  "dataUrl": "unity/Build/unity.data?v=51348066fb31",
+  "frameworkUrl": "unity/Build/unity.framework.js?v=ce2ff59695f4",
+  "codeUrl": "unity/Build/unity.wasm?v=75ed2d28aafb",
   "streamingAssetsUrl": "unity/StreamingAssets",
   "companyName": "Local Reconstruction",
   "productName": "Scritchy Recreation",

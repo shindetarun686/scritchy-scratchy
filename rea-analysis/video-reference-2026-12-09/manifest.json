@@ -1,0 +1,292 @@
+{
+  "source": "C:\\Users\\shind\\Downloads\\Record_2026-12-09-15-46-46.mp4",
+  "source_sha256": "29f2a89f5f0f731d0c7bce48f5eb49b95fa2a91d17a3460ef465665e345c0646",
+  "source_bytes": 29529450,
+  "width": 720,
+  "height": 1200,
+  "display_rotation_clockwise": 270,
+  "fps": 49.55051342921373,
+  "frame_count": 2187.0,
+  "duration_seconds": 44.13677777777778,
+  "decoder": "OpenCV 4.11.0",
+  "limitations": [
+    "Frame sampling is not continuous review.",
+    "Visual recordings do not establish internal RNG, code branches or hidden state.",
+    "Audio is not analyzed by this frame extractor."
+  ],
+  "sampling_seconds": 1.0,
+  "frames": [
+    {
+      "requested_seconds": 0,
+      "decoded_seconds": 0.0,
+      "frame_file": "frame-0000-000.jpg",
+      "sha256": "8708989ee91f893a538d9bb1e3bcb03b9cc6623fd7d778f71e146d443c96d5cf"
+    },
+    {
+      "requested_seconds": 1,
+      "decoded_seconds": 0.9135222222222222,
+      "frame_file": "frame-0001-000.jpg",
+      "sha256": "f37c8a532d14223d31ab6187c08c5f607e31722ecd97c1b4543fb6af31e8cdf8"
+    },
+    {
+      "requested_seconds": 2,
+      "decoded_seconds": 1.9808000000000001,
+      "frame_file": "frame-0002-000.jpg",
+      "sha256": "7cb127d26824b1976b90bbf6012d78da89fa8cf0cca99ffa9bbd90abe1397afe"
+    },
+    {
+      "requested_seconds": 3,
+      "decoded_seconds": 2.9975666666666667,
+      "frame_file": "frame-0003-000.jpg",
+      "sha256": "06c90a087a33a34e34516a1beaf90be29ca400d9aea1ff2d24d0f25ba4dd0f9e"
+    },
+    {
+      "requested_seconds": 4,
+      "decoded_seconds": 3.9461000000000004,
+      "frame_file": "frame-0004-000.jpg",
+      "sha256": "0cd26f0ed96bf94e70598b4b76c7d078e1156c67e3abc4224ae6072c0b285eea"
+    },
+    {
+      "requested_seconds": 5,
+      "decoded_seconds": 5.812711111111112,
+      "frame_file": "frame-0005-000.jpg",
+      "sha256": "a82c80871a56d9940d5d268734cd90476f87b1a8333e1e2e244b009510deac3a"
+    },
+    {
+      "requested_seconds": 6,
+      "decoded_seconds": 6.1963,
+      "frame_file": "frame-0006-000.jpg",
+      "sha256": "172cb8dd5fec84eb4ee5f679f0221fdbbe20acf39985e2f324196ba4aed48132"
+    },
+    {
+      "requested_seconds": 7,
+      "decoded_seconds": 7.438611111111111,
+      "frame_file": "frame-0007-000.jpg",
+      "sha256": "18ebc80ad81c8296b4ceac8082322fb809d0129af68f26f6a68a1cafd00e2fa3"
+    },
+    {
+      "requested_seconds": 8,
+      "decoded_seconds": 8.044411111111112,
+      "frame_file": "frame-0008-000.jpg",
+      "sha256": "04f53466bf8f5a41a6de8b37b81515ff75c0c7f8ebe65f9588da4aeed14a118a"
+    },
+    {
+      "requested_seconds": 9,
+      "decoded_seconds": 9.145100000000001,
+      "frame_file": "frame-0009-000.jpg",
+      "sha256": "01a3843c4b54b25c9274da7a4c9ae922f99126caa65a03cd6c3e6b0acfc6dace"
+    },
+    {
+      "requested_seconds": 10,
+      "decoded_seconds": 10.094666666666667,
+      "frame_file": "frame-0010-000.jpg",
+      "sha256": "44e9f2ef21b6a26d71f8e98d4ad147d6e9c42041db0a726b1343f988c1d3dc06"
+    },
+    {
+      "requested_seconds": 11,
+      "decoded_seconds": 10.95938888888889,
+      "frame_file": "frame-0011-000.jpg",
+      "sha256": "0aee39442330950fbb3a66b4928f57f89d0f13fb8ed6e7059fbb79b1eff6cd49"
+    },
+    {
+      "requested_seconds": 12,
+      "decoded_seconds": 11.955644444444445,
+      "frame_file": "frame-0012-000.jpg",
+      "sha256": "70393f6ca05f19d1104ca0de84611fc69a185e197f4c7ff7f9b084f0c389ba4b"
+    },
+    {
+      "requested_seconds": 13,
+      "decoded_seconds": 12.769922222222222,
+      "frame_file": "frame-0013-000.jpg",
+      "sha256": "c307eb10e4ef8779ab42e3b073e4461ca8db0125fee5557f65743ca36fc651c7"
+    },
+    {
+      "requested_seconds": 14,
+      "decoded_seconds": 13.946800000000001,
+      "frame_file": "frame-0014-000.jpg",
+      "sha256": "a701ef23b44f1e775dcd8a70f9a06a185cbeb243f01fde90b1ec4626377b0b57"
+    },
+    {
+      "requested_seconds": 15,
+      "decoded_seconds": 14.764966666666668,
+      "frame_file": "frame-0015-000.jpg",
+      "sha256": "2dc052884fe8f5d135f8ddadfcb9a73d5dc67875c4db0d97a660e487ba0f1c37"
+    },
+    {
+      "requested_seconds": 16,
+      "decoded_seconds": 15.792244444444446,
+      "frame_file": "frame-0016-000.jpg",
+      "sha256": "57445ba0580a756d66b847928832846f3b55924118d4221ca1831e64c19bfc85"
+    },
+    {
+      "requested_seconds": 17,
+      "decoded_seconds": 16.786733333333334,
+      "frame_file": "frame-0017-000.jpg",
+      "sha256": "2828a9611462f454f57022104bc6bc82fa01291c31e16b6dc2efce9c976ebf9b"
+    },
+    {
+      "requested_seconds": 18,
+      "decoded_seconds": 17.77867777777778,
+      "frame_file": "frame-0018-000.jpg",
+      "sha256": "4a8b244892dd046b02c4ee1e63d7fb76da41d5f9a61bab8246f2b2d0bcc8dec5"
+    },
+    {
+      "requested_seconds": 19,
+      "decoded_seconds": 18.773711111111112,
+      "frame_file": "frame-0019-000.jpg",
+      "sha256": "2bf06967c4c5c9f51dc6469af9a2cfb04cae1308bdac58adbe44b63068381842"
+    },
+    {
+      "requested_seconds": 20,
+      "decoded_seconds": 19.781044444444447,
+      "frame_file": "frame-0020-000.jpg",
+      "sha256": "1b17e73a3eddd2612b0ed534566e7bc1e47186e9312cb3fffed4a52df0f39ff4"
+    },
+    {
+      "requested_seconds": 21,
+      "decoded_seconds": 20.871422222222222,
+      "frame_file": "frame-0021-000.jpg",
+      "sha256": "2baaf69a335e98424d7c1165332b08eaff7c5dde91edcf7c6148ecb207b2cc08"
+    },
+    {
+      "requested_seconds": 22,
+      "decoded_seconds": 21.859011111111112,
+      "frame_file": "frame-0022-000.jpg",
+      "sha256": "de02965d3bfbae530442ce88b309150706929031eaf2e4d906050eca83d9f7f3"
+    },
+    {
+      "requested_seconds": 23,
+      "decoded_seconds": 22.95917777777778,
+      "frame_file": "frame-0023-000.jpg",
+      "sha256": "609ead915df8c4d5c0aafb12635859cd622b2169e8c2daf33b7b6a9e66392c09"
+    },
+    {
+      "requested_seconds": 24,
+      "decoded_seconds": 24.123955555555558,
+      "frame_file": "frame-0024-000.jpg",
+      "sha256": "1138c478df833b3658e5bacc71fe4e79f697e4b9b3d18786f01cc4cc48dd6665"
+    },
+    {
+      "requested_seconds": 25,
+      "decoded_seconds": 25.15197777777778,
+      "frame_file": "frame-0025-000.jpg",
+      "sha256": "600a81a4228f141809202ac76988ec1dc7f1cd5939a28c38a1234dad6b38fd25"
+    },
+    {
+      "requested_seconds": 26,
+      "decoded_seconds": 26.2938,
+      "frame_file": "frame-0026-000.jpg",
+      "sha256": "2751aef4c6829130ad90823740ea3668d8861eceb6abe854d6f7889d921d2f18"
+    },
+    {
+      "requested_seconds": 27,
+      "decoded_seconds": 26.929633333333335,
+      "frame_file": "frame-0027-000.jpg",
+      "sha256": "2713215757418b45eb09cdb5e0d80b5b8187e51df2b5de995b7f715e99bb35d3"
+    },
+    {
+      "requested_seconds": 28,
+      "decoded_seconds": 27.9041,
+      "frame_file": "frame-0028-000.jpg",
+      "sha256": "28764c7291b4a621ab856b8e9a10674db52cb284dd5fb0d650176d4cc1142c0f"
+    },
+    {
+      "requested_seconds": 29,
+      "decoded_seconds": 28.888844444444445,
+      "frame_file": "frame-0029-000.jpg",
+      "sha256": "e2d3e3409ef03f9bad02452c182defab12b1b04d4a3691e0b8221ed2025de1ce"
+    },
+    {
+      "requested_seconds": 30,
+      "decoded_seconds": 30.051144444444446,
+      "frame_file": "frame-0030-000.jpg",
+      "sha256": "d8038c48778fbb2e886aa6fdf6090925dce89574e6c481633fbe105ac30b0e78"
+    },
+    {
+      "requested_seconds": 31,
+      "decoded_seconds": 31.179422222222225,
+      "frame_file": "frame-0031-000.jpg",
+      "sha256": "fe5276ae457aee89bbc50ba45ca892d207fa2ecf4e0cf53566edf4f560d8ca50"
+    },
+    {
+      "requested_seconds": 32,
+      "decoded_seconds": 32.037800000000004,
+      "frame_file": "frame-0032-000.jpg",
+      "sha256": "412930da8f05f6620957120e3d04798406b07c434782d3747ea15493dbab34ea"
+    },
+    {
+      "requested_seconds": 33,
+      "decoded_seconds": 32.92176666666667,
+      "frame_file": "frame-0033-000.jpg",
+      "sha256": "ce8cf77f4822f80ed413350e92bdd01571c169e8024a22068976fdaf784d6830"
+    },
+    {
+      "requested_seconds": 34,
+      "decoded_seconds": 34.10322222222222,
+      "frame_file": "frame-0034-000.jpg",
+      "sha256": "4f5b2bcf27efdecb7ce1f665e31f6ddd1f4a7e0508554a0aa3eda6c7584b843b"
+    },
+    {
+      "requested_seconds": 35,
+      "decoded_seconds": 35.001622222222224,
+      "frame_file": "frame-0035-000.jpg",
+      "sha256": "59ca55d8d936be3924a222609f842f9d346d8eb458664ae6769d2ef6544c3224"
+    },
+    {
+      "requested_seconds": 36,
+      "decoded_seconds": 36.10413333333334,
+      "frame_file": "frame-0036-000.jpg",
+      "sha256": "d351d440d7a936982e3d8b2ee24912c76e7141335a07de1106e4e3dd8ff88e58"
+    },
+    {
+      "requested_seconds": 37,
+      "decoded_seconds": 37.29737777777778,
+      "frame_file": "frame-0037-000.jpg",
+      "sha256": "6f7161d420cf828b2f1b37d3abf75054d4bb2570e855a995c25442acf70f3f25"
+    },
+    {
+      "requested_seconds": 38,
+      "decoded_seconds": 38.07116666666667,
+      "frame_file": "frame-0038-000.jpg",
+      "sha256": "f1cee46df5a88503f23d7863773a78f40cb0db26d6b88610bb2138f885c13577"
+    },
+    {
+      "requested_seconds": 39,
+      "decoded_seconds": 39.306022222222225,
+      "frame_file": "frame-0039-000.jpg",
+      "sha256": "37cd59b464e831dbb5d3051c1b3aae018141ec58f3be152a919696b21eafb37f"
+    },
+    {
+      "requested_seconds": 40,
+      "decoded_seconds": 40.15267777777778,
+      "frame_file": "frame-0040-000.jpg",
+      "sha256": "70f53befe97a6b4348ea2b4f5371a3f50f87aebb0759d06db00c3ed226d70adf"
+    },
+    {
+      "requested_seconds": 41,
+      "decoded_seconds": 41.20274444444445,
+      "frame_file": "frame-0041-000.jpg",
+      "sha256": "b4063c94b4c4b9fd12c7874407d2ec45f0fb6e9837cb9090969ba4b2f89e405e"
+    },
+    {
+      "requested_seconds": 42,
+      "decoded_seconds": 41.98495555555556,
+      "frame_file": "frame-0042-000.jpg",
+      "sha256": "d0e10f5c0823b01b217dd9e98507971a7b6a3da09ea7bd4e808b341bfa9bcfee"
+    },
+    {
+      "requested_seconds": 43,
+      "decoded_seconds": 42.94193333333334,
+      "frame_file": "frame-0043-000.jpg",
+      "sha256": "5b4deda0f85c8628c368fad7e2c494078362ad2c66b4bd5f55acd89b44a80258"
+    },
+    {
+      "requested_seconds": 44,
+      "decoded_seconds": 43.92481111111111,
+      "frame_file": "frame-0044-000.jpg",
+      "sha256": "755d4420184223e573905aa958cba9cb68ce30207d1f266a7ac1e507965aca80"
+    }
+  ],
+  "retained_copy": "source-recording.mp4",
+  "retained_copy_sha256": "29f2a89f5f0f731d0c7bce48f5eb49b95fa2a91d17a3460ef465665e345c0646"
+}

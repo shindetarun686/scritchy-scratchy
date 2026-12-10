@@ -38,3 +38,11 @@ rea-analysis/exported-assets/*
 rea-analysis/recovered-data/*.wav
 rea-analysis/libil2cpp.so
 rea-analysis/global-metadata.dat
+
+.vercel
+
+# Local reverse-engineering captures and generated diagnostics.
+rea-analysis/Logs/
+rea-analysis/video-reference-*/source-recording.mp4
+rea-analysis/rules-recovery/modifier-rea-evidence.json
+rea-analysis/rules-recovery/all-ticket-prefabs.json

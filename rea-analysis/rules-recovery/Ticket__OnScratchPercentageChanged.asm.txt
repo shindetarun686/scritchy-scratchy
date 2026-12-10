@@ -1,0 +1,49 @@
+{"metadata_index": 57574, "token": "0x6000aa2", "slot": 2721, "name": "Ticket::OnScratchPercentageChanged", "address": "0x2254f4c"}
+EXTENT 0xbc (next candidate pointer; not a proven complete function extent)
+02254f4c  str      x30, [sp, #-0x30]!
+02254f50  stp      x22, x21, [sp, #0x10]
+02254f54  stp      x20, x19, [sp, #0x20]
+02254f58  adrp     x22, #0x4e3c000
+02254f5c  adrp     x21, #0x4b5a000
+02254f60  mov      x19, x1
+02254f64  ldrb     w8, [x22, #0xd2f]
+02254f68  ldr      x21, [x21, #0xde8]
+02254f6c  mov      x20, x0
+02254f70  tbnz     w8, #0, #0x2254f94
+02254f74  adrp     x0, #0x4b5a000
+02254f78  ldr      x0, [x0, #0x930]
+02254f7c  bl       #0x20bca2c ;
+02254f80  adrp     x0, #0x4b5a000
+02254f84  ldr      x0, [x0, #0xde8]
+02254f88  bl       #0x20bca2c ;
+02254f8c  mov      w8, #1
+02254f90  strb     w8, [x22, #0xd2f]
+02254f94  ldr      x0, [x21]
+02254f98  str      xzr, [sp, #8]
+02254f9c  bl       #0x2bc2264 ;
+02254fa0  cbz      x0, #0x2255004
+02254fa4  adrp     x21, #0x4b5a000
+02254fa8  add      x2, sp, #8
+02254fac  mov      w1, #0x19
+02254fb0  ldr      x21, [x21, #0x930]
+02254fb4  mov      x3, xzr
+02254fb8  bl       #0x220cd88 ; PerkManager::TryGetActivePerk
+02254fbc  tbz      w0, #0, #0x2254fcc
+02254fc0  mov      x0, x20
+02254fc4  mov      w1, #1
+02254fc8  bl       #0x2253f10 ; Ticket::GetMult
+02254fcc  ldr      x0, [x21]
+02254fd0  bl       #0x2bc2264 ;
+02254fd4  cbz      x0, #0x2255004
+02254fd8  ldr      x8, [x0, #0x60]
+02254fdc  cbz      x8, #0x2254ff4
+02254fe0  ldr      x9, [x8, #0x18]
+02254fe4  ldr      x0, [x8, #0x40]
+02254fe8  mov      x1, x19
+02254fec  ldr      x2, [x8, #0x28]
+02254ff0  blr      x9
+02254ff4  ldp      x20, x19, [sp, #0x20]
+02254ff8  ldp      x22, x21, [sp, #0x10]
+02254ffc  ldr      x30, [sp], #0x30
+02255000  ret
+02255004  bl       #0x20bccd4 ;

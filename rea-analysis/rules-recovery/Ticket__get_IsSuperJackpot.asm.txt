@@ -1,0 +1,8 @@
+{"metadata_index": 57528, "token": "0x6000a74", "slot": 2675, "name": "Ticket::get_IsSuperJackpot", "address": "0x2250c8c"}
+EXTENT 0x18 (next candidate pointer; not a proven complete function extent)
+02250c8c  ldr      x8, [x0, #0x138]
+02250c90  cbz      x8, #0x2250c9c
+02250c94  ldr      x0, [x8, #0x10]
+02250c98  b        #0x224f720 ; Ticket::IsSuperJackpotTicket
+02250c9c  str      x30, [sp, #-0x10]!
+02250ca0  bl       #0x20bccd4 ;

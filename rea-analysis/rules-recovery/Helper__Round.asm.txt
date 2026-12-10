@@ -1,0 +1,40 @@
+{"metadata_index": 55718, "token": "0x6000362", "slot": 865, "name": "Helper::Round", "address": "0x21eefa0"}
+EXTENT 0x98 (next candidate pointer; not a proven complete function extent)
+021eefa0  str      d8, [sp, #-0x20]!
+021eefa4  str      x30, [sp, #8]
+021eefa8  stp      x20, x19, [sp, #0x10]
+021eefac  fmov     d8, d0
+021eefb0  adrp     x20, #0x4e3c000
+021eefb4  adrp     x19, #0x4b5b000
+021eefb8  ldrb     w8, [x20, #0x913]
+021eefbc  ldr      x19, [x19, #0x30]
+021eefc0  tbnz     w8, #0, #0x21eefd8
+021eefc4  adrp     x0, #0x4b5b000
+021eefc8  ldr      x0, [x0, #0x30]
+021eefcc  bl       #0x20bca2c ;
+021eefd0  mov      w8, #1
+021eefd4  strb     w8, [x20, #0x913]
+021eefd8  ldr      x0, [x19]
+021eefdc  ldr      w8, [x0, #0xe4]
+021eefe0  cbnz     w8, #0x21eefe8
+021eefe4  bl       #0x20bcba8 ;
+021eefe8  adrp     x20, #0x4e3c000
+021eefec  ldrb     w8, [x20, #0xa00]
+021eeff0  cbnz     w8, #0x21ef008
+021eeff4  adrp     x0, #0x4b5b000
+021eeff8  ldr      x0, [x0, #0x30]
+021eeffc  bl       #0x20bca2c ;
+021ef000  mov      w8, #1
+021ef004  strb     w8, [x20, #0xa00]
+021ef008  ldr      x0, [x19]
+021ef00c  ldr      w8, [x0, #0xe4]
+021ef010  cbnz     w8, #0x21ef018
+021ef014  bl       #0x20bcba8 ;
+021ef018  ldp      x20, x19, [sp, #0x10]
+021ef01c  fmov     d0, d8
+021ef020  ldr      x30, [sp, #8]
+021ef024  mov      w0, wzr
+021ef028  mov      w1, #1
+021ef02c  mov      x2, xzr
+021ef030  ldr      d8, [sp], #0x20
+021ef034  b        #0x3a95f2c ;

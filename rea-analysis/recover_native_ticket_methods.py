@@ -50,7 +50,7 @@ for index in range(57506,57618):
     name_start=strings_offset+values[0];name=metadata[name_start:metadata.index(b'\0',name_start)].decode()
     methods.append({'index':index,'name':name,'words':values})
 result={'binary_sha256':hashlib.sha256(raw).hexdigest(),'metadata_sha256':hashlib.sha256(metadata).hexdigest(),'candidates':candidates,'metadata_methods':methods,'limitation':'Candidate module and method linkage require validation; this probe does not execute original code.'}
-(out/'native-ticket-probe.json').write_text(json.dumps(result,indent=2))
+(out/'native-ticket-probe.json').write_text(json.dumps(result,indent=2),newline='\n')
 print(json.dumps({'candidates':candidates,'sample_methods':[m for m in methods if m['name'] in ('GenerateSymbols','GetValue','GetMult','GetLuckIndex')]},indent=2),flush=True)
 valid=[c for c in candidates if 100<c.get('method_count',0)<20000 and c.get('first_method_vas')]
 assert len(valid)==1,'Module ownership remains ambiguous'
@@ -62,14 +62,14 @@ def text_at(index):
 for index in range(93701):
     values=struct.unpack_from('<7I4H',metadata,methods_offset+index*36)
     owner=values[1]
-    if not 7702<=owner<8107:continue
+    if not 7602<=owner<8107:continue
     token=values[6];slot=(token&0xffffff)-1
     assert token>>24==6 and 0<=slot<count,(index,hex(token))
     type_name=text_at(struct.unpack_from('<I',metadata,9558832+owner*88)[0])
     name=type_name+'::'+text_at(values[0]);va=pointers[slot]
     row={'metadata_index':index,'token':hex(token),'slot':slot,'name':name,'address':hex(va)}
     all_methods.append(row);names.setdefault(va,[]).append(name)
-(out/'native-game-method-candidates.json').write_text(json.dumps({'module':module,'methods':all_methods,'limitation':'Analyst-derived linkage using metadata tokens and ELF RELATIVE relocations; not REA-verified native links or runtime traces.'},indent=2))
+(out/'native-game-method-candidates.json').write_text(json.dumps({'module':module,'methods':all_methods,'limitation':'Analyst-derived linkage using metadata tokens and ELF RELATIVE relocations; not REA-verified native links or runtime traces.'},indent=2),newline='\n')
 decoder=Cs(CS_ARCH_ARM64,CS_MODE_LITTLE_ENDIAN)
 requested={'Ticket::GenerateSymbols','Ticket::GenerateShuffled','Ticket::GenerateCustom','Ticket::GetValue','Ticket::GetMult','Ticket::GetLuckIndex','SymbolData::GetValue','UpgradeData::GetPrice','UpgradeData::GetValue','ProgressionManager::Update','PlayerWallet::ModifyMoney','TicketProgressionManager::GetLevel','TicketProgressionManager::GetValueMult'}
 for row in all_methods:
@@ -83,5 +83,5 @@ for row in all_methods:
         if ins.mnemonic in ('bl','b') and ins.op_str.startswith('#'):
             target=int(ins.op_str[1:],16); annotation=' ; '+','.join(names.get(target,[]))
         lines.append(f'{ins.address:08x}  {ins.mnemonic:8} {ins.op_str}{annotation}')
-    dest=out/(row['name'].replace('::','__')+'.asm.txt');dest.write_text('\n'.join(lines))
+    dest=out/(row['name'].replace('::','__')+'.asm.txt');dest.write_text('\n'.join(line.rstrip() for line in lines),newline='\n')
     print('ASM',row['name'],hex(va),length,flush=True)

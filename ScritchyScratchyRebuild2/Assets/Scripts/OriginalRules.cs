@@ -29,6 +29,33 @@ using UnityEngine;
     public double moneyNeeded;
     public OriginalProgressionReward[] rewards;
 }
+[Serializable] public class OriginalPerkRule {
+    public string id,type,description;
+    public int price,count;
+    public float priceIncrease,value;
+}
+[Serializable] public class OriginalLoanRule {
+    public string id,description;
+    public float lowValue,mediumValue,highValue;
+}
+[Serializable] public class OriginalMachineTier {
+    public double price;
+    public int paymentCount,souls;
+    public float bonusIncome;
+}
+[Serializable] public class OriginalChallengeRule {
+    public string id,description,rules,goal,reward,unlockConditions,music;
+}
+[Serializable] public class OriginalSlotLayout {
+    public string name;
+    public float x,y,customScratchRatio;
+    public int slotType,sourcePathId;
+}
+[Serializable] public class OriginalTicketLayout {
+    public string id,sourceFile,sourceSha256;
+    public bool isCircular;
+    public OriginalSlotLayout[] slots;
+}
 public static class OriginalRules {
     [Serializable] class Rows<T> { public T[] items; }
     static T[] Read<T>(string name) {
@@ -40,6 +67,12 @@ public static class OriginalRules {
     public static readonly OriginalSymbolRule[] Symbols=Read<OriginalSymbolRule>("SymbolData");
     public static readonly OriginalUpgradeRule[] Upgrades=Read<OriginalUpgradeRule>("UpgradeData");
     public static readonly OriginalProgressionGoal[] Goals=Read<OriginalProgressionGoal>("ProgressionGoalData");
+    public static readonly OriginalPerkRule[] Perks=Read<OriginalPerkRule>("PerkData");
+    public static readonly OriginalLoanRule[] Loans=Read<OriginalLoanRule>("LoanData");
+    public static readonly OriginalMachineTier[] MachineTiers=Read<OriginalMachineTier>("MachineTiersData");
+    public static readonly OriginalChallengeRule[] Challenges=Read<OriginalChallengeRule>("ChallengeData");
+    public static readonly OriginalTicketLayout[] TicketLayouts=Read<OriginalTicketLayout>("TicketLayouts");
+    public static OriginalTicketLayout Layout(string id){return Array.Find(TicketLayouts,t=>t.id==id);}
     public static OriginalTicketRule Ticket(string id){return Array.Find(Tickets,t=>t.id==id);}
     public static OriginalUpgradeRule Upgrade(string id){return Array.Find(Upgrades,t=>t.id==id);}
     public static OriginalSymbolRule[] TicketSymbols(string id){return Array.FindAll(Symbols,s=>s.ticketID==id);}

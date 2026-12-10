@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-10",
+  "scope": "Day Job desk/select/zoom/local clean/manual payout/return web pass",
+  "wholeGameParity": false,
+  "url": "http://127.0.0.1:8765/",
+  "unityBuild": "Succeeded, 0 errors, return code 0 in log",
+  "unityMarkers": [
+    "DAYJOB_COATING_VALIDATION_PASS",
+    "SLOT_LAYOUT_VALIDATION_PASS",
+    "PAYOUT_MODIFIERS_VALIDATION_PASS",
+    "RECOVERED_RULES_VALIDATION_PASS",
+    "RECONSTRUCTION_VALIDATION_PASS",
+    "RECONSTRUCTION_BUILD=Succeeded PATH=../preview/unity ERRORS=0"
+  ],
+  "browser": {
+    "passed": true,
+    "browser": "158.0.4370.61",
+    "url": "http://127.0.0.1:8765/",
+    "checks": [
+      "Unity WebGL loaded",
+      "purchase stays on desk and plate selection opens focus",
+      "partial cleaning cannot settle Day Job",
+      "Esc returns unfinished plate to desk",
+      "browser reload restored identical partial coating pixels",
+      "full cleaning exposes yellow payout button",
+      "first tutorial Day Job paid $2 once and returned to desk",
+      "browser reload restored wallet and completion",
+      "no uncaught JavaScript errors or failed asset responses"
+    ]
+  },
+  "partialPlateReloadPixelIdentical": true,
+  "nativeMask": {
+    "width": 266,
+    "height": 266,
+    "initialTransparentPixels": 38669,
+    "foodPixels": 32087,
+    "totalPixels": 70756,
+    "threshold": 0.98,
+    "progressRule": "count accumulated brush-alpha crossings above 0.5, including initial transparent pixels"
+  },
+  "sources": {
+    "ScritchyScratchyRebuild2/Assets/Scripts/DayJobCoating.cs": {
+      "bytes": 3966,
+      "sha256": "f620c95d38656ba949a3128d328c99d3635156d948969b0ab85ee4aaa1f71417"
+    },
+    "ScritchyScratchyRebuild2/Assets/Scripts/GameState.cs": {
+      "bytes": 17552,
+      "sha256": "f3aa83b40250328f468d9e13f8b99cde2b327fe76b9561744f07139788b94367"
+    },
+    "ScritchyScratchyRebuild2/Assets/Scripts/MainMenuBootstrap.cs": {
+      "bytes": 29543,
+      "sha256": "f832dcb302eafb9e1df7bf57b32ee137cff78bc76743497dc28c837219fa89eb"
+    },
+    "ScritchyScratchyRebuild2/Assets/Scripts/OriginalRules.cs": {
+      "bytes": 3979,
+      "sha256": "e34b9e771cac33479f12c0c1881e18bdd14abdf9c6b76ae37fdfe3106e000684"
+    },
+    "ScritchyScratchyRebuild2/Assets/Scripts/PayoutModifiers.cs": {
+      "bytes": 5218,
+      "sha256": "b1bdd426b51b6d75c87629c1630e3c66b4fb3a0140d0125b207118746bd7d1c6"
+    },
+    "ScritchyScratchyRebuild2/Assets/Scripts/TicketLayoutGeometry.cs": {
+      "bytes": 2920,
+      "sha256": "6cd49173c776f0cdc5a1555b17ede0f2d7125d61ea374e9ce6eb9f44ec3cb508"
+    },
+    "ScritchyScratchyRebuild2/Assets/Editor/ReconstructionBuild.cs": {
+      "bytes": 24582,
+      "sha256": "60186537150421bd5189225e1ff13c35b401cc62dd4d3a98104fc5545b3e8214"
+    },
+    "ScritchyScratchyRebuild2/Assets/Resources/GameArt/dayjob-food.png": {
+      "bytes": 6823,
+      "sha256": "a4e6a2c76bb0da963efa1cd29f8f5c6588b03c163a6a205d478179429403dea0"
+    },
+    "ScritchyScratchyRebuild2/Assets/Resources/GameArt/dayjob-food.png.meta": {
+      "bytes": 3364,
+      "sha256": "7f974ded37f3fb3b1ec4cde907850c62a680d544555f3e44a7501c82913e76b3"
+    }
+  },
+  "export": {
+    "preview/unity/Build/unity.data": {
+      "bytes": 8739784,
+      "sha256": "e8e4b0dfe785c5cf33b8b788c8f3796ff237e54ad4ed07bfc4eb44e9207d6f49"
+    },
+    "preview/unity/Build/unity.framework.js": {
+      "bytes": 399520,
+      "sha256": "84e3dda19363d80bf658565b7436f317baa5775ef24d48759bc67a3fcbcb5c82"
+    },
+    "preview/unity/Build/unity.loader.js": {
+      "bytes": 26983,
+      "sha256": "5007787ce7f5f0fe39a423fc86781d5be704ecb0dcf0d70d0d520f79bee8c28e"
+    },
+    "preview/unity/Build/unity.wasm": {
+      "bytes": 15553456,
+      "sha256": "b8d786f5723e91d1bdb57cf883bd0568c37f3dac0fe929acb8cdce642b00fd21"
+    },
+    "preview/index.html": {
+      "bytes": 5281,
+      "sha256": "479ad7fe32bce059a657e285df676c7b4ed6662d2a9450b52424658faf63fc3a"
+    },
+    "preview/web-build.json": {
+      "bytes": 414,
+      "sha256": "81bc6730082f5337c09552d195639e7edcc014524bb518e3ff2415d3e418282a"
+    }
+  },
+  "evidence": {
+    "rea-analysis/web-check-dayjob/verification.json": {
+      "bytes": 590,
+      "sha256": "2527f35d95e902be994925ce1a6209d12274c1ed37ff7f4eea2b41840b5a46b7"
+    },
+    "rea-analysis/web-check-dayjob/browser-console.txt": {
+      "bytes": 14903,
+      "sha256": "b692498e87c581bc3f980acbc58c8e4326ab3ff7e93c0acc97b2a514e205d6af"
+    },
+    "rea-analysis/web-check-dayjob/browser-errors.json": {
+      "bytes": 46,
+      "sha256": "0114a643cfb52922bae2f236ca8da9260d955bbe660a02fbd41a5f5606b81c2a"
+    },
+    "rea-analysis/Logs/dayjob-web-build.log": {
+      "bytes": 112599,
+      "sha256": "6036ac7049c1b90c99663c1b57881268d41298df3105493497a74f3be1d626a2"
+    },
+    "rea-analysis/rules-recovery/dayjob-native-notes.md": {
+      "bytes": 9138,
+      "sha256": "93a8723ecae3b8ba2de01e25812e06756e744a2fee01bb2bd21664c3cfbdd342"
+    },
+    "rea-analysis/rules-recovery/dayjob-font-notes.md": {
+      "bytes": 3569,
+      "sha256": "edce391dd4a17bc34770d13e821cf5d22e86038a17412cd475b80d9f0f6f53c9"
+    },
+    "rea-analysis/rules-recovery/dayjob-font-evidence.json": {
+      "bytes": 3545,
+      "sha256": "fea9a42b255813f5522a3844f4c96112db2ed3376c75aaa94563982c328daab6"
+    },
+    "rea-analysis/rules-recovery/dayjob-implementation.md": {
+      "bytes": 3686,
+      "sha256": "705bf72a9e423fc89d652efb89d751817d2475f2ee063ed38afebc2428007a39"
+    },
+    "rea-analysis/verify_dayjob_web.py": {
+      "bytes": 6467,
+      "sha256": "549488d922e37a52df279ffa1c48ad5875be1a6419673a8cdc84c65462a060b4"
+    }
+  },
+  "screenshots": {
+    "rea-analysis/web-check-dayjob/01-menu.png": {
+      "bytes": 313886,
+      "sha256": "b16ed053d2410c12c8555f7f194b41de9b3108a514a3fe0507fc3bb4d31b6120"
+    },
+    "rea-analysis/web-check-dayjob/02-desk.png": {
+      "bytes": 310827,
+      "sha256": "5fe33c313a069258d68f601e2c5f70ff7d2e4cc8a9a5896fceb51960aeca062e"
+    },
+    "rea-analysis/web-check-dayjob/03-bought.png": {
+      "bytes": 305122,
+      "sha256": "87634133a1ef810aa55df0f4a351dd6fa8569b69b9dcfe855e65faf184ac7649"
+    },
+    "rea-analysis/web-check-dayjob/04-selected.png": {
+      "bytes": 173593,
+      "sha256": "27a9c021ecdd40d70957904a342ef5f39f644c8af0d6524010863eaa635679a3"
+    },
+    "rea-analysis/web-check-dayjob/04-tool.png": {
+      "bytes": 177445,
+      "sha256": "2b0fdf244473f2c0a96522d5f614a498b7b201ce585434e0f762796ff8b7eacc"
+    },
+    "rea-analysis/web-check-dayjob/05-partial.png": {
+      "bytes": 173292,
+      "sha256": "dd6de9270cdae1deba0b89e51746c9dc07afeb1c9769b1e723e6b78065376367"
+    },
+    "rea-analysis/web-check-dayjob/06-returned-partial.png": {
+      "bytes": 304653,
+      "sha256": "73c9bcfd3cd0aa071df3097a45f68f49dffc52a768af6328faf0b313b320288f"
+    },
+    "rea-analysis/web-check-dayjob/07-partial-restored.png": {
+      "bytes": 173294,
+      "sha256": "c9857ca987968a94d7f2d006edbf20c167b865b8470295fd8b82b2f2c93459a5"
+    },
+    "rea-analysis/web-check-dayjob/08-cleaned.png": {
+      "bytes": 153807,
+      "sha256": "8f2058a6a0806a6914e6746895fbd5120e9fae0535a49209360dbace0946b727"
+    },
+    "rea-analysis/web-check-dayjob/09-collected.png": {
+      "bytes": 311103,
+      "sha256": "ef273122b0749d7f053bd4205f5c8f400b3d30891da7d4bad229d10a85917648"
+    },
+    "rea-analysis/web-check-dayjob/10-reloaded-save.png": {
+      "bytes": 311100,
+      "sha256": "67ba6c222d857969098a98017337356b1e05f1bd3b6d39e9ccaad3da67d4c543"
+    }
+  },
+  "limits": [
+    "Original brush image/shader/intensity not verified; reconstructed radial brush and byte opacity",
+    "Font binding not yet recovered; existing Perfect DOS VGA remains",
+    "Focus timing/anchors/button styling remain approximate; 16:9 recreation versus 5:3 recording",
+    "Baseline info weights shown; original tutorial panel behavior not verified",
+    "Other tickets, cosmetics, gadgets, progression flows, scene wipes and audio timing remain incomplete",
+    "Android APK and public deployment were not updated in this pass"
+  ]
+}

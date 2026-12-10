@@ -1,0 +1,56 @@
+{
+  "scope": "17 recovered slot-count corrections, slot eligibility and shared scratch geometry. Whole-game parity remains incomplete.",
+  "unity_validation_passed": true,
+  "fixed_slot_counts": 17,
+  "mapped_definitions": 25,
+  "prefab_templates": 27,
+  "recovered_slots": 138,
+  "generated_outcomes_checked": 1200,
+  "unity_log": "rea-analysis/Logs/slot-layout-web-build.log",
+  "unity_markers": [
+    "SLOT_LAYOUT_VALIDATION_PASS: fixed=17 layouts=25 generatedRuns=1200",
+    "PAYOUT_MODIFIERS_VALIDATION_PASS",
+    "RECOVERED_RULES_VALIDATION_PASS",
+    "RECONSTRUCTION_VALIDATION_PASS"
+  ],
+  "source_sha256": {
+    "rea-analysis/import_ticket_layouts.py": "8548a2e7f2b36deb6d533cc53c74da10c9b58a14a3d482678ff2b9d3fbcd0d43",
+    "ScritchyScratchyRebuild2/Assets/Scripts/GameState.cs": "64e13219f8dcbf39c57e836bafc78e777a463955b9a5a2d9981d5b795193953d",
+    "ScritchyScratchyRebuild2/Assets/Scripts/OriginalRules.cs": "e34b9e771cac33479f12c0c1881e18bdd14abdf9c6b76ae37fdfe3106e000684",
+    "ScritchyScratchyRebuild2/Assets/Scripts/TicketLayoutGeometry.cs": "6cd49173c776f0cdc5a1555b17ede0f2d7125d61ea374e9ce6eb9f44ec3cb508",
+    "ScritchyScratchyRebuild2/Assets/Scripts/MainMenuBootstrap.cs": "80c9b5cf00482bcf6dde2690faf072209540f4242d1dd56033f40c0f7262ce18",
+    "ScritchyScratchyRebuild2/Assets/Editor/ReconstructionBuild.cs": "9276c10d4375f3dad8e4770def5cf85e221f57bb55024caa4d0346eeeadb1265",
+    "ScritchyScratchyRebuild2/Assets/Resources/OriginalRules/TicketLayouts.json": "3ab84c5ee6a05c3b285d26a067bdbdd189d979a711566f342f055003ec3f9581"
+  },
+  "web_export": "passed",
+  "browser_verification": "passed",
+  "remaining": [
+    "Special-template mapping",
+    "Exact coating meshes and mask extents",
+    "Reveal-aware settlement semantics",
+    "Original APK runtime traces",
+    "Other progression screens and effects"
+  ],
+  "web_build_errors": 0,
+  "web_sha256": {
+    "unity.data": "3a4b08555791369bfb5ac211370ada85ed91fa3fbcf561fbe5dc75510452dd5e",
+    "unity.framework.js": "a6fec3c41e7c9034a04c42cd47284623f308865deb1bceba95aafbb125f20d75",
+    "unity.loader.js": "46687e3eeb0bb3b358ef95ab01b271f8c1cd54ac100a8f9f59a3547837ce8bd7",
+    "unity.wasm": "55f8e22a453bf67ad3b5475ed971695bea8a4785a85f77f132b1c9822928b01c"
+  },
+  "toolchain_note": "Local Unity ILPP startup connections were recovered by restarting only this project editor service; the final export succeeded with zero errors.",
+  "passed": true,
+  "date": "2026-12-09",
+  "browser_report": "rea-analysis/web-check-slot-layouts/verification.json",
+  "browser_checks": [
+    "Unity WebGL loaded",
+    "partial scratch could not settle Day Job",
+    "browser reload restored partially scratched pending plate",
+    "first tutorial Day Job paid $2 after full scratching",
+    "browser reload restored wallet and completion",
+    "no uncaught JavaScript errors or failed asset responses"
+  ],
+  "local_url": "http://127.0.0.1:8765/",
+  "browser_scope": "Day Job buy, partial scratching, save/reload, full scratching and settlement; other layouts are covered by Unity fixtures.",
+  "build_log_sha256": "624349e132be19ef7ffd552b6cdfc0ca39d0b5b7e2551f5c11f15cd18dc26a85"
+}

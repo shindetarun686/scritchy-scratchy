@@ -14,28 +14,28 @@ EXTENT 0x268 (next module pointer; may include padding or omit cold blocks)
 02253f3c  tbnz     w8, #0, #0x2253f90
 02253f40  adrp     x0, #0x4b5b000
 02253f44  ldr      x0, [x0, #0x2d0]
-02253f48  bl       #0x20bca2c ; 
+02253f48  bl       #0x20bca2c ;
 02253f4c  adrp     x0, #0x4b5a000
 02253f50  ldr      x0, [x0, #0x918]
-02253f54  bl       #0x20bca2c ; 
+02253f54  bl       #0x20bca2c ;
 02253f58  adrp     x0, #0x4b5a000
 02253f5c  ldr      x0, [x0, #0xc90]
-02253f60  bl       #0x20bca2c ; 
+02253f60  bl       #0x20bca2c ;
 02253f64  adrp     x0, #0x4b5a000
 02253f68  ldr      x0, [x0, #0xde8]
-02253f6c  bl       #0x20bca2c ; 
+02253f6c  bl       #0x20bca2c ;
 02253f70  adrp     x0, #0x4b5b000
 02253f74  ldr      x0, [x0, #0xb10]
-02253f78  bl       #0x20bca2c ; 
+02253f78  bl       #0x20bca2c ;
 02253f7c  adrp     x0, #0x4b5c000
 02253f80  ldr      x0, [x0, #0x450]
-02253f84  bl       #0x20bca2c ; 
+02253f84  bl       #0x20bca2c ;
 02253f88  mov      w8, #1
 02253f8c  strb     w8, [x21, #0xd30]
 02253f90  ldr      x0, [x22]
 02253f94  ldr      w8, [x0, #0xe4]
 02253f98  cbnz     w8, #0x2253fa0
-02253f9c  bl       #0x20bcba8 ; 
+02253f9c  bl       #0x20bcba8 ;
 02253fa0  mov      x0, xzr
 02253fa4  bl       #0x221d4c0 ; SaveData::get_Current
 02253fa8  ldr      x8, [x19, #0x138]
@@ -55,7 +55,7 @@ EXTENT 0x268 (next module pointer; may include padding or omit cold blocks)
 02253fe0  ldr      w10, [x8, #0xe4]
 02253fe4  cbnz     w10, #0x2253ff0
 02253fe8  mov      x0, x8
-02253fec  bl       #0x20bcba8 ; 
+02253fec  bl       #0x20bcba8 ;
 02253ff0  fmov     s1, s8
 02253ff4  fmov     s0, #1.00000000
 02253ff8  mov      w0, w21
@@ -74,7 +74,7 @@ EXTENT 0x268 (next module pointer; may include padding or omit cold blocks)
 0225402c  ldr      w9, [x8, #0xe4]
 02254030  cbnz     w9, #0x225403c
 02254034  mov      x0, x8
-02254038  bl       #0x20bcba8 ; 
+02254038  bl       #0x20bcba8 ;
 0225403c  mov      x0, xzr
 02254040  bl       #0x221d4c0 ; SaveData::get_Current
 02254044  cbz      x0, #0x2254174
@@ -86,7 +86,7 @@ EXTENT 0x268 (next module pointer; may include padding or omit cold blocks)
 0225405c  ldr      x8, [x8, #0xc90]
 02254060  ldr      x8, [x8]
 02254064  mov      x0, x8
-02254068  bl       #0x2bc2264 ; 
+02254068  bl       #0x2bc2264 ;
 0225406c  cbz      x0, #0x2254174
 02254070  mov      x1, x21
 02254074  mov      x2, xzr
@@ -99,7 +99,7 @@ EXTENT 0x268 (next module pointer; may include padding or omit cold blocks)
 02254090  ldr      w9, [x8, #0xe4]
 02254094  cbnz     w9, #0x22540a0
 02254098  mov      x0, x8
-0225409c  bl       #0x20bcba8 ; 
+0225409c  bl       #0x20bcba8 ;
 022540a0  fmov     s1, s8
 022540a4  fmov     s0, #1.00000000
 022540a8  mov      w0, w21
@@ -109,7 +109,7 @@ EXTENT 0x268 (next module pointer; may include padding or omit cold blocks)
 022540b8  adrp     x8, #0x4b5a000
 022540bc  ldr      x8, [x8, #0xde8]
 022540c0  ldr      x0, [x8]
-022540c4  bl       #0x2bc2264 ; 
+022540c4  bl       #0x2bc2264 ;
 022540c8  cbz      x0, #0x2254174
 022540cc  adrp     x21, #0x4b5b000
 022540d0  mov      x1, x19
@@ -118,7 +118,7 @@ EXTENT 0x268 (next module pointer; may include padding or omit cold blocks)
 022540dc  bl       #0x2211b70 ; PerkManager::GetTicketMult
 022540e0  ldr      x0, [x21]
 022540e4  fmov     s9, s0
-022540e8  bl       #0x2bc2264 ; 
+022540e8  bl       #0x2bc2264 ;
 022540ec  cbz      x0, #0x2254174
 022540f0  adrp     x21, #0x4b5c000
 022540f4  mov      x1, x19
@@ -127,14 +127,14 @@ EXTENT 0x268 (next module pointer; may include padding or omit cold blocks)
 02254100  bl       #0x2200bbc ; LoanPanel::GetTicketMultReduction
 02254104  ldr      x0, [x21]
 02254108  fmov     s10, s0
-0225410c  bl       #0x2bc2264 ; 
+0225410c  bl       #0x2bc2264 ;
 02254110  cbz      x0, #0x2254174
 02254114  mov      x1, xzr
 02254118  fsub     s9, s9, s10
 0225411c  bl       #0x2246514 ; TheMachine::get_IncomeMult
 02254120  mov      x0, xzr
 02254124  fmov     s10, s0
-02254128  bl       #0x21d08e0 ; 
+02254128  bl       #0x21d08e0 ; ChallengeRules::get_IncomeMult
 0225412c  fmov     s11, s0
 02254130  bl       #0x2255008 ; Ticket::GetLoanSharkMult
 02254134  fmul     s1, s10, s11
@@ -152,5 +152,5 @@ EXTENT 0x268 (next module pointer; may include padding or omit cold blocks)
 02254164  ldp      d9, d8, [sp, #0x10]
 02254168  fmul     s0, s0, s10
 0225416c  ldp      d11, d10, [sp], #0x50
-02254170  ret      
-02254174  bl       #0x20bccd4 ; 
+02254170  ret
+02254174  bl       #0x20bccd4 ;

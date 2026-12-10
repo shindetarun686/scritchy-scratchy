@@ -1,0 +1,9 @@
+{
+  "source": "rea-analysis\\rules-recovery\\all-ticket-prefabs.json",
+  "source_sha256": "2fa250f0351a0f23661723cfc9b73a3051324c52a37f0967b15a4d9b99225465",
+  "imported_sha256": "3ab84c5ee6a05c3b285d26a067bdbdd189d979a711566f342f055003ec3f9581",
+  "layouts": 27,
+  "slots": 138,
+  "ordering": "Depth-first serialized m_Children order under Ticket.symbolsParent",
+  "limitation": "Centers are slot-local prefab positions. Coating extents and full original runtime behavior are not established."
+}

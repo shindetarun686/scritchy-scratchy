@@ -1,0 +1,164 @@
+{"metadata_index": 56974, "token": "0x600084a", "slot": 2121, "name": "PrestigeLayerOneData::.ctor", "address": "0x2234c90"}
+EXTENT 0x288 (next candidate pointer; not a proven complete function extent)
+02234c90  stp      x29, x30, [sp, #-0x60]!
+02234c94  stp      x28, x27, [sp, #0x10]
+02234c98  stp      x26, x25, [sp, #0x20]
+02234c9c  stp      x24, x23, [sp, #0x30]
+02234ca0  stp      x22, x21, [sp, #0x40]
+02234ca4  stp      x20, x19, [sp, #0x50]
+02234ca8  adrp     x22, #0x4b5f000
+02234cac  adrp     x20, #0x4b5f000
+02234cb0  adrp     x29, #0x4b5f000
+02234cb4  adrp     x28, #0x4b5f000
+02234cb8  adrp     x25, #0x4b5a000
+02234cbc  adrp     x24, #0x4b5a000
+02234cc0  adrp     x27, #0x4b5f000
+02234cc4  adrp     x26, #0x4b5f000
+02234cc8  adrp     x23, #0x4e3c000
+02234ccc  adrp     x21, #0x4b5a000
+02234cd0  ldr      x22, [x22, #0x888]
+02234cd4  ldr      x20, [x20, #0x890]
+02234cd8  ldr      x29, [x29, #0x898]
+02234cdc  ldr      x28, [x28, #0x8a0]
+02234ce0  ldr      x25, [x25, #0xe48]
+02234ce4  ldr      x24, [x24, #0xe50]
+02234ce8  ldr      x27, [x27, #0x8a8]
+02234cec  ldr      x26, [x26, #0x8b0]
+02234cf0  ldrb     w8, [x23, #0xbed]
+02234cf4  ldr      x21, [x21, #0x918]
+02234cf8  mov      x19, x0
+02234cfc  tbnz     w8, #0, #0x2234d8c
+02234d00  adrp     x0, #0x4b5f000
+02234d04  ldr      x0, [x0, #0x8a0]
+02234d08  bl       #0x20bca2c ;
+02234d0c  adrp     x0, #0x4b5f000
+02234d10  ldr      x0, [x0, #0x890]
+02234d14  bl       #0x20bca2c ;
+02234d18  adrp     x0, #0x4b5f000
+02234d1c  ldr      x0, [x0, #0x898]
+02234d20  bl       #0x20bca2c ;
+02234d24  adrp     x0, #0x4b5f000
+02234d28  ldr      x0, [x0, #0x888]
+02234d2c  bl       #0x20bca2c ;
+02234d30  adrp     x0, #0x4b5d000
+02234d34  ldr      x0, [x0, #0xfc8]
+02234d38  bl       #0x20bca2c ;
+02234d3c  adrp     x0, #0x4b5f000
+02234d40  ldr      x0, [x0, #0x8b0]
+02234d44  bl       #0x20bca2c ;
+02234d48  adrp     x0, #0x4b5a000
+02234d4c  ldr      x0, [x0, #0xe50]
+02234d50  bl       #0x20bca2c ;
+02234d54  adrp     x0, #0x4b5d000
+02234d58  ldr      x0, [x0, #0xfe0]
+02234d5c  bl       #0x20bca2c ;
+02234d60  adrp     x0, #0x4b5f000
+02234d64  ldr      x0, [x0, #0x8a8]
+02234d68  bl       #0x20bca2c ;
+02234d6c  adrp     x0, #0x4b5a000
+02234d70  ldr      x0, [x0, #0xe48]
+02234d74  bl       #0x20bca2c ;
+02234d78  adrp     x0, #0x4b5a000
+02234d7c  ldr      x0, [x0, #0x918]
+02234d80  bl       #0x20bca2c ;
+02234d84  mov      w8, #1
+02234d88  strb     w8, [x23, #0xbed]
+02234d8c  ldr      x0, [x22]
+02234d90  bl       #0x20bccc4 ;
+02234d94  ldr      x1, [x20]
+02234d98  mov      x20, x0
+02234d9c  bl       #0x3143010 ;
+02234da0  mov      x0, x19
+02234da4  mov      x1, x20
+02234da8  str      x20, [x0, #0x28]!
+02234dac  bl       #0x20bc9d8 ;
+02234db0  ldr      x0, [x29]
+02234db4  bl       #0x20bccc4 ;
+02234db8  ldr      x1, [x28]
+02234dbc  mov      x20, x0
+02234dc0  bl       #0x3143010 ;
+02234dc4  mov      x0, x19
+02234dc8  mov      x1, x20
+02234dcc  str      x20, [x0, #0x30]!
+02234dd0  bl       #0x20bc9d8 ;
+02234dd4  ldr      x0, [x25]
+02234dd8  bl       #0x20bccc4 ;
+02234ddc  ldr      x1, [x24]
+02234de0  mov      x20, x0
+02234de4  bl       #0x37275d4 ;
+02234de8  mov      x0, x19
+02234dec  mov      x1, x20
+02234df0  str      x20, [x0, #0x38]!
+02234df4  bl       #0x20bc9d8 ;
+02234df8  ldr      x0, [x27]
+02234dfc  bl       #0x20bccc4 ;
+02234e00  ldr      x1, [x26]
+02234e04  mov      x20, x0
+02234e08  bl       #0x37275d4 ;
+02234e0c  mov      x0, x19
+02234e10  mov      x1, x20
+02234e14  str      x20, [x0, #0x40]!
+02234e18  bl       #0x20bc9d8 ;
+02234e1c  ldr      x0, [x25]
+02234e20  bl       #0x20bccc4 ;
+02234e24  ldr      x1, [x24]
+02234e28  mov      x20, x0
+02234e2c  bl       #0x37275d4 ;
+02234e30  mov      x0, x19
+02234e34  mov      x1, x20
+02234e38  str      x20, [x0, #0x48]!
+02234e3c  bl       #0x20bc9d8 ;
+02234e40  ldr      x0, [x25]
+02234e44  bl       #0x20bccc4 ;
+02234e48  ldr      x1, [x24]
+02234e4c  mov      x20, x0
+02234e50  bl       #0x37275d4 ;
+02234e54  mov      x0, x19
+02234e58  mov      x1, x20
+02234e5c  str      x20, [x0, #0x50]!
+02234e60  bl       #0x20bc9d8 ;
+02234e64  ldr      x0, [x25]
+02234e68  bl       #0x20bccc4 ;
+02234e6c  ldr      x1, [x24]
+02234e70  mov      x20, x0
+02234e74  bl       #0x37275d4 ;
+02234e78  mov      x0, x19
+02234e7c  mov      x1, x20
+02234e80  str      x20, [x0, #0x68]!
+02234e84  bl       #0x20bc9d8 ;
+02234e88  adrp     x8, #0x4b5d000
+02234e8c  ldr      x8, [x8, #0xfe0]
+02234e90  ldr      x0, [x8]
+02234e94  bl       #0x20bccc4 ;
+02234e98  adrp     x8, #0x4b5d000
+02234e9c  mov      x20, x0
+02234ea0  ldr      x8, [x8, #0xfc8]
+02234ea4  ldr      x1, [x8]
+02234ea8  bl       #0x37275d4 ;
+02234eac  mov      x0, x19
+02234eb0  mov      x1, x20
+02234eb4  str      x20, [x0, #0x78]!
+02234eb8  bl       #0x20bc9d8 ;
+02234ebc  mov      w8, #-1
+02234ec0  mov      x9, #-0x4010000000000000
+02234ec4  mov      x0, x19
+02234ec8  mov      x1, xzr
+02234ecc  str      w8, [x19, #0xe0]
+02234ed0  str      x9, [x19, #0xe8]
+02234ed4  bl       #0x3ad69e0 ;
+02234ed8  ldr      x0, [x21]
+02234edc  ldr      w8, [x0, #0xe4]
+02234ee0  cbnz     w8, #0x2234eec
+02234ee4  bl       #0x20bcba8 ;
+02234ee8  ldr      x0, [x21]
+02234eec  ldr      x8, [x0, #0xb8]
+02234ef0  mov      x0, x19
+02234ef4  ldp      x20, x19, [sp, #0x50]
+02234ef8  ldr      w8, [x8, #0x10]
+02234efc  ldp      x22, x21, [sp, #0x40]
+02234f00  ldp      x24, x23, [sp, #0x30]
+02234f04  ldp      x26, x25, [sp, #0x20]
+02234f08  scvtf    d0, w8
+02234f0c  ldp      x28, x27, [sp, #0x10]
+02234f10  ldp      x29, x30, [sp], #0x60
+02234f14  b        #0x2234a74 ; PrestigeLayerOneData::SetMoney

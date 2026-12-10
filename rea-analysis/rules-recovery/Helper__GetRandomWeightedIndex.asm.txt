@@ -1,0 +1,130 @@
+{"metadata_index": 55702, "token": "0x6000352", "slot": 849, "name": "Helper::GetRandomWeightedIndex", "address": "0x21edf94"}
+EXTENT 0x200 (next candidate pointer; not a proven complete function extent)
+021edf94  sub      sp, sp, #0x70
+021edf98  stp      d9, d8, [sp, #0x30]
+021edf9c  str      x30, [sp, #0x40]
+021edfa0  stp      x22, x21, [sp, #0x50]
+021edfa4  stp      x20, x19, [sp, #0x60]
+021edfa8  adrp     x20, #0x4e3c000
+021edfac  mov      x19, x0
+021edfb0  ldrb     w8, [x20, #0x907]
+021edfb4  tbnz     w8, #0, #0x21ee020
+021edfb8  adrp     x0, #0x4b5a000
+021edfbc  ldr      x0, [x0, #0xea8]
+021edfc0  bl       #0x20bca2c ;
+021edfc4  adrp     x0, #0x4b5d000
+021edfc8  ldr      x0, [x0, #8]
+021edfcc  bl       #0x20bca2c ;
+021edfd0  adrp     x0, #0x4b5d000
+021edfd4  ldr      x0, [x0, #0x10]
+021edfd8  bl       #0x20bca2c ;
+021edfdc  adrp     x0, #0x4b5d000
+021edfe0  ldr      x0, [x0, #0x18]
+021edfe4  bl       #0x20bca2c ;
+021edfe8  adrp     x0, #0x4b5d000
+021edfec  ldr      x0, [x0, #0x20]
+021edff0  bl       #0x20bca2c ;
+021edff4  adrp     x0, #0x4b5b000
+021edff8  ldr      x0, [x0, #0xef0]
+021edffc  bl       #0x20bca2c ;
+021ee000  adrp     x0, #0x4b5b000
+021ee004  ldr      x0, [x0, #0xef8]
+021ee008  bl       #0x20bca2c ;
+021ee00c  adrp     x0, #0x4b5d000
+021ee010  ldr      x0, [x0, #0x28]
+021ee014  bl       #0x20bca2c ;
+021ee018  mov      w8, #1
+021ee01c  strb     w8, [x20, #0x907]
+021ee020  stp      xzr, xzr, [sp, #0x18]
+021ee024  str      xzr, [sp, #0x28]
+021ee028  cbz      x19, #0x21ee140
+021ee02c  ldr      w8, [x19, #0x18]
+021ee030  cbz      w8, #0x21ee0f4
+021ee034  adrp     x8, #0x4b5d000
+021ee038  adrp     x20, #0x4b5d000
+021ee03c  adrp     x21, #0x4b5d000
+021ee040  ldr      x8, [x8, #0x20]
+021ee044  ldr      x20, [x20, #0x10]
+021ee048  ldr      x21, [x21, #8]
+021ee04c  mov      x0, x19
+021ee050  add      x22, sp, #0x18
+021ee054  ldr      x1, [x8]
+021ee058  add      x8, sp, #0x18
+021ee05c  bl       #0x3767be4 ;
+021ee060  movi     d8, #0000000000000000
+021ee064  stp      xzr, x22, [sp, #8]
+021ee068  ldr      x1, [x20]
+021ee06c  add      x0, sp, #0x18
+021ee070  bl       #0x3298560 ;
+021ee074  tbz      w0, #0, #0x21ee084
+021ee078  ldr      s0, [sp, #0x28]
+021ee07c  fadd     s8, s8, s0
+021ee080  b        #0x21ee068 ;
+021ee084  ldr      x1, [x21]
+021ee088  add      x0, sp, #0x18
+021ee08c  bl       #0x329855c ;
+021ee090  movi     d0, #0000000000000000
+021ee094  fmov     s1, s8
+021ee098  mov      x0, xzr
+021ee09c  movi     d9, #0000000000000000
+021ee0a0  bl       #0x4598b64 ;
+021ee0a4  ldr      w8, [x19, #0x18]
+021ee0a8  cmp      w8, #1
+021ee0ac  b.lt     #0x21ee0ec
+021ee0b0  fmov     s8, s0
+021ee0b4  adrp     x21, #0x4b5b000
+021ee0b8  mov      w20, wzr
+021ee0bc  ldr      x21, [x21, #0xef8]
+021ee0c0  ldr      x2, [x21]
+021ee0c4  mov      x0, x19
+021ee0c8  mov      w1, w20
+021ee0cc  bl       #0x3766f14 ;
+021ee0d0  fadd     s9, s9, s0
+021ee0d4  fcmp     s8, s9
+021ee0d8  b.mi     #0x21ee124
+021ee0dc  ldr      w8, [x19, #0x18]
+021ee0e0  add      w20, w20, #1
+021ee0e4  cmp      w20, w8
+021ee0e8  b.lt     #0x21ee0c0
+021ee0ec  sub      w20, w8, #1
+021ee0f0  b        #0x21ee124 ;
+021ee0f4  adrp     x8, #0x4b5a000
+021ee0f8  ldr      x8, [x8, #0xea8]
+021ee0fc  ldr      x0, [x8]
+021ee100  ldr      w8, [x0, #0xe4]
+021ee104  cbnz     w8, #0x21ee10c
+021ee108  bl       #0x20bcba8 ;
+021ee10c  adrp     x8, #0x4b5d000
+021ee110  mov      x1, xzr
+021ee114  ldr      x8, [x8, #0x28]
+021ee118  ldr      x0, [x8]
+021ee11c  bl       #0x455ff50 ;
+021ee120  mov      w20, wzr
+021ee124  mov      w0, w20
+021ee128  ldp      x20, x19, [sp, #0x60]
+021ee12c  ldp      x22, x21, [sp, #0x50]
+021ee130  ldr      x30, [sp, #0x40]
+021ee134  ldp      d9, d8, [sp, #0x30]
+021ee138  add      sp, sp, #0x70
+021ee13c  ret
+021ee140  bl       #0x20bccd4 ;
+021ee144  cmp      w1, #1
+021ee148  mov      x20, x0
+021ee14c  b.ne     #0x21ee180
+021ee150  mov      x0, x20
+021ee154  bl       #0x48a0040 ;
+021ee158  ldr      x20, [x0]
+021ee15c  str      x20, [sp, #8]
+021ee160  bl       #0x48a0050 ;
+021ee164  ldr      x0, [sp, #0x10]
+021ee168  ldr      x1, [x21]
+021ee16c  bl       #0x329855c ;
+021ee170  cbz      x20, #0x21ee090
+021ee174  mov      x0, x20
+021ee178  bl       #0x20bcccc ;
+021ee17c  mov      x20, x0
+021ee180  add      x0, sp, #8
+021ee184  bl       #0x1dc75f0 ;
+021ee188  mov      x0, x20
+021ee18c  bl       #0x21ab53c ;
+021ee190  bl       #0x1dc6c00 ;

@@ -1,0 +1,58 @@
+{"metadata_index": 55312, "token": "0x60001cc", "slot": 459, "name": "SpecialUpgrades::get_WinningsMult", "address": "0x21d5f60"}
+EXTENT 0xe0 (next candidate pointer; not a proven complete function extent)
+021d5f60  str      x30, [sp, #-0x20]!
+021d5f64  stp      x20, x19, [sp, #0x10]
+021d5f68  adrp     x19, #0x4e3c000
+021d5f6c  ldrb     w8, [x19, #0x84f]
+021d5f70  tbnz     w8, #0, #0x21d5fa0
+021d5f74  adrp     x0, #0x4b5a000
+021d5f78  ldr      x0, [x0, #0x918]
+021d5f7c  bl       #0x20bca2c ;
+021d5f80  adrp     x0, #0x4b5a000
+021d5f84  ldr      x0, [x0, #0xc90]
+021d5f88  bl       #0x20bca2c ;
+021d5f8c  adrp     x0, #0x4b5b000
+021d5f90  ldr      x0, [x0, #0xf40]
+021d5f94  bl       #0x20bca2c ;
+021d5f98  mov      w8, #1
+021d5f9c  strb     w8, [x19, #0x84f]
+021d5fa0  mov      w0, #0x11
+021d5fa4  mov      x1, xzr
+021d5fa8  bl       #0x21cbc98 ; ChallengeRules::Has
+021d5fac  tbz      w0, #0, #0x21d602c
+021d5fb0  adrp     x8, #0x4b5a000
+021d5fb4  ldr      x8, [x8, #0xc90]
+021d5fb8  ldr      x0, [x8]
+021d5fbc  bl       #0x2bc2264 ;
+021d5fc0  cbz      x0, #0x21d603c
+021d5fc4  adrp     x20, #0x4b5b000
+021d5fc8  mov      x2, xzr
+021d5fcc  ldr      x20, [x20, #0xf40]
+021d5fd0  ldr      x1, [x20]
+021d5fd4  bl       #0x21fba90 ; StaticData::GetUpgradeData
+021d5fd8  cbz      x0, #0x21d602c
+021d5fdc  adrp     x8, #0x4b5a000
+021d5fe0  mov      x19, x0
+021d5fe4  ldr      x8, [x8, #0x918]
+021d5fe8  ldr      x0, [x8]
+021d5fec  ldr      w8, [x0, #0xe4]
+021d5ff0  cbnz     w8, #0x21d5ff8
+021d5ff4  bl       #0x20bcba8 ;
+021d5ff8  mov      x0, xzr
+021d5ffc  bl       #0x221d4c0 ; SaveData::get_Current
+021d6000  cbz      x0, #0x21d603c
+021d6004  ldr      x1, [x20]
+021d6008  mov      x2, xzr
+021d600c  bl       #0x22332b4 ; SaveData::GetUpgradeBuyCount
+021d6010  mov      w1, w0
+021d6014  mov      x0, x19
+021d6018  fmov     s0, #1.00000000
+021d601c  ldp      x20, x19, [sp, #0x10]
+021d6020  mov      x2, xzr
+021d6024  ldr      x30, [sp], #0x20
+021d6028  b        #0x227df60 ; UpgradeData::GetValue
+021d602c  ldp      x20, x19, [sp, #0x10]
+021d6030  fmov     s0, #1.00000000
+021d6034  ldr      x30, [sp], #0x20
+021d6038  ret
+021d603c  bl       #0x20bccd4 ;

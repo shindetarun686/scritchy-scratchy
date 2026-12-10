@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "scope": "Recovered rule data and baseline Day Job milestone; not whole-game parity",
+  "editor_log": "ScritchyScratchyRebuild2/Logs/recovered-rules-web-2.log",
+  "editor_rule_fixtures_passed": true,
+  "web_build_succeeded": true,
+  "browser_report": "rea-analysis/web-check-recovered-rules/verification.json",
+  "browser_checks": [
+    "Unity WebGL loaded",
+    "partial scratch could not settle Day Job",
+    "browser reload restored partially scratched pending plate",
+    "first tutorial Day Job paid $2 after full scratching",
+    "browser reload restored wallet and completion",
+    "no uncaught JavaScript errors or failed asset responses"
+  ],
+  "imported_table_hashes_match": true,
+  "web_artifacts": {
+    "unity.data": "0aab76f9e75a3c5acf75da007fcbec552dfd60938b5e647f65b5e5b5b9d2c98c",
+    "unity.framework.js": "537b8c2f374d714b6d37e7ca19348b33fd3132bbc712f42dec8e515ac9d5bb31",
+    "unity.loader.js": "78a05c6c05a9d64e630bd232808023c924f5c84fe6dfc9b75f4e351c35976c41",
+    "unity.wasm": "40a84aec9e7d2d1bbfb2ba99eae03691040a0ab63bc9d615826ad959f0af8922"
+  }
+}

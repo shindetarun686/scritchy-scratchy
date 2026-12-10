@@ -1,0 +1,8 @@
+{
+  "method_rows": 3616,
+  "unique_tokens": 3616,
+  "matches_module_count": true,
+  "authority": "analyst-derived static registration linkage; not a runtime trace",
+  "source_snapshot": "source-snapshot.json",
+  "mapping_sha256": "c7e87599467f80a0b2cd84a9beddab48d986888de1d7f6fdc1ad787f2968ebd3"
+}

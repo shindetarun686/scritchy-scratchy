@@ -1,0 +1,109 @@
+{
+  "scope": "Static comparison of current SlotCount implementation with 27 recovered prefab layouts; no original runtime trace.",
+  "mismatches": [
+    {
+      "ticket": "Challenge Complete",
+      "current_generated_slots": 1,
+      "recovered_prefab_slots": 3,
+      "effect": "Generator and prefab count differ; reveal-aware settlement requires implementation."
+    },
+    {
+      "ticket": "Apple Tree",
+      "current_generated_slots": 7,
+      "recovered_prefab_slots": 5,
+      "effect": "Generator and prefab count differ; reveal-aware settlement requires implementation."
+    },
+    {
+      "ticket": "Quick Cash",
+      "current_generated_slots": 6,
+      "recovered_prefab_slots": 7,
+      "effect": "Generator and prefab count differ; reveal-aware settlement requires implementation."
+    },
+    {
+      "ticket": "Final Chance",
+      "current_generated_slots": 1,
+      "recovered_prefab_slots": 3,
+      "effect": "Generator and prefab count differ; reveal-aware settlement requires implementation."
+    },
+    {
+      "ticket": "Sand Dollars",
+      "current_generated_slots": 7,
+      "recovered_prefab_slots": 9,
+      "effect": "Generator and prefab count differ; reveal-aware settlement requires implementation."
+    },
+    {
+      "ticket": "Scratch My Back",
+      "current_generated_slots": 5,
+      "recovered_prefab_slots": 7,
+      "effect": "Generator and prefab count differ; reveal-aware settlement requires implementation."
+    },
+    {
+      "ticket": "The Bomb",
+      "current_generated_slots": 5,
+      "recovered_prefab_slots": 8,
+      "effect": "Generator and prefab count differ; reveal-aware settlement requires implementation."
+    },
+    {
+      "ticket": "Bank Break",
+      "current_generated_slots": 6,
+      "recovered_prefab_slots": 1,
+      "effect": "Generator and prefab count differ; reveal-aware settlement requires implementation."
+    },
+    {
+      "ticket": "Xmas Countdown",
+      "current_generated_slots": 6,
+      "recovered_prefab_slots": 24,
+      "effect": "Generator and prefab count differ; reveal-aware settlement requires implementation."
+    },
+    {
+      "ticket": "Berry Picking",
+      "current_generated_slots": 9,
+      "recovered_prefab_slots": 10,
+      "effect": "Generator and prefab count differ; reveal-aware settlement requires implementation."
+    },
+    {
+      "ticket": "Trick or Treat",
+      "current_generated_slots": 4,
+      "recovered_prefab_slots": 3,
+      "effect": "Generator and prefab count differ; reveal-aware settlement requires implementation."
+    },
+    {
+      "ticket": "Slot Machine",
+      "current_generated_slots": 7,
+      "recovered_prefab_slots": 9,
+      "effect": "Generator and prefab count differ; reveal-aware settlement requires implementation."
+    },
+    {
+      "ticket": "Booster Pack",
+      "current_generated_slots": 9,
+      "recovered_prefab_slots": 6,
+      "effect": "Generator and prefab count differ; reveal-aware settlement requires implementation."
+    },
+    {
+      "ticket": "Final Chance_Win",
+      "current_generated_slots": 2,
+      "recovered_prefab_slots": 3,
+      "effect": "Generator and prefab count differ; reveal-aware settlement requires implementation."
+    },
+    {
+      "ticket": "Runestone",
+      "current_generated_slots": 5,
+      "recovered_prefab_slots": 1,
+      "effect": "Generator and prefab count differ; reveal-aware settlement requires implementation."
+    },
+    {
+      "ticket": "Hand of Death",
+      "current_generated_slots": 6,
+      "recovered_prefab_slots": 3,
+      "effect": "Generator and prefab count differ; reveal-aware settlement requires implementation."
+    },
+    {
+      "ticket": "Internal Documents",
+      "current_generated_slots": 5,
+      "recovered_prefab_slots": 1,
+      "effect": "Generator and prefab count differ; reveal-aware settlement requires implementation."
+    }
+  ],
+  "status": "Historical pre-change baseline. The 17 listed counts were corrected and validated on 2026-12-09.",
+  "superseded_by": "slot-layout-count-audit.json"
+}

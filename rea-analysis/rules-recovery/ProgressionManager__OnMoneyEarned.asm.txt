@@ -10,7 +10,7 @@ EXTENT 0x128 (next candidate pointer; not a proven complete function extent)
 0221ded8  tbnz     w8, #0, #0x221def0
 0221dedc  adrp     x0, #0x4b5a000
 0221dee0  ldr      x0, [x0, #0x918]
-0221dee4  bl       #0x20bca2c ; 
+0221dee4  bl       #0x20bca2c ;
 0221dee8  mov      w8, #1
 0221deec  strb     w8, [x20, #0xb72]
 0221def0  ldr      x8, [x19, #0x68]
@@ -20,7 +20,7 @@ EXTENT 0x128 (next candidate pointer; not a proven complete function extent)
 0221df00  ldr      x0, [x20]
 0221df04  ldr      w8, [x0, #0xe4]
 0221df08  cbnz     w8, #0x221df10
-0221df0c  bl       #0x20bcba8 ; 
+0221df0c  bl       #0x20bcba8 ;
 0221df10  bl       #0x221d4c0 ; SaveData::get_Current
 0221df14  cbz      x0, #0x221dfe0
 0221df18  ldr      x0, [x0, #0x38]
@@ -42,7 +42,7 @@ EXTENT 0x128 (next candidate pointer; not a proven complete function extent)
 0221df58  ldr      x0, [x20]
 0221df5c  ldr      w8, [x0, #0xe4]
 0221df60  cbnz     w8, #0x221df68
-0221df64  bl       #0x20bcba8 ; 
+0221df64  bl       #0x20bcba8 ;
 0221df68  bl       #0x221d4c0 ; SaveData::get_Current
 0221df6c  cbz      x0, #0x221dfe0
 0221df70  ldr      x8, [x19, #0x68]
@@ -72,5 +72,5 @@ EXTENT 0x128 (next candidate pointer; not a proven complete function extent)
 0221dfd0  ldp      x20, x19, [sp, #0x10]
 0221dfd4  ldr      x30, [sp, #8]
 0221dfd8  ldr      d8, [sp], #0x20
-0221dfdc  ret      
-0221dfe0  bl       #0x20bccd4 ; 
+0221dfdc  ret
+0221dfe0  bl       #0x20bccd4 ;

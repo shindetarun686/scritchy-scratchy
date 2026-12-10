@@ -12,10 +12,10 @@ EXTENT 0x10c (next candidate pointer; not a proven complete function extent)
 02229190  tbnz     w8, #0, #0x22291b4
 02229194  adrp     x0, #0x4b5b000
 02229198  ldr      x0, [x0, #0x2d0]
-0222919c  bl       #0x20bca2c ; 
+0222919c  bl       #0x20bca2c ;
 022291a0  adrp     x0, #0x4b5a000
 022291a4  ldr      x0, [x0, #0xde8]
-022291a8  bl       #0x20bca2c ; 
+022291a8  bl       #0x20bca2c ;
 022291ac  mov      w8, #1
 022291b0  strb     w8, [x21, #0xb87]
 022291b4  str      xzr, [sp, #8]
@@ -29,7 +29,7 @@ EXTENT 0x10c (next candidate pointer; not a proven complete function extent)
 022291d4  ldr      s8, [x20, #0x38]
 022291d8  ldr      w8, [x0, #0xe4]
 022291dc  cbnz     w8, #0x22291e4
-022291e0  bl       #0x20bcba8 ; 
+022291e0  bl       #0x20bcba8 ;
 022291e4  fmov     s0, s8
 022291e8  mov      w0, w21
 022291ec  mov      w1, w19
@@ -38,7 +38,7 @@ EXTENT 0x10c (next candidate pointer; not a proven complete function extent)
 022291f8  ldr      x8, [x22]
 022291fc  mov      w19, w0
 02229200  mov      x0, x8
-02229204  bl       #0x2bc2264 ; 
+02229204  bl       #0x2bc2264 ;
 02229208  cbz      x0, #0x2229274
 0222920c  add      x2, sp, #8
 02229210  mov      w1, #0x28
@@ -65,5 +65,5 @@ EXTENT 0x10c (next candidate pointer; not a proven complete function extent)
 02229264  ldr      x30, [sp, #0x18]
 02229268  ldr      d8, [sp, #0x10]
 0222926c  add      sp, sp, #0x40
-02229270  ret      
-02229274  bl       #0x20bccd4 ; 
+02229270  ret
+02229274  bl       #0x20bccd4 ;

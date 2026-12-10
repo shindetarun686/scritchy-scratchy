@@ -9,11 +9,11 @@ EXTENT 0x44 (next module pointer; may include padding or omit cold blocks)
 0227df78  cmp      w8, #1
 0227df7c  b.ne     #0x227df90
 0227df80  fmov     s0, s2
-0227df84  bl       #0x48a00d0 ; 
+0227df84  bl       #0x48a00d0 ;
 0227df88  fmul     s0, s0, s8
-0227df8c  b        #0x227df98 ; 
+0227df8c  b        #0x227df98 ;
 0227df90  fmul     s0, s2, s1
 0227df94  fadd     s0, s0, s8
 0227df98  ldr      x30, [sp, #8]
 0227df9c  ldr      d8, [sp], #0x10
-0227dfa0  ret      
+0227dfa0  ret

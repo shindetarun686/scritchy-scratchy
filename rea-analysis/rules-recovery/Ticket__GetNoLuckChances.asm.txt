@@ -1,0 +1,9 @@
+{"metadata_index": 57579, "token": "0x6000aa7", "slot": 2726, "name": "Ticket::GetNoLuckChances", "address": "0x2255500"}
+EXTENT 0x1c (next candidate pointer; not a proven complete function extent)
+02255500  ldr      x8, [x0, #0x138]
+02255504  cbz      x8, #0x2255514
+02255508  ldr      x0, [x8, #0x10]
+0225550c  mov      x1, xzr
+02255510  b        #0x21d17a4 ; ChallengeRules::GetFixedSymbolChances
+02255514  str      x30, [sp, #-0x10]!
+02255518  bl       #0x20bccd4 ;

@@ -1,0 +1,85 @@
+{"metadata_index": 57557, "token": "0x6000a91", "slot": 2704, "name": "Ticket::Scratch", "address": "0x2252ec4"}
+EXTENT 0x14c (next candidate pointer; not a proven complete function extent)
+02252ec4  sub      sp, sp, #0x60
+02252ec8  str      x30, [sp, #0x30]
+02252ecc  stp      x22, x21, [sp, #0x40]
+02252ed0  stp      x20, x19, [sp, #0x50]
+02252ed4  adrp     x20, #0x4e3c000
+02252ed8  mov      x19, x0
+02252edc  ldrb     w8, [x20, #0xd1f]
+02252ee0  tbnz     w8, #0, #0x2252f1c
+02252ee4  adrp     x0, #0x4b5c000
+02252ee8  ldr      x0, [x0, #0x118]
+02252eec  bl       #0x20bca2c ;
+02252ef0  adrp     x0, #0x4b5c000
+02252ef4  ldr      x0, [x0, #0x120]
+02252ef8  bl       #0x20bca2c ;
+02252efc  adrp     x0, #0x4b5c000
+02252f00  ldr      x0, [x0, #0x128]
+02252f04  bl       #0x20bca2c ;
+02252f08  adrp     x0, #0x4b5c000
+02252f0c  ldr      x0, [x0, #0x130]
+02252f10  bl       #0x20bca2c ;
+02252f14  mov      w8, #1
+02252f18  strb     w8, [x20, #0xd1f]
+02252f1c  ldr      x0, [x19, #0xc0]
+02252f20  stp      xzr, xzr, [sp, #0x18]
+02252f24  str      xzr, [sp, #0x28]
+02252f28  cbz      x0, #0x2252fb4
+02252f2c  adrp     x8, #0x4b5c000
+02252f30  adrp     x20, #0x4b5c000
+02252f34  adrp     x21, #0x4b5c000
+02252f38  ldr      x8, [x8, #0x130]
+02252f3c  ldr      x20, [x20, #0x120]
+02252f40  ldr      x21, [x21, #0x118]
+02252f44  add      x22, sp, #0x18
+02252f48  ldr      x1, [x8]
+02252f4c  add      x8, sp, #0x18
+02252f50  bl       #0x3728838 ;
+02252f54  stp      xzr, x22, [sp, #8]
+02252f58  ldr      x1, [x20]
+02252f5c  add      x0, sp, #0x18
+02252f60  bl       #0x328ce50 ;
+02252f64  tbz      w0, #0, #0x2252f78
+02252f68  ldr      x0, [sp, #0x28]
+02252f6c  cbz      x0, #0x2252fb0
+02252f70  bl       #0x224dfac ; SymbolSlot::Reveal
+02252f74  b        #0x2252f58 ;
+02252f78  ldr      x1, [x21]
+02252f7c  add      x0, sp, #0x18
+02252f80  bl       #0x328ce4c ;
+02252f84  ldr      x0, [x19, #0x138]
+02252f88  bl       #0x2251018 ; Ticket::IsDeadly
+02252f8c  tbnz     w0, #0, #0x2252f9c
+02252f90  mov      x0, x19
+02252f94  mov      w1, #1
+02252f98  bl       #0x2251934 ; Ticket::ShowCashOutButton
+02252f9c  ldp      x20, x19, [sp, #0x50]
+02252fa0  ldr      x30, [sp, #0x30]
+02252fa4  ldp      x22, x21, [sp, #0x40]
+02252fa8  add      sp, sp, #0x60
+02252fac  ret
+02252fb0  bl       #0x20bccd4 ;
+02252fb4  bl       #0x20bccd4 ;
+02252fb8  b        #0x2252fc0 ;
+02252fbc  b        #0x2252fc0 ;
+02252fc0  mov      x20, x0
+02252fc4  cmp      w1, #1
+02252fc8  b.ne     #0x2252ffc
+02252fcc  mov      x0, x20
+02252fd0  bl       #0x48a0040 ;
+02252fd4  ldr      x20, [x0]
+02252fd8  str      x20, [sp, #8]
+02252fdc  bl       #0x48a0050 ;
+02252fe0  ldr      x0, [sp, #0x10]
+02252fe4  ldr      x1, [x21]
+02252fe8  bl       #0x328ce4c ;
+02252fec  cbz      x20, #0x2252f84
+02252ff0  mov      x0, x20
+02252ff4  bl       #0x20bcccc ;
+02252ff8  mov      x20, x0
+02252ffc  add      x0, sp, #8
+02253000  bl       #0x1dc7314 ;
+02253004  mov      x0, x20
+02253008  bl       #0x21ab53c ;
+0225300c  bl       #0x1dc6c00 ;

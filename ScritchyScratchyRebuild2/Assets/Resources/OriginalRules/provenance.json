@@ -36,6 +36,34 @@
       "source_sha256": "9e0b78f4ccd8b42bacc81ac6b924ca7c5108ae9f0a427e8f7e02a5895101d51c",
       "imported_sha256": "5f8a8e05d4a7a59b515f663b32401b459c556a65bffbe0e593776e747d4e6e5e",
       "count": 19
+    },
+    {
+      "name": "PerkData",
+      "source": "rea-analysis\\rules-recovery\\text-assets\\sharedassets2.assets.split0__12__PerkData.json",
+      "source_sha256": "30bbbcf2fd5370aca1d3f207b959c29c530786fe897650808260a3a9e16be486",
+      "imported_sha256": "baf128de1aabe36f1e0b78a9c756451ba91f3255c35dd5f141507d29683df9c2",
+      "count": 35
+    },
+    {
+      "name": "LoanData",
+      "source": "rea-analysis\\rules-recovery\\text-assets\\sharedassets2.assets.split0__21__LoanData.json",
+      "source_sha256": "4ff493b7bd9bfc2c43e2e79096b11a379556db89419a254c6ae74008bcd8b90d",
+      "imported_sha256": "aaee7b369e105b0a889d02d29c12d3200679dd4df2db7cd324d0ca6ce3ef32ea",
+      "count": 5
+    },
+    {
+      "name": "MachineTiersData",
+      "source": "rea-analysis\\rules-recovery\\text-assets\\sharedassets2.assets.split0__25__MachineTiersData.json",
+      "source_sha256": "fba66320504a74bb3a854f8155cc1ec006725d119ecf377e17f39139d510f758",
+      "imported_sha256": "f34fc4346642e19c12d884bc3578720998f7c0454fcd1c1cae09bb9ad1526cb9",
+      "count": 26
+    },
+    {
+      "name": "ChallengeData",
+      "source": "rea-analysis\\rules-recovery\\text-assets\\sharedassets2.assets.split0__20__ChallengeData.json",
+      "source_sha256": "fd3c8b26c4220cc1ff44bf9465aed1640ea487fbff9dfcd88e995fd9d070d027",
+      "imported_sha256": "c240275fb274a777539ad645c36d47c39ea5e34a7832e5abf7cdc608844eca24",
+      "count": 9
     }
   ]
 }

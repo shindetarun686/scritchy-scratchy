@@ -1,0 +1,47 @@
+{"metadata_index": 55711, "token": "0x600035b", "slot": 858, "name": "Helper::GetMappedIndex", "address": "0x21ee600"}
+EXTENT 0xb4 (next candidate pointer; not a proven complete function extent)
+021ee600  str      x30, [sp, #-0x30]!
+021ee604  stp      x22, x21, [sp, #0x10]
+021ee608  stp      x20, x19, [sp, #0x20]
+021ee60c  adrp     x22, #0x4e3c000
+021ee610  mov      w19, w2
+021ee614  mov      w20, w1
+021ee618  ldrb     w8, [x22, #0x90c]
+021ee61c  mov      w21, w0
+021ee620  tbnz     w8, #0, #0x21ee644
+021ee624  adrp     x0, #0x4b5a000
+021ee628  ldr      x0, [x0, #0xea8]
+021ee62c  bl       #0x20bca2c ;
+021ee630  adrp     x0, #0x4b5d000
+021ee634  ldr      x0, [x0, #0x98]
+021ee638  bl       #0x20bca2c ;
+021ee63c  mov      w8, #1
+021ee640  strb     w8, [x22, #0x90c]
+021ee644  tbnz     w21, #0, #0x21ee67c
+021ee648  adrp     x8, #0x4b5a000
+021ee64c  adrp     x19, #0x4b5d000
+021ee650  ldr      x8, [x8, #0xea8]
+021ee654  ldr      x0, [x8]
+021ee658  ldr      w8, [x0, #0xe4]
+021ee65c  ldr      x19, [x19, #0x98]
+021ee660  cbnz     w8, #0x21ee668
+021ee664  bl       #0x20bcba8 ;
+021ee668  ldr      x0, [x19]
+021ee66c  mov      x1, xzr
+021ee670  bl       #0x455ff50 ;
+021ee674  mov      w0, #-1
+021ee678  b        #0x21ee6a4 ;
+021ee67c  cmp      w21, #0
+021ee680  sub      w10, w20, w19
+021ee684  cinc     w8, w21, lt
+021ee688  asr      w9, w8, #1
+021ee68c  neg      w11, w8, asr #1
+021ee690  cmp      w10, w8, asr #1
+021ee694  csel     w12, w10, w9, lt
+021ee698  cmp      w10, w11
+021ee69c  csneg    w9, w12, w9, ge
+021ee6a0  add      w0, w9, w8, asr #1
+021ee6a4  ldp      x20, x19, [sp, #0x20]
+021ee6a8  ldp      x22, x21, [sp, #0x10]
+021ee6ac  ldr      x30, [sp], #0x30
+021ee6b0  ret

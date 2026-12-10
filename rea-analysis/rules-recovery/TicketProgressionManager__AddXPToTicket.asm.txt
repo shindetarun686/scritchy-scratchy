@@ -15,28 +15,28 @@ EXTENT 0x32c (next candidate pointer; not a proven complete function extent)
 02228dc8  tbnz     w8, #0, #0x2228e34
 02228dcc  adrp     x0, #0x4b5a000
 02228dd0  ldr      x0, [x0, #0xea8]
-02228dd4  bl       #0x20bca2c ; 
+02228dd4  bl       #0x20bca2c ;
 02228dd8  adrp     x0, #0x4b5d000
 02228ddc  ldr      x0, [x0, #0xdb0]
-02228de0  bl       #0x20bca2c ; 
+02228de0  bl       #0x20bca2c ;
 02228de4  adrp     x0, #0x4b5a000
 02228de8  ldr      x0, [x0, #0x308]
-02228dec  bl       #0x20bca2c ; 
+02228dec  bl       #0x20bca2c ;
 02228df0  adrp     x0, #0x4b5a000
 02228df4  ldr      x0, [x0, #0x918]
-02228df8  bl       #0x20bca2c ; 
+02228df8  bl       #0x20bca2c ;
 02228dfc  adrp     x0, #0x4b5b000
 02228e00  ldr      x0, [x0, #0xf50]
-02228e04  bl       #0x20bca2c ; 
+02228e04  bl       #0x20bca2c ;
 02228e08  adrp     x0, #0x4b5a000
 02228e0c  ldr      x0, [x0, #0xde8]
-02228e10  bl       #0x20bca2c ; 
+02228e10  bl       #0x20bca2c ;
 02228e14  adrp     x0, #0x4b5f000
 02228e18  ldr      x0, [x0, #0xd0]
-02228e1c  bl       #0x20bca2c ; 
+02228e1c  bl       #0x20bca2c ;
 02228e20  adrp     x0, #0x4b5a000
 02228e24  ldr      x0, [x0, #0xd68]
-02228e28  bl       #0x20bca2c ; 
+02228e28  bl       #0x20bca2c ;
 02228e2c  mov      w8, #1
 02228e30  strb     w8, [x19, #0xb86]
 02228e34  str      xzr, [sp, #8]
@@ -47,7 +47,7 @@ EXTENT 0x32c (next candidate pointer; not a proven complete function extent)
 02228e48  ldr      x19, [x21, #0x10]
 02228e4c  ldr      x1, [x8]
 02228e50  mov      x0, x19
-02228e54  bl       #0x3929ae8 ; 
+02228e54  bl       #0x3929ae8 ;
 02228e58  tbnz     w0, #0, #0x22290a8
 02228e5c  mov      x0, x19
 02228e60  mov      x1, xzr
@@ -61,7 +61,7 @@ EXTENT 0x32c (next candidate pointer; not a proven complete function extent)
 02228e80  ldr      x0, [x8]
 02228e84  ldr      w8, [x0, #0xe4]
 02228e88  cbnz     w8, #0x2228e90
-02228e8c  bl       #0x20bcba8 ; 
+02228e8c  bl       #0x20bcba8 ;
 02228e90  bl       #0x221d4c0 ; SaveData::get_Current
 02228e94  cbz      x0, #0x22290c0
 02228e98  mov      x1, x19
@@ -71,7 +71,7 @@ EXTENT 0x32c (next candidate pointer; not a proven complete function extent)
 02228ea8  ldr      x26, [x26, #0xde8]
 02228eac  ldr      x8, [x26]
 02228eb0  mov      x0, x8
-02228eb4  bl       #0x2bc2264 ; 
+02228eb4  bl       #0x2bc2264 ;
 02228eb8  cbz      x0, #0x22290c0
 02228ebc  and      w3, w25, #1
 02228ec0  and      w4, w22, #1
@@ -100,18 +100,18 @@ EXTENT 0x32c (next candidate pointer; not a proven complete function extent)
 02228f1c  mov      x1, x19
 02228f20  ldr      x8, [x8, #0xdb0]
 02228f24  ldr      x3, [x8]
-02228f28  bl       #0x31458f4 ; 
+02228f28  bl       #0x31458f4 ;
 02228f2c  tbnz     w0, #0, #0x2228f84
 02228f30  mov      x0, x19
 02228f34  mov      x1, xzr
-02228f38  bl       #0x21d0bd8 ; 
+02228f38  bl       #0x21d0bd8 ;
 02228f3c  tbz      w0, #0, #0x2228f84
 02228f40  adrp     x8, #0x4b5f000
 02228f44  mov      x1, x19
 02228f48  mov      x2, xzr
 02228f4c  ldr      x8, [x8, #0xd0]
 02228f50  ldr      x0, [x8]
-02228f54  bl       #0x3920d14 ; 
+02228f54  bl       #0x3920d14 ;
 02228f58  adrp     x8, #0x4b5a000
 02228f5c  mov      x23, x0
 02228f60  ldr      x8, [x8, #0xea8]
@@ -119,10 +119,10 @@ EXTENT 0x32c (next candidate pointer; not a proven complete function extent)
 02228f68  ldr      w9, [x8, #0xe4]
 02228f6c  cbnz     w9, #0x2228f78
 02228f70  mov      x0, x8
-02228f74  bl       #0x20bcba8 ; 
+02228f74  bl       #0x20bcba8 ;
 02228f78  mov      x0, x23
 02228f7c  mov      x1, xzr
-02228f80  bl       #0x455ff50 ; 
+02228f80  bl       #0x455ff50 ;
 02228f84  ldr      w8, [x20, #0x18]
 02228f88  subs     w8, w8, w22
 02228f8c  b.lt     #0x2229030
@@ -139,10 +139,10 @@ EXTENT 0x32c (next candidate pointer; not a proven complete function extent)
 02228fb8  ldr      w9, [x8, #0xe4]
 02228fbc  cbnz     w9, #0x2228fc8
 02228fc0  mov      x0, x8
-02228fc4  bl       #0x20bcba8 ; 
+02228fc4  bl       #0x20bcba8 ;
 02228fc8  mov      x0, x21
 02228fcc  mov      x1, xzr
-02228fd0  bl       #0x45a7400 ; 
+02228fd0  bl       #0x45a7400 ;
 02228fd4  tbz      w0, #0, #0x2228ff0
 02228fd8  ldr      x0, [sp, #8]
 02228fdc  cbz      x0, #0x22290c0
@@ -152,7 +152,7 @@ EXTENT 0x32c (next candidate pointer; not a proven complete function extent)
 02228fec  bl       #0x2278740 ; ShopPanel::PlayLevelUpEffect
 02228ff0  ldr      x0, [x26]
 02228ff4  ldr      w21, [x20, #0x1c]
-02228ff8  bl       #0x2bc2264 ; 
+02228ff8  bl       #0x2bc2264 ;
 02228ffc  cbz      x0, #0x22290c0
 02229000  mov      x1, x19
 02229004  mov      x2, xzr
@@ -162,7 +162,7 @@ EXTENT 0x32c (next candidate pointer; not a proven complete function extent)
 02229014  adrp     x8, #0x4b5b000
 02229018  ldr      x8, [x8, #0xf50]
 0222901c  ldr      x0, [x8]
-02229020  bl       #0x2bc2264 ; 
+02229020  bl       #0x2bc2264 ;
 02229024  cbz      x0, #0x22290c0
 02229028  mov      x1, xzr
 0222902c  bl       #0x220941c ; CosmeticManager::CheckCosmeticsUnlocked
@@ -172,10 +172,10 @@ EXTENT 0x32c (next candidate pointer; not a proven complete function extent)
 0222903c  ldr      x0, [x8]
 02229040  ldr      w8, [x0, #0xe4]
 02229044  cbnz     w8, #0x222904c
-02229048  bl       #0x20bcba8 ; 
+02229048  bl       #0x20bcba8 ;
 0222904c  mov      x0, x21
 02229050  mov      x1, xzr
-02229054  bl       #0x45a7400 ; 
+02229054  bl       #0x45a7400 ;
 02229058  tbz      w0, #0, #0x22290a8
 0222905c  ldp      w20, w23, [x20, #0x18]
 02229060  ldr      x21, [sp, #8]
@@ -201,5 +201,5 @@ EXTENT 0x32c (next candidate pointer; not a proven complete function extent)
 022290b0  ldp      x24, x23, [sp, #0x20]
 022290b4  ldp      x26, x25, [sp, #0x10]
 022290b8  ldr      x30, [sp], #0x50
-022290bc  ret      
-022290c0  bl       #0x20bccd4 ; 
+022290bc  ret
+022290c0  bl       #0x20bccd4 ;

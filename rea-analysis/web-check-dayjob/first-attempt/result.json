@@ -1,0 +1,4 @@
+{
+  "passed": false,
+  "reason": "The first brush stroke left focus; the partial screenshot showed the desk, so reload pixel comparison failed. Review also found unfaded overview panel backgrounds. Both input and fade handling were corrected before the second export."
+}

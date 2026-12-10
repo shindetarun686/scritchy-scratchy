@@ -1,0 +1,384 @@
+{"metadata_index": 56375, "token": "0x60005f3", "slot": 1522, "name": "PerkManager::GetSymbolChances", "address": "0x22126c8"}
+EXTENT 0x5f8 (next candidate pointer; not a proven complete function extent)
+022126c8  sub      sp, sp, #0xd0
+022126cc  str      d10, [sp, #0x50]
+022126d0  stp      d9, d8, [sp, #0x60]
+022126d4  stp      x29, x30, [sp, #0x70]
+022126d8  stp      x28, x27, [sp, #0x80]
+022126dc  stp      x26, x25, [sp, #0x90]
+022126e0  stp      x24, x23, [sp, #0xa0]
+022126e4  stp      x22, x21, [sp, #0xb0]
+022126e8  stp      x20, x19, [sp, #0xc0]
+022126ec  adrp     x20, #0x4e3c000
+022126f0  mov      x23, x1
+022126f4  mov      x19, x0
+022126f8  ldrb     w8, [x20, #0xa90]
+022126fc  tbnz     w8, #0, #0x22127d4
+02212700  adrp     x0, #0x4b5b000
+02212704  ldr      x0, [x0, #0x938]
+02212708  bl       #0x20bca2c ;
+0221270c  adrp     x0, #0x4b5e000
+02212710  ldr      x0, [x0, #0x910]
+02212714  bl       #0x20bca2c ;
+02212718  adrp     x0, #0x4b5d000
+0221271c  ldr      x0, [x0, #0xb38]
+02212720  bl       #0x20bca2c ;
+02212724  adrp     x0, #0x4b5d000
+02212728  ldr      x0, [x0, #0xb50]
+0221272c  bl       #0x20bca2c ;
+02212730  adrp     x0, #0x4b5d000
+02212734  ldr      x0, [x0, #0xb60]
+02212738  bl       #0x20bca2c ;
+0221273c  adrp     x0, #0x4b5d000
+02212740  ldr      x0, [x0, #0xf8]
+02212744  bl       #0x20bca2c ;
+02212748  adrp     x0, #0x4b5e000
+0221274c  ldr      x0, [x0, #0x918]
+02212750  bl       #0x20bca2c ;
+02212754  adrp     x0, #0x4b5d000
+02212758  ldr      x0, [x0, #0xb90]
+0221275c  bl       #0x20bca2c ;
+02212760  adrp     x0, #0x4b5e000
+02212764  ldr      x0, [x0, #0x920]
+02212768  bl       #0x20bca2c ;
+0221276c  adrp     x0, #0x4b5d000
+02212770  ldr      x0, [x0, #0x108]
+02212774  bl       #0x20bca2c ;
+02212778  adrp     x0, #0x4b5d000
+0221277c  ldr      x0, [x0, #0x110]
+02212780  bl       #0x20bca2c ;
+02212784  adrp     x0, #0x4b5b000
+02212788  ldr      x0, [x0, #0xef8]
+0221278c  bl       #0x20bca2c ;
+02212790  adrp     x0, #0x4b5d000
+02212794  ldr      x0, [x0, #0x120]
+02212798  bl       #0x20bca2c ;
+0221279c  adrp     x0, #0x4b5a000
+022127a0  ldr      x0, [x0, #0xd30]
+022127a4  bl       #0x20bca2c ;
+022127a8  adrp     x0, #0x4b5d000
+022127ac  ldr      x0, [x0, #0x8b0]
+022127b0  bl       #0x20bca2c ;
+022127b4  adrp     x0, #0x4b5e000
+022127b8  ldr      x0, [x0, #0x928]
+022127bc  bl       #0x20bca2c ;
+022127c0  adrp     x0, #0x4b5a000
+022127c4  ldr      x0, [x0, #0xd70]
+022127c8  bl       #0x20bca2c ;
+022127cc  mov      w8, #1
+022127d0  strb     w8, [x20, #0xa90]
+022127d4  str      xzr, [sp, #0x58]
+022127d8  stp      xzr, xzr, [sp, #0x30]
+022127dc  str      xzr, [sp, #0x40]
+022127e0  str      wzr, [sp, #0x2c]
+022127e4  str      xzr, [sp, #0x20]
+022127e8  cbz      x23, #0x2212b98
+022127ec  mov      x0, x23
+022127f0  mov      x1, xzr
+022127f4  bl       #0x2255404 ; Ticket::GetLuckIndex
+022127f8  mov      w21, w0
+022127fc  mov      x0, x23
+02212800  mov      x1, xzr
+02212804  bl       #0x2255500 ; Ticket::GetNoLuckChances
+02212808  ldr      x8, [x19, #0x30]
+0221280c  cbz      x8, #0x2212b98
+02212810  ldp      w2, w9, [x8, #0x18]
+02212814  mov      x22, x0
+02212818  add      w9, w9, #1
+0221281c  cmp      w2, #1
+02212820  stp      wzr, w9, [x8, #0x18]
+02212824  b.lt     #0x2212838
+02212828  ldr      x0, [x8, #0x10]
+0221282c  mov      w1, wzr
+02212830  mov      x3, xzr
+02212834  bl       #0x3ab7420 ;
+02212838  ldr      x8, [x23, #0x138]
+0221283c  cbz      x8, #0x2212b98
+02212840  ldr      x0, [x8, #0x50]
+02212844  str      x23, [sp]
+02212848  cbz      x0, #0x2212b98
+0221284c  adrp     x8, #0x4b5d000
+02212850  adrp     x29, #0x4b5d000
+02212854  adrp     x26, #0x4b5b000
+02212858  ldr      x8, [x8, #0xb90]
+0221285c  adrp     x28, #0x4b5d000
+02212860  adrp     x20, #0x4b5d000
+02212864  adrp     x27, #0x4b5b000
+02212868  ldr      x29, [x29, #0xb50]
+0221286c  ldr      x26, [x26, #0xef8]
+02212870  ldr      x28, [x28, #0x120]
+02212874  ldr      x20, [x20, #0xf8]
+02212878  ldr      x27, [x27, #0x938]
+0221287c  ldr      x1, [x8]
+02212880  add      x8, sp, #8
+02212884  bl       #0x3728838 ;
+02212888  ldr      x8, [sp, #0x18]
+0221288c  ldur     q0, [sp, #8]
+02212890  str      x8, [sp, #0x40]
+02212894  add      x8, sp, #0x30
+02212898  str      q0, [sp, #0x30]
+0221289c  stp      xzr, x8, [sp, #8]
+022128a0  ldr      x1, [x29]
+022128a4  add      x0, sp, #0x30
+022128a8  bl       #0x328ce50 ;
+022128ac  tbz      w0, #0, #0x2212978
+022128b0  ldr      x23, [sp, #0x40]
+022128b4  cbz      x23, #0x2212c34
+022128b8  ldr      x0, [x23, #0x30]
+022128bc  cbz      x0, #0x2212c38
+022128c0  ldr      x2, [x26]
+022128c4  mov      w1, w21
+022128c8  bl       #0x3766f14 ;
+022128cc  fmov     s8, s0
+022128d0  cbz      x22, #0x22128f4
+022128d4  ldr      x1, [x23, #0x18]
+022128d8  ldr      x3, [x27]
+022128dc  add      x2, sp, #0x2c
+022128e0  mov      x0, x22
+022128e4  bl       #0x314c82c ;
+022128e8  ldr      s0, [sp, #0x2c]
+022128ec  tst      w0, #1
+022128f0  fcsel    s8, s0, s8, ne
+022128f4  ldr      x24, [x19, #0x30]
+022128f8  ldr      x0, [x28]
+022128fc  bl       #0x20bccc4 ;
+02212900  fmov     s0, s8
+02212904  mov      x1, x23
+02212908  mov      x2, xzr
+0221290c  mov      x25, x0
+02212910  bl       #0x224c730 ; SymbolChance::.ctor
+02212914  cbz      x24, #0x2212c30
+02212918  ldr      w10, [x24, #0x1c]
+0221291c  ldr      x8, [x24, #0x10]
+02212920  ldr      x9, [x20]
+02212924  add      w10, w10, #1
+02212928  str      w10, [x24, #0x1c]
+0221292c  cbz      x8, #0x2212c30
+02212930  ldrsw    x10, [x24, #0x18]
+02212934  ldr      w11, [x8, #0x18]
+02212938  cmp      w10, w11
+0221293c  b.hs     #0x221295c
+02212940  add      x0, x8, x10, lsl #3
+02212944  add      w9, w10, #1
+02212948  str      w9, [x24, #0x18]
+0221294c  str      x25, [x0, #0x20]!
+02212950  mov      x1, x25
+02212954  bl       #0x20bc9d8 ;
+02212958  b        #0x22128a0 ;
+0221295c  ldr      x8, [x9, #0x20]
+02212960  ldr      x8, [x8, #0xc0]
+02212964  ldr      x2, [x8, #0x70]
+02212968  mov      x0, x24
+0221296c  mov      x1, x25
+02212970  bl       #0x3727e3c ;
+02212974  b        #0x22128a0 ;
+02212978  adrp     x8, #0x4b5d000
+0221297c  add      x0, sp, #0x30
+02212980  ldr      x8, [x8, #0xb38]
+02212984  ldr      x1, [x8]
+02212988  bl       #0x328ce4c ;
+0221298c  adrp     x23, #0x4b5d000
+02212990  adrp     x24, #0x4b5e000
+02212994  ldr      x23, [x23, #0x110]
+02212998  ldr      x24, [x24, #0x920]
+0221299c  ldr      x22, [sp]
+022129a0  ldr      x8, [x22, #0x138]
+022129a4  cbz      x8, #0x2212b98
+022129a8  ldr      x0, [x8, #0x10]
+022129ac  adrp     x8, #0x4b5a000
+022129b0  mov      x2, xzr
+022129b4  ldr      x8, [x8, #0xd30]
+022129b8  ldr      x1, [x8]
+022129bc  bl       #0x3929ae8 ;
+022129c0  tbz      w0, #0, #0x2212aac
+022129c4  add      x2, sp, #0x58
+022129c8  mov      x0, x19
+022129cc  mov      w1, #0x26
+022129d0  bl       #0x220cd88 ; PerkManager::TryGetActivePerk
+022129d4  tbnz     w0, #0, #0x2212a24
+022129d8  adrp     x20, #0x4b5d000
+022129dc  mov      x0, x19
+022129e0  ldr      x20, [x20, #0x8b0]
+022129e4  ldr      x1, [x20]
+022129e8  bl       #0x2212cc0 ; PerkManager::GetChance
+022129ec  adrp     x21, #0x4b5e000
+022129f0  mov      x0, x19
+022129f4  fmov     s8, s0
+022129f8  ldr      x21, [x21, #0x928]
+022129fc  ldr      x1, [x21]
+02212a00  bl       #0x2212cc0 ; PerkManager::GetChance
+02212a04  fadd     s0, s8, s0
+02212a08  ldr      x1, [x20]
+02212a0c  mov      x0, x19
+02212a10  bl       #0x2212db0 ; PerkManager::SetChance
+02212a14  movi     d0, #0000000000000000
+02212a18  ldr      x1, [x21]
+02212a1c  mov      x0, x19
+02212a20  bl       #0x2212db0 ; PerkManager::SetChance
+02212a24  adrp     x21, #0x4b5d000
+02212a28  mov      x0, x19
+02212a2c  ldr      x21, [x21, #0x8b0]
+02212a30  ldr      x1, [x21]
+02212a34  bl       #0x2212cc0 ; PerkManager::GetChance
+02212a38  adrp     x20, #0x4b5a000
+02212a3c  mov      x0, x19
+02212a40  fmov     s9, s0
+02212a44  ldr      x20, [x20, #0xd70]
+02212a48  ldr      x1, [x20]
+02212a4c  bl       #0x2212cc0 ; PerkManager::GetChance
+02212a50  mov      x0, xzr
+02212a54  fmov     s8, s0
+02212a58  bl       #0x21d082c ; ChallengeRules::get_KeepsDayJobSafe
+02212a5c  fmov     s10, s8
+02212a60  tbnz     w0, #0, #0x2212a8c
+02212a64  add      x2, sp, #0x58
+02212a68  mov      x0, x19
+02212a6c  mov      w1, #2
+02212a70  bl       #0x220cd88 ; PerkManager::TryGetActivePerk
+02212a74  movi     d10, #0000000000000000
+02212a78  tbz      w0, #0, #0x2212a8c
+02212a7c  ldr      x0, [sp, #0x58]
+02212a80  cbz      x0, #0x2212b98
+02212a84  bl       #0x2210fe4 ; PerkData::GetValue
+02212a88  fmul     s10, s8, s0
+02212a8c  fadd     s0, s9, s10
+02212a90  ldr      x1, [x21]
+02212a94  mov      x0, x19
+02212a98  bl       #0x2212db0 ; PerkManager::SetChance
+02212a9c  fsub     s0, s8, s10
+02212aa0  ldr      x1, [x20]
+02212aa4  mov      x0, x19
+02212aa8  bl       #0x2212db0 ; PerkManager::SetChance
+02212aac  add      x2, sp, #0x20
+02212ab0  mov      x0, x19
+02212ab4  mov      w1, #0x2d
+02212ab8  bl       #0x220cd88 ; PerkManager::TryGetActivePerk
+02212abc  tbz      w0, #0, #0x2212b9c
+02212ac0  ldr      x8, [x22, #0x138]
+02212ac4  cbz      x8, #0x2212b98
+02212ac8  ldr      x0, [x8, #0x10]
+02212acc  mov      x1, xzr
+02212ad0  bl       #0x224f720 ; Ticket::IsSuperJackpotTicket
+02212ad4  mov      w8, w0
+02212ad8  ldr      x0, [x19, #0x30]
+02212adc  tbz      w8, #0, #0x2212ba0
+02212ae0  cbz      x0, #0x2212b98
+02212ae4  mov      w20, wzr
+02212ae8  add      x21, x19, #0x24
+02212aec  add      x22, x19, #0x20
+02212af0  ldr      w8, [x0, #0x18]
+02212af4  cmp      w20, w8
+02212af8  b.ge     #0x2212ba4
+02212afc  ldr      x2, [x23]
+02212b00  mov      w1, w20
+02212b04  bl       #0x3727b6c ;
+02212b08  cbz      x0, #0x2212b98
+02212b0c  ldr      x8, [x0, #0x10]
+02212b10  cbz      x8, #0x2212b98
+02212b14  ldr      w8, [x8, #0x38]
+02212b18  ldr      x0, [x19, #0x30]
+02212b1c  cmn      w8, #1
+02212b20  b.eq     #0x2212b6c
+02212b24  cbz      x0, #0x2212b98
+02212b28  ldr      x2, [x23]
+02212b2c  mov      w1, w20
+02212b30  bl       #0x3727b6c ;
+02212b34  cbz      x0, #0x2212b98
+02212b38  ldr      x8, [x0, #0x10]
+02212b3c  cbz      x8, #0x2212b98
+02212b40  ldr      w8, [x8, #0x38]
+02212b44  cmp      w8, #3
+02212b48  b.ne     #0x2212b8c
+02212b4c  ldr      x0, [x19, #0x30]
+02212b50  cbz      x0, #0x2212b98
+02212b54  ldr      x2, [x23]
+02212b58  mov      w1, w20
+02212b5c  bl       #0x3727b6c ;
+02212b60  mov      x8, x21
+02212b64  cbnz     x0, #0x2212b84
+02212b68  b        #0x2212b98 ;
+02212b6c  cbz      x0, #0x2212b98
+02212b70  ldr      x2, [x23]
+02212b74  mov      w1, w20
+02212b78  bl       #0x3727b6c ;
+02212b7c  mov      x8, x22
+02212b80  cbz      x0, #0x2212b98
+02212b84  ldr      s0, [x8]
+02212b88  str      s0, [x0, #0x18]
+02212b8c  ldr      x0, [x19, #0x30]
+02212b90  add      w20, w20, #1
+02212b94  cbnz     x0, #0x2212af0
+02212b98  bl       #0x20bccd4 ;
+02212b9c  ldr      x0, [x19, #0x30]
+02212ba0  cbz      x0, #0x2212b98
+02212ba4  ldr      w20, [x0, #0x18]
+02212ba8  cmp      w20, #1
+02212bac  b.mi     #0x2212bf8
+02212bb0  ldr      x0, [x19, #0x30]
+02212bb4  cbz      x0, #0x2212b98
+02212bb8  ldr      x2, [x23]
+02212bbc  sub      w20, w20, #1
+02212bc0  mov      w1, w20
+02212bc4  bl       #0x3727b6c ;
+02212bc8  cbz      x0, #0x2212b98
+02212bcc  ldr      s0, [x0, #0x18]
+02212bd0  fcmp     s0, #0.0
+02212bd4  b.hi     #0x2212bec
+02212bd8  ldr      x0, [x19, #0x30]
+02212bdc  cbz      x0, #0x2212b98
+02212be0  ldr      x2, [x24]
+02212be4  mov      w1, w20
+02212be8  bl       #0x37294f8 ;
+02212bec  cmp      w20, #0
+02212bf0  b.gt     #0x2212bb0
+02212bf4  ldr      x0, [x19, #0x30]
+02212bf8  adrp     x8, #0x4b5e000
+02212bfc  ldr      x8, [x8, #0x910]
+02212c00  ldr      x1, [x8]
+02212c04  bl       #0x255ffa8 ;
+02212c08  ldp      x20, x19, [sp, #0xc0]
+02212c0c  ldr      d10, [sp, #0x50]
+02212c10  ldp      x22, x21, [sp, #0xb0]
+02212c14  ldp      x24, x23, [sp, #0xa0]
+02212c18  ldp      x26, x25, [sp, #0x90]
+02212c1c  ldp      x28, x27, [sp, #0x80]
+02212c20  ldp      x29, x30, [sp, #0x70]
+02212c24  ldp      d9, d8, [sp, #0x60]
+02212c28  add      sp, sp, #0xd0
+02212c2c  ret
+02212c30  bl       #0x20bccd4 ;
+02212c34  bl       #0x20bccd4 ;
+02212c38  bl       #0x20bccd4 ;
+02212c3c  b        #0x2212c54 ;
+02212c40  b        #0x2212c54 ;
+02212c44  b        #0x2212c54 ;
+02212c48  b        #0x2212c54 ;
+02212c4c  b        #0x2212c54 ;
+02212c50  b        #0x2212c54 ;
+02212c54  adrp     x23, #0x4b5d000
+02212c58  adrp     x24, #0x4b5e000
+02212c5c  mov      x21, x0
+02212c60  ldr      x23, [x23, #0x110]
+02212c64  ldr      x24, [x24, #0x920]
+02212c68  ldr      x22, [sp]
+02212c6c  cmp      w1, #1
+02212c70  b.ne     #0x2212cac
+02212c74  mov      x0, x21
+02212c78  bl       #0x48a0040 ;
+02212c7c  ldr      x21, [x0]
+02212c80  str      x21, [sp, #8]
+02212c84  bl       #0x48a0050 ;
+02212c88  adrp     x8, #0x4b5d000
+02212c8c  ldr      x0, [sp, #0x10]
+02212c90  ldr      x8, [x8, #0xb38]
+02212c94  ldr      x1, [x8]
+02212c98  bl       #0x328ce4c ;
+02212c9c  cbz      x21, #0x22129a0
+02212ca0  mov      x0, x21
+02212ca4  bl       #0x20bcccc ;
+02212ca8  mov      x21, x0
+02212cac  add      x0, sp, #8
+02212cb0  bl       #0x1dc78e4 ;
+02212cb4  mov      x0, x21
+02212cb8  bl       #0x21ab53c ;
+02212cbc  bl       #0x1dc6c00 ;

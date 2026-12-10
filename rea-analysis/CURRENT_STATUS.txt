@@ -1,4 +1,148 @@
+ANDROID AND HOSTED DOWNLOAD - 10 December 2026
+Unity built Builds/ScratchDeskDemo.apk with zero errors. Android package:
+local.reconstruction.scratchdeskdemo; app label: Scratch Desk Demo;
+minimum Android API 26; native ABI: armeabi-v7a. APK signature and zip
+alignment verified. No device was attached for a launch test. The hosted APK
+returns HTTP 200 at https://preview-dun-rho.vercel.app/downloads/ScratchDeskDemo.apk.
+This remains a partial reconstruction; exact original runtime parity is open.
+
+REA CATALOGUE AND HUD PASS - 10 December 2026
+
+The refreshed web demo is live at http://127.0.0.1:8765/. Ticket cards
+now follow the supplied APK's catalogue order and hide unrevealed names.
+The desk earnings goal updates after payout. Unity rule validation and
+WebGL export passed with zero build errors. Edge passed purchase, partial
+save/reload pixels, cleaning, one-time payout, and wallet persistence.
+See rules-recovery/catalog-hud-evidence.md, Logs/catalog-hud-web-build.log,
+and web-check-catalog-hud/verification.json. Right-side upgrades, trash
+can, exact locked art and full APK behavior parity remain open.
+
+REA DAY JOB WEB BUILD - 10 December 2026
+
+Updated web demo: http://127.0.0.1:8765/ (refresh an already-open page).
+Play -> buy Day Job -> select the small plate -> hold/drag the sponge ->
+collect the yellow amount button. Esc returns an unfinished plate to the desk.
+
+Implemented the recovered food sprite with its original trim placement,
+266x266 local accumulated cleaning, transparent-pixel support and threshold
+counting. Added plate focus/zoom, sponge cursor, description/chance/value panel,
+yellow payout and desk return. Partial opacity saves in a compressed additive
+field; legacy boolean masks and pending outcomes remain readable.
+
+Verified the exported WebGL game in Edge: partial cleaning cannot pay; the
+partially cleaned plate is pixel-identical after reload; full cleaning pays
+$2 once; collection returns to the desk; wallet/completion survive reload.
+No uncaught JS errors or failed asset requests. Unity validation and export
+passed with 0 errors, including 25 layouts/1200 generation runs, payout/save
+fixtures, local fade, stationary wiping, legacy migration and level-4 payout.
+
+Evidence: rules-recovery/dayjob-verification.json, dayjob-native-notes.md,
+dayjob-implementation.md, and web-check-dayjob/verification.json/screenshots.
+The first failed browser attempt is retained under web-check-dayjob/first-attempt/.
+
+Not full parity: exact brush/shader, fonts, timing, remaining desk UI and game
+systems still need work. Original Pixellari and C&C Red Alert atlases are
+identified; exact information-panel TMP font binding is unresolved. Next:
+resolve that binding/glyph metrics, then continue the remaining video gaps.
+See rules-recovery/dayjob-font-notes.md and video-reference-2026-12-09/COMPARISON.md.
+Android APK and public/Vercel deployment were not refreshed in this web pass.
+
+REA ORIGINAL VIDEO COMPARISON - 9 December 2026
+
+Reviewed the user-supplied 44.137-second v1.2.98 recording using 45 overview and
+45 event frames. Source video, hashes, frames and comparison images are retained
+in video-reference-2026-12-09/; see COMPARISON.md and comparison.json there.
+
+The 12 recorded gaps prioritize Day Job zoom/focus, original food coating and
+sponge, ticket info, yellow cashout/return flow, desk HUD and upgrades, catalogue
+lock presentation, separate Gadgets inventory, cosmetics, pause menu, scene
+wipes, and original UI font assignments. The exact food sprite is recovered:
+exported-assets/10963_Sprite_10963.png (prefab Coating renderer137, external5).
+
+The demonstrated level-4 payout matches recovered rules: wallet61 -> purchase60
+-> collect70; goal691 -> 701. Do not change the level-0 tutorial payout to $10.
+Later tickets/systems, exact scrub hardness, font bindings and audio alignment
+remain unresolved. No gameplay source or exported build changed in this pass.
+
+REA SLOT LAYOUT PASS - 9 December 2026
+
+Fixed the 17 slot-count differences using recovered prefab hierarchy order.
+Generation and rendering share TicketLayouts.json (27 templates, 138 slots;
+25 definitions mapped). Berry Picking now separates nine ordinary-symbol slots
+from its multiplier slot. Symbol count caps remain enforced. Circular scratch
+footprints and blocked coating are consistent across drawing and brush hits.
+Existing pending outcomes, scratch bits and payouts remain saved.
+
+Unity checks PASSED: 17 counts, 25 layouts, 1,200 generated outcomes, slot type
+restrictions, maxCount, accessible mask cells, payouts and legacy saves.
+Web export: PASSED (zero errors). Browser verification: PASSED.
+Play locally: http://127.0.0.1:8765/
+Checks: buy, partial scratch, reload, full scratch, $2 payout, wallet reload;
+no uncaught JavaScript errors or failed game asset responses.
+Verification and hashes: rules-recovery/slot-layout-verification.json.
+
+Evidence: rules-recovery/SLOT_LAYOUT_RECOVERY.md and slot-layout-count-audit.json.
+The older generator-slot-count-audit.json remains the pre-change baseline.
+Special-template mapping, exact mask extents, cashout reveal semantics and
+original BlueStacks trace comparison remain unfinished. APK/public hosting
+have not been updated by this pass.
+
+REA PAYOUT MODIFIER PASS - 9 December 2026
+
+The calculation layer now includes recovered payout perks, additive loan income
+reductions, machine tiers, challenge income/symbol rules, and Loan Shark. Exact
+shop/offer/feeding/challenge flows remain unfinished. Thirty-five perks, five
+loan rules, twenty-six machine tiers and nine challenge declarations are imported
+with hashes in Assets/Resources/OriginalRules/provenance.json.
+
+Corrections from additional native evidence: type-2 HasJackpot differs from
+Super_ ticket identity; super tickets use original-card XP; type-4 multipliers
+use max(1, value * integer groups), rather than exponentiation. Loan payouts skip
+ticket multipliers. Automatic scratch and per-slot scratch fractions persist.
+All three Unity validation suites passed, process exit 0:
+Logs/modifier-validation.log. Details, native addresses and limitations:
+rules-recovery/PAYOUT_MODIFIERS.md and modifier-native-evidence.json.
+
+WebGL export succeeded (zero errors, Unity exit 0). Browser checks passed for buy/scratch/collect and save restoration.
+See web-check-payout-modifiers/verification.json. APK and public deployment are unchanged.
+
+Remaining: exact generation/reveal/claim behavior, acquisitions and player UI for
+these systems, challenge restrictions, other gadgets, prestige/endings/cosmetics,
+effects and timing, original APK runtime comparison, and refreshed exports.
+Whole-game completion has not been established; no reliable finish date yet.
+
+SCRITCHY SCRATCHY RECONSTRUCTION -- 9 December 2026
+
+REA PREFAB + SPECIAL PAYOUT PASS
+Recovered prefab evidence now includes the original Two Win, Mini Scratch and Day Job slot layouts. SymbolSlot records confirm customScratchRatio=0.60 plus coating/highlight/scratch-material references. Evidence: rules-recovery/early-ticket-prefabs.json and rules-recovery/ticket-layout-summary.json.
+Unity now enforces those slot footprints, deterministic blocked-slot ranges from the recovered ticket tables, and native type-4 multiplier payout behavior. Negative symbol values remain signed penalties. Unity validation passed with these fixtures in Logs/special-rules-validation.log.
+The WebGL player export was not replaced during this pass because the generated Bee player cache stalled; the existing browser export remains available while the source and validation are current.
+
+ï»¿SCRITCHY SCRATCHY RECONSTRUCTION -- 9 December 2026
+
+REA PARITY MILESTONE
+The original APK was reopened through REA from a stable local copy. Its IL2CPP metadata was read successfully (metadata version 31; 50 tickets, 170 symbols, 43 upgrades and 33 goals). The native registration still has one ambiguous module record, so native runtime behavior remains evidence-scoped. The project now exposes all recoverable catalog ticket records while preserving legacy save indices. Unity validation, WebGL build, and Edge checks passed again. New evidence is under web-check-catalog-expansion/.
+
 SCRITCHY SCRATCHY RECONSTRUCTION -- 8 December 2026
+
+NEW RULES REVISION (WEB BUILD AND BROWSER CHECKS PASSED)
+Recovered original JSON:50 ticket records,170 symbols,43 upgrades,33 goals.
+Imported into Assets/Resources/OriginalRules with source/converted hashes.
+Selected native arithmetic and tutorial/perk overrides recovered separately.
+Source now uses original prices, XP growth, scratch thresholds, per-goal earnings
+and baseline Day Job outcomes/payouts. Native downloads still use the older rules.
+See rules-recovery/RULES_RECOVERY_STATUS.txt for exact scope and source evidence.
+The historical native verification below applies to the previous exports; the
+new web version replaces completion-count unlocks with earnings goals.
+Play the updated browser build at http://127.0.0.1:8765/ . Asset URLs include
+content hashes so an older browser cache does not hide the update.
+Unity validation and WebGL build PASSED, zero build errors:
+../ScritchyScratchyRebuild2/Logs/recovered-rules-web-2.log.
+Actual Edge browser checks PASSED: early collection blocked, partial scratches
+restored after reload, first tutorial payout$2, final wallet/completion restored,
+no JavaScript errors or failed asset requests. Evidence:
+web-check-recovered-rules/verification.json and screenshots01 through08.
+The earlier Windows/APK downloads are labelled as earlier builds on the page.
 
 Active Unity project: ../ScritchyScratchyRebuild2
 Editor: 6000.3.28f1. Use ReconstructionBuild entry points in Assets/Editor.
@@ -68,3 +212,14 @@ art was moved to unreferenced-unity-assets to reduce import time, not deleted.
 Web progress is stored in the browser on the current PC and does not move
 with the workspace. No need to transfer Library/Temp/obj. PlayerPrefs, servers and REA
 in-memory sessions do not transfer. See ../TRANSFER_TO_ANOTHER_PC.txt.
+
+
+## REA full prefab extraction — 9 December
+
+The candidate scan now covers all recovered ticket identifiers. REA/UnityPy parsed 269 candidate Unity data files and found 27 distinct Ticket prefabs (165 Ticket/SymbolSlot records, zero parser errors). Layout evidence is in `rules-recovery/all-ticket-prefabs.json` and the compact `rules-recovery/all-ticket-layouts.json`. Recovered cards include The Bomb, Hand of Death, Scratch My Back, Loan, Thrift Store, Trick or Treat, Super Final Chance, Two Win, Slot Machine, Challenge Complete, To the Moon, Super Jackpot Chance, Xmas Countdown, Snake Eyes, Bank Break, Final Chance, Berry Picking, Quick Cash, Booster Pack, Mini Scratch, Internal Documents, Day Job, Runestone, Final Chance_Win, Sand Dollars, Apple Tree and Lucky Cat. All recovered SymbolSlot components use `customScratchRatio=0.60`, `highlightDuration=0.60`, and the default brush/material flags.
+
+`MainMenuBootstrap` now resolves slot geometry by ticket name and uses recovered center positions for all 27 layouts. Circular masks are driven by recovered prefab flags rather than legacy definition indices. Unity's recovered-rules validation marker passed after the change (`Logs/all-layout-validation.log`). The browser export was not refreshed because the Unity Bee player compilation cache stalled; the source and validation are current, while `preview/unity` remains the previous export.
+
+## Special payout branch pass — 9 December
+
+`GameState` now exposes the native type-2 `IsSuperJackpot` condition and routes settlement through a ticket multiplier helper. The recovered fixtures cover ordinary jackpot symbols (Two Win Money Bag), type-4 multiplier symbols (Slot Machine), Final Chance_Win type-3 settlement, and Super_Two Win type-3 payout. Unity validation passed in `Logs/special-payout-validation.log`. Perk, loan, machine and challenge multipliers remain separate layers because their managers still require runtime evidence.

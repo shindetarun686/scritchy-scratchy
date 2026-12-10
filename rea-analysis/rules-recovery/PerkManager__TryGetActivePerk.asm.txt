@@ -1,0 +1,58 @@
+{"metadata_index": 56366, "token": "0x60005ea", "slot": 1513, "name": "PerkManager::TryGetActivePerk", "address": "0x220cd88"}
+EXTENT 0xe0 (next candidate pointer; not a proven complete function extent)
+0220cd88  str      x30, [sp, #-0x30]!
+0220cd8c  stp      x22, x21, [sp, #0x10]
+0220cd90  stp      x20, x19, [sp, #0x20]
+0220cd94  adrp     x22, #0x4e3c000
+0220cd98  mov      x19, x2
+0220cd9c  mov      w20, w1
+0220cda0  ldrb     w8, [x22, #0xa87]
+0220cda4  mov      x21, x0
+0220cda8  tbnz     w8, #0, #0x220cdd8
+0220cdac  adrp     x0, #0x4b5e000
+0220cdb0  ldr      x0, [x0, #0x6e8]
+0220cdb4  bl       #0x20bca2c ;
+0220cdb8  adrp     x0, #0x4b5e000
+0220cdbc  ldr      x0, [x0, #0x6f0]
+0220cdc0  bl       #0x20bca2c ;
+0220cdc4  adrp     x0, #0x4b5e000
+0220cdc8  ldr      x0, [x0, #0x6f8]
+0220cdcc  bl       #0x20bca2c ;
+0220cdd0  mov      w8, #1
+0220cdd4  strb     w8, [x22, #0xa87]
+0220cdd8  mov      x0, x19
+0220cddc  mov      x1, xzr
+0220cde0  str      xzr, [x19]
+0220cde4  bl       #0x20bc9d8 ;
+0220cde8  mov      w0, w20
+0220cdec  mov      x1, xzr
+0220cdf0  bl       #0x21d1a44 ; ChallengeRules::CanUsePerk
+0220cdf4  tbz      w0, #0, #0x220ce50
+0220cdf8  ldr      x0, [x21, #0x28]
+0220cdfc  cbz      x0, #0x220ce64
+0220ce00  adrp     x8, #0x4b5e000
+0220ce04  mov      w1, w20
+0220ce08  ldr      x8, [x8, #0x6e8]
+0220ce0c  ldr      x2, [x8]
+0220ce10  bl       #0x30d16b4 ;
+0220ce14  tbz      w0, #0, #0x220ce50
+0220ce18  ldr      x0, [x21, #0x28]
+0220ce1c  cbz      x0, #0x220ce64
+0220ce20  adrp     x8, #0x4b5e000
+0220ce24  mov      w1, w20
+0220ce28  ldr      x8, [x8, #0x6f0]
+0220ce2c  ldr      x2, [x8]
+0220ce30  bl       #0x30d1420 ;
+0220ce34  cbz      x0, #0x220ce64
+0220ce38  ldr      x1, [x0, #0x10]
+0220ce3c  mov      x0, x19
+0220ce40  str      x1, [x19]
+0220ce44  bl       #0x20bc9d8 ;
+0220ce48  mov      w0, #1
+0220ce4c  b        #0x220ce54 ;
+0220ce50  mov      w0, wzr
+0220ce54  ldp      x20, x19, [sp, #0x20]
+0220ce58  ldp      x22, x21, [sp, #0x10]
+0220ce5c  ldr      x30, [sp], #0x30
+0220ce60  ret
+0220ce64  bl       #0x20bccd4 ;

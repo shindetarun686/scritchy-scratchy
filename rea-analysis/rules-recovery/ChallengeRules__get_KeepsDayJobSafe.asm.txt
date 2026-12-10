@@ -1,0 +1,40 @@
+{"metadata_index": 55204, "token": "0x6000160", "slot": 351, "name": "ChallengeRules::get_KeepsDayJobSafe", "address": "0x21d082c"}
+EXTENT 0x98 (next candidate pointer; not a proven complete function extent)
+021d082c  stp      x30, x19, [sp, #-0x10]!
+021d0830  adrp     x19, #0x4e3c000
+021d0834  ldrb     w8, [x19, #0x7fd]
+021d0838  tbnz     w8, #0, #0x21d085c
+021d083c  adrp     x0, #0x4b5a000
+021d0840  ldr      x0, [x0, #0x918]
+021d0844  bl       #0x20bca2c ;
+021d0848  adrp     x0, #0x4b5a000
+021d084c  ldr      x0, [x0, #0xd30]
+021d0850  bl       #0x20bca2c ;
+021d0854  mov      w8, #1
+021d0858  strb     w8, [x19, #0x7fd]
+021d085c  mov      w0, #0x19
+021d0860  bl       #0x21cbc98 ; ChallengeRules::Has
+021d0864  tbz      w0, #0, #0x21d0870
+021d0868  mov      w0, #1
+021d086c  b        #0x21d08b8 ;
+021d0870  adrp     x8, #0x4b5a000
+021d0874  ldr      x8, [x8, #0x918]
+021d0878  ldr      x0, [x8]
+021d087c  ldr      w8, [x0, #0xe4]
+021d0880  cbnz     w8, #0x21d0888
+021d0884  bl       #0x20bcba8 ;
+021d0888  mov      x0, xzr
+021d088c  bl       #0x221d4c0 ; SaveData::get_Current
+021d0890  cbz      x0, #0x21d08c0
+021d0894  adrp     x8, #0x4b5a000
+021d0898  mov      x2, xzr
+021d089c  ldr      x8, [x8, #0xd30]
+021d08a0  ldr      x1, [x8]
+021d08a4  bl       #0x2228574 ; SaveData::GetTicketProgressionData
+021d08a8  cbz      x0, #0x21d08c0
+021d08ac  ldr      w8, [x0, #0x1c]
+021d08b0  cmp      w8, #1
+021d08b4  cset     w0, lt
+021d08b8  ldp      x30, x19, [sp], #0x10
+021d08bc  ret
+021d08c0  bl       #0x20bccd4 ;

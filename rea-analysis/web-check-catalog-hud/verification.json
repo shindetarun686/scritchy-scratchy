@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "browser": "158.0.4370.61",
+  "url": "http://127.0.0.1:8765/",
+  "checks": [
+    "Unity WebGL loaded",
+    "purchase stays on desk and plate selection opens focus",
+    "partial cleaning cannot settle Day Job",
+    "Esc returns unfinished plate to desk",
+    "browser reload restored identical partial coating pixels",
+    "full cleaning exposes yellow payout button",
+    "first tutorial Day Job paid $2 once and returned to desk",
+    "browser reload restored wallet and completion",
+    "no uncaught JavaScript errors or failed asset responses"
+  ]
+}

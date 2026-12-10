@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "browser": "158.0.4370.61",
+  "url": "http://127.0.0.1:8765/",
+  "checks": [
+    "Unity WebGL loaded",
+    "partial scratch could not settle Day Job",
+    "browser reload restored partially scratched pending plate",
+    "first tutorial Day Job paid $2 after full scratching",
+    "browser reload restored wallet and completion",
+    "no uncaught JavaScript errors or failed asset responses"
+  ]
+}

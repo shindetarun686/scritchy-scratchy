@@ -1,0 +1,122 @@
+{
+  "scope": "Focused font candidate inventory; original Day Job TMP assignment remains unverified",
+  "source_path": "rea-analysis\\recovered-data\\objects-deduplicated.json",
+  "source_sha256": "4029611f655c2a3e6b69c96573a71e8da571968e17527ee4fd8f21fee6e8bb73",
+  "records": [
+    {
+      "bundle": "74a5091d8707f334b9a5c31ef71a64ba",
+      "id": 3,
+      "type": "Font",
+      "name": "PerfectDOSVGA437"
+    },
+    {
+      "bundle": "globalgamemanagers.assets.split0",
+      "id": 1539,
+      "type": "MonoScript",
+      "name": "LocalizedFont",
+      "data": {
+        "m_Name": "LocalizedFont",
+        "m_ExecutionOrder": 0,
+        "m_PropertiesHash": {
+          "bytes[0]": 100,
+          "bytes[1]": 68,
+          "bytes[2]": 70,
+          "bytes[3]": 101,
+          "bytes[4]": 66,
+          "bytes[5]": 63,
+          "bytes[6]": 40,
+          "bytes[7]": 133,
+          "bytes[8]": 237,
+          "bytes[9]": 107,
+          "bytes[10]": 57,
+          "bytes[11]": 234,
+          "bytes[12]": 241,
+          "bytes[13]": 108,
+          "bytes[14]": 62,
+          "bytes[15]": 132
+        },
+        "m_ClassName": "LocalizedFont",
+        "m_Namespace": "",
+        "m_AssemblyName": "Assembly-CSharp"
+      }
+    },
+    {
+      "bundle": "globalgamemanagers.assets.split0",
+      "id": 1792,
+      "type": "MonoScript",
+      "name": "TMP_FontAsset",
+      "data": {
+        "m_Name": "TMP_FontAsset",
+        "m_ExecutionOrder": 0,
+        "m_PropertiesHash": {
+          "bytes[0]": 230,
+          "bytes[1]": 178,
+          "bytes[2]": 88,
+          "bytes[3]": 72,
+          "bytes[4]": 156,
+          "bytes[5]": 136,
+          "bytes[6]": 55,
+          "bytes[7]": 108,
+          "bytes[8]": 88,
+          "bytes[9]": 105,
+          "bytes[10]": 148,
+          "bytes[11]": 107,
+          "bytes[12]": 39,
+          "bytes[13]": 53,
+          "bytes[14]": 231,
+          "bytes[15]": 229
+        },
+        "m_ClassName": "TMP_FontAsset",
+        "m_Namespace": "TMPro",
+        "m_AssemblyName": "Unity.TextMeshPro"
+      }
+    },
+    {
+      "bundle": "sharedassets0.assets.split0",
+      "id": 28,
+      "type": "Texture2D",
+      "name": "Pixellari SDF Atlas"
+    },
+    {
+      "bundle": "sharedassets0.assets.split0",
+      "id": 29,
+      "type": "Texture2D",
+      "name": "C&C Red Alert [INET] SDF Atlas"
+    }
+  ],
+  "recovered_font_files": [
+    {
+      "path": "rea-analysis\\recovered-data\\3.ttf",
+      "bytes": 81192,
+      "sha256": "ab5f7798ce9d05aa09380fce2142b11690ba3216a73208954f87c6c63a035102",
+      "PIL_name": [
+        "Perfect DOS VGA 437",
+        "Regular"
+      ]
+    },
+    {
+      "path": "rea-analysis\\recovered-data\\81.ttf",
+      "bytes": 350200,
+      "sha256": "e5b0af421ea2bfbc1ac8d251d647268087ae82786234c57f757d1f0b90fa8b49",
+      "PIL_name": [
+        "Liberation Sans",
+        "Regular"
+      ]
+    },
+    {
+      "path": "rea-analysis\\recovered-data\\LiberationSans.ttf",
+      "bytes": 350200,
+      "sha256": "e5b0af421ea2bfbc1ac8d251d647268087ae82786234c57f757d1f0b90fa8b49",
+      "PIL_name": [
+        "Liberation Sans",
+        "Regular"
+      ]
+    }
+  ],
+  "unknowns": [
+    "Text component m_fontAsset PPtr was not decoded by available fallback prefab type trees",
+    "Exact font used by original English info panel remains unknown",
+    "Atlas candidates are not proven assignments",
+    "Source TTF presence elsewhere in APK is unassessed"
+  ]
+}

@@ -1,0 +1,178 @@
+{"metadata_index": 56786, "token": "0x600078e", "slot": 1933, "name": "ProgressionManager::CheckGenerateCustomTicket", "address": "0x22282b4"}
+EXTENT 0x2c0 (next candidate pointer; not a proven complete function extent)
+022282b4  str      x30, [sp, #-0x40]!
+022282b8  stp      x24, x23, [sp, #0x10]
+022282bc  stp      x22, x21, [sp, #0x20]
+022282c0  stp      x20, x19, [sp, #0x30]
+022282c4  adrp     x22, #0x4e3c000
+022282c8  adrp     x21, #0x4b5c000
+022282cc  mov      x19, x2
+022282d0  ldrb     w8, [x22, #0xb7d]
+022282d4  ldr      x21, [x21, #0x150]
+022282d8  mov      x20, x1
+022282dc  tbnz     w8, #0, #0x2228360
+022282e0  adrp     x0, #0x4b5d000
+022282e4  ldr      x0, [x0, #0xae8]
+022282e8  bl       #0x20bca2c ;
+022282ec  adrp     x0, #0x4b5c000
+022282f0  ldr      x0, [x0, #0xe8]
+022282f4  bl       #0x20bca2c ;
+022282f8  adrp     x0, #0x4b5d000
+022282fc  ldr      x0, [x0, #0xaf0]
+02228300  bl       #0x20bca2c ;
+02228304  adrp     x0, #0x4b5d000
+02228308  ldr      x0, [x0, #0xaf8]
+0222830c  bl       #0x20bca2c ;
+02228310  adrp     x0, #0x4b5c000
+02228314  ldr      x0, [x0, #0xf8]
+02228318  bl       #0x20bca2c ;
+0222831c  adrp     x0, #0x4b5a000
+02228320  ldr      x0, [x0, #0x918]
+02228324  bl       #0x20bca2c ;
+02228328  adrp     x0, #0x4b5c000
+0222832c  ldr      x0, [x0, #0x150]
+02228330  bl       #0x20bca2c ;
+02228334  adrp     x0, #0x4b5f000
+02228338  ldr      x0, [x0, #0x98]
+0222833c  bl       #0x20bca2c ;
+02228340  adrp     x0, #0x4b5f000
+02228344  ldr      x0, [x0, #0x20]
+02228348  bl       #0x20bca2c ;
+0222834c  adrp     x0, #0x4b5a000
+02228350  ldr      x0, [x0, #0xd30]
+02228354  bl       #0x20bca2c ;
+02228358  mov      w8, #1
+0222835c  strb     w8, [x22, #0xb7d]
+02228360  mov      x0, x19
+02228364  mov      x1, xzr
+02228368  str      xzr, [x19]
+0222836c  bl       #0x20bc9d8 ;
+02228370  ldr      x0, [x21]
+02228374  bl       #0x2bc2264 ;
+02228378  cbz      x0, #0x2228570
+0222837c  ldr      x0, [x0, #0x110]
+02228380  cbz      x0, #0x2228570
+02228384  mov      x1, x20
+02228388  mov      x2, x19
+0222838c  mov      x3, xzr
+02228390  bl       #0x21d8b58 ; BeachEnding::TryGetTicketSymbols
+02228394  tbnz     w0, #0, #0x22283ac
+02228398  mov      x0, x20
+0222839c  mov      x1, x19
+022283a0  mov      x2, xzr
+022283a4  bl       #0x21df1c8 ; SuperFinalChance::TryGetSettledSymbols
+022283a8  tbz      w0, #0, #0x22283b4
+022283ac  mov      w0, #1
+022283b0  b        #0x2228418 ;
+022283b4  cbz      x20, #0x2228570
+022283b8  ldr      x8, [x20, #0x138]
+022283bc  cbz      x8, #0x2228570
+022283c0  adrp     x21, #0x4b5a000
+022283c4  mov      x2, xzr
+022283c8  ldr      x21, [x21, #0xd30]
+022283cc  ldr      x0, [x8, #0x10]
+022283d0  ldr      x1, [x21]
+022283d4  bl       #0x3929ae8 ;
+022283d8  tbz      w0, #0, #0x2228414
+022283dc  adrp     x8, #0x4b5a000
+022283e0  ldr      x8, [x8, #0x918]
+022283e4  ldr      x0, [x8]
+022283e8  ldr      w8, [x0, #0xe4]
+022283ec  cbnz     w8, #0x22283f4
+022283f0  bl       #0x20bcba8 ;
+022283f4  bl       #0x221d4c0 ; SaveData::get_Current
+022283f8  cbz      x0, #0x2228570
+022283fc  ldr      x1, [x21]
+02228400  bl       #0x2228574 ; SaveData::GetTicketProgressionData
+02228404  cbz      x0, #0x2228570
+02228408  ldr      w8, [x0, #0x1c]
+0222840c  cmp      w8, #0
+02228410  b.le     #0x222842c
+02228414  mov      w0, wzr
+02228418  ldp      x20, x19, [sp, #0x30]
+0222841c  ldp      x22, x21, [sp, #0x20]
+02228420  ldp      x24, x23, [sp, #0x10]
+02228424  ldr      x30, [sp], #0x40
+02228428  ret
+0222842c  adrp     x8, #0x4b5d000
+02228430  ldr      x8, [x8, #0xaf8]
+02228434  ldr      x0, [x8]
+02228438  bl       #0x20bccc4 ;
+0222843c  adrp     x8, #0x4b5d000
+02228440  mov      x21, x0
+02228444  ldr      x8, [x8, #0xaf0]
+02228448  ldr      x1, [x8]
+0222844c  bl       #0x37275d4 ;
+02228450  ldr      x8, [x20, #0x138]
+02228454  cbz      x8, #0x2228570
+02228458  adrp     x24, #0x4b5f000
+0222845c  ldr      x24, [x24, #0x20]
+02228460  ldr      x20, [x8, #0x50]
+02228464  ldr      x0, [x24]
+02228468  ldr      w9, [x0, #0xe4]
+0222846c  cbnz     w9, #0x2228478
+02228470  bl       #0x20bcba8 ;
+02228474  ldr      x0, [x24]
+02228478  ldr      x8, [x0, #0xb8]
+0222847c  ldr      x22, [x8, #0x10]
+02228480  cbnz     x22, #0x22284dc
+02228484  ldr      w9, [x0, #0xe4]
+02228488  cbnz     w9, #0x2228498
+0222848c  bl       #0x20bcba8 ;
+02228490  ldr      x8, [x24]
+02228494  ldr      x8, [x8, #0xb8]
+02228498  adrp     x9, #0x4b5c000
+0222849c  ldr      x9, [x9, #0xf8]
+022284a0  ldr      x23, [x8]
+022284a4  ldr      x0, [x9]
+022284a8  bl       #0x20bccc4 ;
+022284ac  adrp     x8, #0x4b5f000
+022284b0  mov      x1, x23
+022284b4  mov      x3, xzr
+022284b8  ldr      x8, [x8, #0x98]
+022284bc  mov      x22, x0
+022284c0  ldr      x2, [x8]
+022284c4  bl       #0x29db36c ;
+022284c8  ldr      x8, [x24]
+022284cc  mov      x1, x22
+022284d0  ldr      x0, [x8, #0xb8]
+022284d4  str      x22, [x0, #0x10]!
+022284d8  bl       #0x20bc9d8 ;
+022284dc  cbz      x20, #0x2228570
+022284e0  adrp     x8, #0x4b5c000
+022284e4  mov      x0, x20
+022284e8  mov      x1, x22
+022284ec  ldr      x8, [x8, #0xe8]
+022284f0  ldr      x2, [x8]
+022284f4  bl       #0x3728498 ;
+022284f8  cbz      x21, #0x2228570
+022284fc  adrp     x9, #0x4b5d000
+02228500  ldr      x9, [x9, #0xae8]
+02228504  ldr      w10, [x21, #0x1c]
+02228508  ldr      x8, [x21, #0x10]
+0222850c  ldr      x9, [x9]
+02228510  add      w10, w10, #1
+02228514  str      w10, [x21, #0x1c]
+02228518  cbz      x8, #0x2228570
+0222851c  ldrsw    x10, [x21, #0x18]
+02228520  ldr      w11, [x8, #0x18]
+02228524  mov      x1, x0
+02228528  cmp      w10, w11
+0222852c  b.hs     #0x2228548
+02228530  add      x0, x8, x10, lsl #3
+02228534  add      w9, w10, #1
+02228538  str      w9, [x21, #0x18]
+0222853c  str      x1, [x0, #0x20]!
+02228540  bl       #0x20bc9d8 ;
+02228544  b        #0x222855c ;
+02228548  ldr      x8, [x9, #0x20]
+0222854c  mov      x0, x21
+02228550  ldr      x8, [x8, #0xc0]
+02228554  ldr      x2, [x8, #0x70]
+02228558  bl       #0x3727e3c ;
+0222855c  mov      x0, x19
+02228560  mov      x1, x21
+02228564  str      x21, [x19]
+02228568  bl       #0x20bc9d8 ;
+0222856c  b        #0x22283ac ;
+02228570  bl       #0x20bccd4 ;

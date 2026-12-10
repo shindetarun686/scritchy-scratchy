@@ -1,0 +1,185 @@
+[
+  {
+    "file": "563435ad9ec462146a73a65aa75662fb",
+    "ticket_path_id": 432,
+    "ticket_is_circular": 0,
+    "slots": [
+      {
+        "name": "Symbol Slot",
+        "game_object_path_id": 77,
+        "local_position": {
+          "x": -0.2849999964237213,
+          "y": -0.2966575026512146,
+          "z": 0.0
+        },
+        "anchored_position": {
+          "x": null,
+          "y": null
+        },
+        "size_delta": {
+          "x": null,
+          "y": null
+        },
+        "parent_path_id": 145
+      },
+      {
+        "name": "Symbol Slot (1)",
+        "game_object_path_id": 36,
+        "local_position": {
+          "x": -0.004999995231628418,
+          "y": -0.2966575026512146,
+          "z": 0.0
+        },
+        "anchored_position": {
+          "x": null,
+          "y": null
+        },
+        "size_delta": {
+          "x": null,
+          "y": null
+        },
+        "parent_path_id": 145
+      },
+      {
+        "name": "Symbol Slot (2)",
+        "game_object_path_id": 73,
+        "local_position": {
+          "x": 0.2750000059604645,
+          "y": -0.2966575026512146,
+          "z": 0.0
+        },
+        "anchored_position": {
+          "x": null,
+          "y": null
+        },
+        "size_delta": {
+          "x": null,
+          "y": null
+        },
+        "parent_path_id": 145
+      }
+    ]
+  },
+  {
+    "file": "988ed42ee38369b4fb891a408d16f5ab",
+    "ticket_path_id": 454,
+    "ticket_is_circular": 1,
+    "slots": [
+      {
+        "name": "Symbol Slot (2)",
+        "game_object_path_id": 74,
+        "local_position": {
+          "x": -0.5049999952316284,
+          "y": -0.375,
+          "z": 0.0
+        },
+        "anchored_position": {
+          "x": null,
+          "y": null
+        },
+        "size_delta": {
+          "x": null,
+          "y": null
+        },
+        "parent_path_id": 159
+      },
+      {
+        "name": "Symbol Slot (4)",
+        "game_object_path_id": 77,
+        "local_position": {
+          "x": -0.08499997854232788,
+          "y": -0.375,
+          "z": 0.0
+        },
+        "anchored_position": {
+          "x": null,
+          "y": null
+        },
+        "size_delta": {
+          "x": null,
+          "y": null
+        },
+        "parent_path_id": 159
+      },
+      {
+        "name": "Symbol Slot (1)",
+        "game_object_path_id": 126,
+        "local_position": {
+          "x": 0.125,
+          "y": -0.044999994337558746,
+          "z": 0.0
+        },
+        "anchored_position": {
+          "x": null,
+          "y": null
+        },
+        "size_delta": {
+          "x": null,
+          "y": null
+        },
+        "parent_path_id": 159
+      },
+      {
+        "name": "Symbol Slot (3)",
+        "game_object_path_id": 123,
+        "local_position": {
+          "x": -0.29499998688697815,
+          "y": -0.04499998688697815,
+          "z": 0.0
+        },
+        "anchored_position": {
+          "x": null,
+          "y": null
+        },
+        "size_delta": {
+          "x": null,
+          "y": null
+        },
+        "parent_path_id": 159
+      },
+      {
+        "name": "Symbol Slot",
+        "game_object_path_id": 81,
+        "local_position": {
+          "x": -0.7149999737739563,
+          "y": -0.03500001132488251,
+          "z": 0.0
+        },
+        "anchored_position": {
+          "x": null,
+          "y": null
+        },
+        "size_delta": {
+          "x": null,
+          "y": null
+        },
+        "parent_path_id": 159
+      }
+    ]
+  },
+  {
+    "file": "a29660f4cac078844b120a5c458b3991",
+    "ticket_path_id": 408,
+    "ticket_is_circular": 1,
+    "slots": [
+      {
+        "name": "Symbol Slot",
+        "game_object_path_id": 73,
+        "local_position": {
+          "x": -0.009999999776482582,
+          "y": 0.044999998062849045,
+          "z": 0.0
+        },
+        "anchored_position": {
+          "x": null,
+          "y": null
+        },
+        "size_delta": {
+          "x": null,
+          "y": null
+        },
+        "parent_path_id": 129
+      }
+    ]
+  }
+]

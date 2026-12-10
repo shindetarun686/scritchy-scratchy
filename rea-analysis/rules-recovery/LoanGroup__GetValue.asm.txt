@@ -1,0 +1,65 @@
+{"metadata_index": 55988, "token": "0x6000470", "slot": 1135, "name": "LoanGroup::GetValue", "address": "0x21feff0"}
+EXTENT 0xfc (next candidate pointer; not a proven complete function extent)
+021feff0  sub      sp, sp, #0x30
+021feff4  stp      x30, x21, [sp, #0x10]
+021feff8  stp      x20, x19, [sp, #0x20]
+021feffc  ldr      x19, [x0, #0x50]
+021ff000  cbz      x19, #0x21ff060
+021ff004  ldr      w8, [x19, #0x20]
+021ff008  cmp      w8, #3
+021ff00c  b.eq     #0x21ff040
+021ff010  cmp      w8, #2
+021ff014  b.eq     #0x21ff030
+021ff018  cmp      w8, #1
+021ff01c  b.ne     #0x21ff064
+021ff020  ldr      x8, [x0, #0x48]
+021ff024  cbz      x8, #0x21ff060
+021ff028  add      x8, x8, #0x20
+021ff02c  b        #0x21ff04c ;
+021ff030  ldr      x8, [x0, #0x48]
+021ff034  cbz      x8, #0x21ff060
+021ff038  add      x8, x8, #0x24
+021ff03c  b        #0x21ff04c ;
+021ff040  ldr      x8, [x0, #0x48]
+021ff044  cbz      x8, #0x21ff060
+021ff048  add      x8, x8, #0x28
+021ff04c  ldp      x20, x19, [sp, #0x20]
+021ff050  ldr      s0, [x8]
+021ff054  ldp      x30, x21, [sp, #0x10]
+021ff058  add      sp, sp, #0x30
+021ff05c  ret
+021ff060  bl       #0x20bccd4 ;
+021ff064  mov      x0, x19
+021ff068  bl       #0x1dc75bc ;
+021ff06c  adrp     x8, #0x4b5a000
+021ff070  add      x1, sp, #0xc
+021ff074  ldr      x8, [x8, #0x900]
+021ff078  ldr      w9, [x19, #0x20]
+021ff07c  ldr      x0, [x8, #0x48]
+021ff080  str      w9, [sp, #0xc]
+021ff084  bl       #0x20bcbb0 ;
+021ff088  mov      x19, x0
+021ff08c  adrp     x0, #0x4b5d000
+021ff090  ldr      x0, [x0, #0xea8]
+021ff094  bl       #0x20bca40 ;
+021ff098  bl       #0x20bccc4 ;
+021ff09c  mov      x20, x0
+021ff0a0  adrp     x0, #0x4b5d000
+021ff0a4  ldr      x0, [x0, #0xeb0]
+021ff0a8  bl       #0x20bca40 ;
+021ff0ac  mov      x21, x0
+021ff0b0  adrp     x0, #0x4b5d000
+021ff0b4  ldr      x0, [x0, #0xeb8]
+021ff0b8  bl       #0x20bca40 ;
+021ff0bc  mov      x3, x0
+021ff0c0  mov      x0, x20
+021ff0c4  mov      x1, x21
+021ff0c8  mov      x2, x19
+021ff0cc  mov      x4, xzr
+021ff0d0  bl       #0x3a12970 ;
+021ff0d4  adrp     x0, #0x4b5d000
+021ff0d8  ldr      x0, [x0, #0xec0]
+021ff0dc  bl       #0x20bca40 ;
+021ff0e0  mov      x1, x0
+021ff0e4  mov      x0, x20
+021ff0e8  bl       #0x20bcb98 ;

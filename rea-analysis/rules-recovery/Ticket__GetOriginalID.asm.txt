@@ -1,0 +1,29 @@
+{"metadata_index": 57531, "token": "0x6000a77", "slot": 2678, "name": "Ticket::GetOriginalID", "address": "0x2250cf0"}
+EXTENT 0x6c (next candidate pointer; not a proven complete function extent)
+02250cf0  str      x30, [sp, #-0x20]!
+02250cf4  stp      x20, x19, [sp, #0x10]
+02250cf8  adrp     x20, #0x4e3c000
+02250cfc  mov      x19, x0
+02250d00  ldrb     w8, [x20, #0xd0a]
+02250d04  tbnz     w8, #0, #0x2250d28
+02250d08  adrp     x0, #0x4b60000
+02250d0c  ldr      x0, [x0, #0x2a0]
+02250d10  bl       #0x20bca2c ;
+02250d14  adrp     x0, #0x4b5a000
+02250d18  ldr      x0, [x0, #0x768]
+02250d1c  bl       #0x20bca2c ;
+02250d20  mov      w8, #1
+02250d24  strb     w8, [x20, #0xd0a]
+02250d28  cbz      x19, #0x2250d58
+02250d2c  adrp     x8, #0x4b60000
+02250d30  adrp     x9, #0x4b5a000
+02250d34  mov      x0, x19
+02250d38  ldr      x8, [x8, #0x2a0]
+02250d3c  ldr      x9, [x9, #0x768]
+02250d40  mov      x3, xzr
+02250d44  ldp      x20, x19, [sp, #0x10]
+02250d48  ldr      x1, [x8]
+02250d4c  ldr      x2, [x9]
+02250d50  ldr      x30, [sp], #0x20
+02250d54  b        #0x392d568 ;
+02250d58  bl       #0x20bccd4 ;

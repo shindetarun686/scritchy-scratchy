@@ -7,7 +7,8 @@ source=root/'rea-analysis/rules-recovery'
 dest=root/'ScritchyScratchyRebuild2/Assets/Resources/OriginalRules'
 dest.mkdir(parents=True,exist_ok=True)
 files={name:next((source/'text-assets').glob('*__'+name+'.json')) for name in
-       ('TicketData','SymbolData','UpgradeData','ProgressionGoalData','NoLuckSymbolChanceData')}
+       ('TicketData','SymbolData','UpgradeData','ProgressionGoalData','NoLuckSymbolChanceData',
+        'PerkData','LoanData','MachineTiersData','ChallengeData')}
 manifest={'apk_sha256':json.loads((source/'source-snapshot.json').read_text())['apk_sha256'],
           'scope':'Serialized data from supplied APK; importing data does not establish native formula parity.',
           'files':[]}

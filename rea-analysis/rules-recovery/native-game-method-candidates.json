@@ -21,6 +21,4801 @@
   },
   "methods": [
     {
+      "metadata_index": 54853,
+      "token": "0x6000001",
+      "slot": 0,
+      "name": "EmbeddedAttribute::.ctor",
+      "address": "0x21ba3b4"
+    },
+    {
+      "metadata_index": 54854,
+      "token": "0x6000002",
+      "slot": 1,
+      "name": "NullableAttribute::.ctor",
+      "address": "0x21ba3bc"
+    },
+    {
+      "metadata_index": 54855,
+      "token": "0x6000003",
+      "slot": 2,
+      "name": "NullableAttribute::.ctor",
+      "address": "0x21ba444"
+    },
+    {
+      "metadata_index": 54856,
+      "token": "0x6000004",
+      "slot": 3,
+      "name": "NullableContextAttribute::.ctor",
+      "address": "0x21ba474"
+    },
+    {
+      "metadata_index": 54857,
+      "token": "0x6000005",
+      "slot": 4,
+      "name": "AchievementData::.ctor",
+      "address": "0x21ba49c"
+    },
+    {
+      "metadata_index": 54858,
+      "token": "0x6000006",
+      "slot": 5,
+      "name": "AchievementManager::AchievementGotten",
+      "address": "0x21ba53c"
+    },
+    {
+      "metadata_index": 54859,
+      "token": "0x6000007",
+      "slot": 6,
+      "name": "AchievementManager::Start",
+      "address": "0x21ba5ec"
+    },
+    {
+      "metadata_index": 54860,
+      "token": "0x6000008",
+      "slot": 7,
+      "name": "AchievementManager::Update",
+      "address": "0x21bb6a4"
+    },
+    {
+      "metadata_index": 54861,
+      "token": "0x6000009",
+      "slot": 8,
+      "name": "AchievementManager::TriggerAchievement",
+      "address": "0x21bbb28"
+    },
+    {
+      "metadata_index": 54862,
+      "token": "0x600000a",
+      "slot": 9,
+      "name": "AchievementManager::CheckIfAllAchievementsGotten",
+      "address": "0x21bbd18"
+    },
+    {
+      "metadata_index": 54863,
+      "token": "0x600000b",
+      "slot": 10,
+      "name": "AchievementManager::ShowAchievementPopup",
+      "address": "0x21bb8f0"
+    },
+    {
+      "metadata_index": 54864,
+      "token": "0x600000c",
+      "slot": 11,
+      "name": "AchievementManager::GetAchievementStates",
+      "address": "0x21bbee8"
+    },
+    {
+      "metadata_index": 54865,
+      "token": "0x600000d",
+      "slot": 12,
+      "name": "AchievementManager::FinishedShowingPopup",
+      "address": "0x21bc200"
+    },
+    {
+      "metadata_index": 54866,
+      "token": "0x600000e",
+      "slot": 13,
+      "name": "AchievementManager::OnJackpot",
+      "address": "0x21bc208"
+    },
+    {
+      "metadata_index": 54867,
+      "token": "0x600000f",
+      "slot": 14,
+      "name": "AchievementManager::CheckWinningStreak",
+      "address": "0x21bc2bc"
+    },
+    {
+      "metadata_index": 54868,
+      "token": "0x6000010",
+      "slot": 15,
+      "name": "AchievementManager::OnTicketCashedOut",
+      "address": "0x21bc508"
+    },
+    {
+      "metadata_index": 54869,
+      "token": "0x6000011",
+      "slot": 16,
+      "name": "AchievementManager::OnSymbolSlotRevealed",
+      "address": "0x21bc790"
+    },
+    {
+      "metadata_index": 54870,
+      "token": "0x6000012",
+      "slot": 17,
+      "name": "AchievementManager::OnTicketTrashed",
+      "address": "0x21bc87c"
+    },
+    {
+      "metadata_index": 54871,
+      "token": "0x6000013",
+      "slot": 18,
+      "name": "AchievementManager::OnTableItemTrashed",
+      "address": "0x21bc930"
+    },
+    {
+      "metadata_index": 54872,
+      "token": "0x6000014",
+      "slot": 19,
+      "name": "AchievementManager::OnDeathByFinalChance",
+      "address": "0x21bca18"
+    },
+    {
+      "metadata_index": 54873,
+      "token": "0x6000015",
+      "slot": 20,
+      "name": "AchievementManager::OnChallengeCompleted",
+      "address": "0x21bcb24"
+    },
+    {
+      "metadata_index": 54874,
+      "token": "0x6000016",
+      "slot": 21,
+      "name": "AchievementManager::OnTableItemSpawned",
+      "address": "0x21bcc38"
+    },
+    {
+      "metadata_index": 54875,
+      "token": "0x6000017",
+      "slot": 22,
+      "name": "AchievementManager::OnFinalChanceScratched",
+      "address": "0x21bd20c"
+    },
+    {
+      "metadata_index": 54876,
+      "token": "0x6000018",
+      "slot": 23,
+      "name": "AchievementManager::OnGameSceneLoaded",
+      "address": "0x21bd374"
+    },
+    {
+      "metadata_index": 54877,
+      "token": "0x6000019",
+      "slot": 24,
+      "name": "AchievementManager::OnPrestigeUpgradeBought",
+      "address": "0x21bd4cc"
+    },
+    {
+      "metadata_index": 54878,
+      "token": "0x600001a",
+      "slot": 25,
+      "name": "AchievementManager::CheckSkillTreeMaxed",
+      "address": "0x21bd4d0"
+    },
+    {
+      "metadata_index": 54879,
+      "token": "0x600001b",
+      "slot": 26,
+      "name": "AchievementManager::LoadPlatformAchievements",
+      "address": "0x21bd6b4"
+    },
+    {
+      "metadata_index": 54880,
+      "token": "0x600001c",
+      "slot": 27,
+      "name": "AchievementManager::SyncAchievements",
+      "address": "0x21bd7e0"
+    },
+    {
+      "metadata_index": 54881,
+      "token": "0x600001d",
+      "slot": 28,
+      "name": "AchievementManager::ResetAllAchievements",
+      "address": "0x21bd888"
+    },
+    {
+      "metadata_index": 54882,
+      "token": "0x600001e",
+      "slot": 29,
+      "name": "AchievementManager::.ctor",
+      "address": "0x21bd92c"
+    },
+    {
+      "metadata_index": 54883,
+      "token": "0x600001f",
+      "slot": 30,
+      "name": "<>c::.cctor",
+      "address": "0x21bd9d0"
+    },
+    {
+      "metadata_index": 54884,
+      "token": "0x6000020",
+      "slot": 31,
+      "name": "<>c::.ctor",
+      "address": "0x21bda38"
+    },
+    {
+      "metadata_index": 54885,
+      "token": "0x6000021",
+      "slot": 32,
+      "name": "<>c::<CheckIfAllAchievementsGotten>b__13_0",
+      "address": "0x21bda40"
+    },
+    {
+      "metadata_index": 54886,
+      "token": "0x6000022",
+      "slot": 33,
+      "name": "<>c::<CheckWinningStreak>b__18_0",
+      "address": "0x21bdac4"
+    },
+    {
+      "metadata_index": 54887,
+      "token": "0x6000023",
+      "slot": 34,
+      "name": "<>c::<CheckWinningStreak>b__18_1",
+      "address": "0x21bdb04"
+    },
+    {
+      "metadata_index": 54888,
+      "token": "0x6000024",
+      "slot": 35,
+      "name": "<>c::<OnTableItemSpawned>b__25_0",
+      "address": "0x21bdb94"
+    },
+    {
+      "metadata_index": 54889,
+      "token": "0x6000025",
+      "slot": 36,
+      "name": "<>c::<OnFinalChanceScratched>b__26_0",
+      "address": "0x21bdbd4"
+    },
+    {
+      "metadata_index": 54890,
+      "token": "0x6000026",
+      "slot": 37,
+      "name": "<>c__DisplayClass24_0::.ctor",
+      "address": "0x21bcc30"
+    },
+    {
+      "metadata_index": 54891,
+      "token": "0x6000027",
+      "slot": 38,
+      "name": "<>c__DisplayClass24_0::<OnChallengeCompleted>b__0",
+      "address": "0x21bdc34"
+    },
+    {
+      "metadata_index": 54892,
+      "token": "0x6000028",
+      "slot": 39,
+      "name": "<>c__DisplayClass25_0::.ctor",
+      "address": "0x21bd204"
+    },
+    {
+      "metadata_index": 54893,
+      "token": "0x6000029",
+      "slot": 40,
+      "name": "<>c__DisplayClass25_0::<OnTableItemSpawned>b__1",
+      "address": "0x21bdfe4"
+    },
+    {
+      "metadata_index": 54894,
+      "token": "0x600002a",
+      "slot": 41,
+      "name": "<SyncAchievements>d__31::MoveNext",
+      "address": "0x21be014"
+    },
+    {
+      "metadata_index": 54895,
+      "token": "0x600002b",
+      "slot": 42,
+      "name": "<SyncAchievements>d__31::SetStateMachine",
+      "address": "0x21be360"
+    },
+    {
+      "metadata_index": 54896,
+      "token": "0x600002c",
+      "slot": 43,
+      "name": "AndroidAchievementManager::GameIdFor",
+      "address": "0x21be36c"
+    },
+    {
+      "metadata_index": 54897,
+      "token": "0x600002d",
+      "slot": 44,
+      "name": "AndroidAchievementManager::SyncAchievements",
+      "address": "0x21be564"
+    },
+    {
+      "metadata_index": 54898,
+      "token": "0x600002e",
+      "slot": 45,
+      "name": "AndroidAchievementManager::LoadUnlockedAchievements",
+      "address": "0x21be628"
+    },
+    {
+      "metadata_index": 54899,
+      "token": "0x600002f",
+      "slot": 46,
+      "name": "AndroidAchievementManager::ResetAllAchievements",
+      "address": "0x21be7d8"
+    },
+    {
+      "metadata_index": 54900,
+      "token": "0x6000030",
+      "slot": 47,
+      "name": "AndroidAchievementManager::UnlockAchievement",
+      "address": "0x21be7dc"
+    },
+    {
+      "metadata_index": 54901,
+      "token": "0x6000031",
+      "slot": 48,
+      "name": "AndroidAchievementManager::.ctor",
+      "address": "0x21baccc"
+    },
+    {
+      "metadata_index": 54902,
+      "token": "0x6000032",
+      "slot": 49,
+      "name": "AndroidAchievementManager::<SyncAchievements>b__2_0",
+      "address": "0x21be9b4"
+    },
+    {
+      "metadata_index": 54903,
+      "token": "0x6000033",
+      "slot": 50,
+      "name": "<>c__DisplayClass2_0::.ctor",
+      "address": "0x21bf124"
+    },
+    {
+      "metadata_index": 54904,
+      "token": "0x6000034",
+      "slot": 51,
+      "name": "<>c__DisplayClass2_0::<SyncAchievements>b__2",
+      "address": "0x21bf134"
+    },
+    {
+      "metadata_index": 54905,
+      "token": "0x6000035",
+      "slot": 52,
+      "name": "<>c__DisplayClass2_1::.ctor",
+      "address": "0x21bf12c"
+    },
+    {
+      "metadata_index": 54906,
+      "token": "0x6000036",
+      "slot": 53,
+      "name": "<>c__DisplayClass2_1::<SyncAchievements>b__1",
+      "address": "0x21bf1f8"
+    },
+    {
+      "metadata_index": 54907,
+      "token": "0x6000037",
+      "slot": 54,
+      "name": "<>c__DisplayClass3_0::.ctor",
+      "address": "0x21be7d0"
+    },
+    {
+      "metadata_index": 54908,
+      "token": "0x6000038",
+      "slot": 55,
+      "name": "<>c__DisplayClass3_0::<LoadUnlockedAchievements>b__0",
+      "address": "0x21bf2a4"
+    },
+    {
+      "metadata_index": 54909,
+      "token": "0x6000039",
+      "slot": 56,
+      "name": "<>c__DisplayClass5_0::.ctor",
+      "address": "0x21be9ac"
+    },
+    {
+      "metadata_index": 54910,
+      "token": "0x600003a",
+      "slot": 57,
+      "name": "<>c__DisplayClass5_0::<UnlockAchievement>b__0",
+      "address": "0x21bf4dc"
+    },
+    {
+      "metadata_index": 54911,
+      "token": "0x600003b",
+      "slot": 58,
+      "name": "IAchievementManager::SyncAchievements",
+      "address": "0x0"
+    },
+    {
+      "metadata_index": 54912,
+      "token": "0x600003c",
+      "slot": 59,
+      "name": "IAchievementManager::ResetAllAchievements",
+      "address": "0x0"
+    },
+    {
+      "metadata_index": 54913,
+      "token": "0x600003d",
+      "slot": 60,
+      "name": "IAchievementManager::UnlockAchievement",
+      "address": "0x0"
+    },
+    {
+      "metadata_index": 54914,
+      "token": "0x600003e",
+      "slot": 61,
+      "name": "IAchievementManager::LoadUnlockedAchievements",
+      "address": "0x0"
+    },
+    {
+      "metadata_index": 54915,
+      "token": "0x600003f",
+      "slot": 62,
+      "name": "SteamAchievementManager::SyncAchievements",
+      "address": "0x21bf5ac"
+    },
+    {
+      "metadata_index": 54916,
+      "token": "0x6000040",
+      "slot": 63,
+      "name": "SteamAchievementManager::LoadUnlockedAchievements",
+      "address": "0x21bf5b4"
+    },
+    {
+      "metadata_index": 54917,
+      "token": "0x6000041",
+      "slot": 64,
+      "name": "SteamAchievementManager::UnlockAchievement",
+      "address": "0x21bf664"
+    },
+    {
+      "metadata_index": 54918,
+      "token": "0x6000042",
+      "slot": 65,
+      "name": "SteamAchievementManager::IsAchievementUnlocked",
+      "address": "0x21bf668"
+    },
+    {
+      "metadata_index": 54919,
+      "token": "0x6000043",
+      "slot": 66,
+      "name": "SteamAchievementManager::ResetAllAchievements",
+      "address": "0x21bf670"
+    },
+    {
+      "metadata_index": 54920,
+      "token": "0x6000044",
+      "slot": 67,
+      "name": "SteamAchievementManager::.ctor",
+      "address": "0x21bf674"
+    },
+    {
+      "metadata_index": 54921,
+      "token": "0x6000045",
+      "slot": 68,
+      "name": "WebAchievementManager::SyncAchievements",
+      "address": "0x21bf67c"
+    },
+    {
+      "metadata_index": 54922,
+      "token": "0x6000046",
+      "slot": 69,
+      "name": "WebAchievementManager::ResetAllAchievements",
+      "address": "0x21bf684"
+    },
+    {
+      "metadata_index": 54923,
+      "token": "0x6000047",
+      "slot": 70,
+      "name": "WebAchievementManager::UnlockAchievement",
+      "address": "0x21bf688"
+    },
+    {
+      "metadata_index": 54924,
+      "token": "0x6000048",
+      "slot": 71,
+      "name": "WebAchievementManager::LoadUnlockedAchievements",
+      "address": "0x21bf68c"
+    },
+    {
+      "metadata_index": 54925,
+      "token": "0x6000049",
+      "slot": 72,
+      "name": "WebAchievementManager::.ctor",
+      "address": "0x21bf73c"
+    },
+    {
+      "metadata_index": 54926,
+      "token": "0x600004a",
+      "slot": 73,
+      "name": "RestorePlan::get_NeedsActChoice",
+      "address": "0x21bf744"
+    },
+    {
+      "metadata_index": 54927,
+      "token": "0x600004b",
+      "slot": 74,
+      "name": "RestorePlan::get_AddsNothing",
+      "address": "0x21bf754"
+    },
+    {
+      "metadata_index": 54928,
+      "token": "0x600004c",
+      "slot": 75,
+      "name": "RestorePlan::.ctor",
+      "address": "0x21bf82c"
+    },
+    {
+      "metadata_index": 54929,
+      "token": "0x600004d",
+      "slot": 76,
+      "name": "ProgressRestore::get_Supported",
+      "address": "0x21bf8b4"
+    },
+    {
+      "metadata_index": 54930,
+      "token": "0x600004e",
+      "slot": 77,
+      "name": "ProgressRestore::BuildPlan",
+      "address": "0x21bf8bc"
+    },
+    {
+      "metadata_index": 54931,
+      "token": "0x600004f",
+      "slot": 78,
+      "name": "ProgressRestore::SetAct",
+      "address": "0x21bf978"
+    },
+    {
+      "metadata_index": 54932,
+      "token": "0x6000050",
+      "slot": 79,
+      "name": "ProgressRestore::Apply",
+      "address": "0x21c0530"
+    },
+    {
+      "metadata_index": 54933,
+      "token": "0x6000051",
+      "slot": 80,
+      "name": "ProgressRestore::Merge",
+      "address": "0x21c0720"
+    },
+    {
+      "metadata_index": 54934,
+      "token": "0x6000052",
+      "slot": 81,
+      "name": "ProgressRestore::MarkSeen",
+      "address": "0x21c0c7c"
+    },
+    {
+      "metadata_index": 54935,
+      "token": "0x6000053",
+      "slot": 82,
+      "name": "ProgressRestore::ClaimedBadges",
+      "address": "0x21c03a8"
+    },
+    {
+      "metadata_index": 54936,
+      "token": "0x6000054",
+      "slot": 83,
+      "name": "ProgressRestore::ConfirmedAct",
+      "address": "0x21c13c4"
+    },
+    {
+      "metadata_index": 54937,
+      "token": "0x6000055",
+      "slot": 84,
+      "name": "ProgressRestore::ProvenDeaths",
+      "address": "0x21c0de4"
+    },
+    {
+      "metadata_index": 54938,
+      "token": "0x6000056",
+      "slot": 85,
+      "name": "ProgressRestore::ProvenChallenges",
+      "address": "0x21c161c"
+    },
+    {
+      "metadata_index": 54939,
+      "token": "0x6000057",
+      "slot": 86,
+      "name": "ProgressRestore::PlayedDialogues",
+      "address": "0x21c0ff0"
+    },
+    {
+      "metadata_index": 54940,
+      "token": "0x6000058",
+      "slot": 87,
+      "name": "ProgressRestore::ReachedBefore",
+      "address": "0x21c17f4"
+    },
+    {
+      "metadata_index": 54941,
+      "token": "0x6000059",
+      "slot": 88,
+      "name": "ProgressRestore::ProvesTree",
+      "address": "0x21c18c0"
+    },
+    {
+      "metadata_index": 54942,
+      "token": "0x600005a",
+      "slot": 89,
+      "name": "ProgressRestore::ProvenPerksCost",
+      "address": "0x21c00e8"
+    },
+    {
+      "metadata_index": 54943,
+      "token": "0x600005b",
+      "slot": 90,
+      "name": "ProgressRestore::MissingTreeCost",
+      "address": "0x21bfefc"
+    },
+    {
+      "metadata_index": 54944,
+      "token": "0x600005c",
+      "slot": 91,
+      "name": "ProgressRestore::TreeMaxed",
+      "address": "0x21c197c"
+    },
+    {
+      "metadata_index": 54945,
+      "token": "0x600005d",
+      "slot": 92,
+      "name": "ProgressRestore::AvailablePerks",
+      "address": "0x21c0ea8"
+    },
+    {
+      "metadata_index": 54946,
+      "token": "0x600005e",
+      "slot": 93,
+      "name": "ProgressRestore::HasAny",
+      "address": "0x21c1588"
+    },
+    {
+      "metadata_index": 54947,
+      "token": "0x600005f",
+      "slot": 94,
+      "name": "ProgressRestore::AddMissing",
+      "address": "0x21c1070"
+    },
+    {
+      "metadata_index": 54948,
+      "token": "0x6000060",
+      "slot": 95,
+      "name": "ProgressRestore::.cctor",
+      "address": "0x21c1a94"
+    },
+    {
+      "metadata_index": 54949,
+      "token": "0x6000061",
+      "slot": 96,
+      "name": "<>c::.cctor",
+      "address": "0x21c2340"
+    },
+    {
+      "metadata_index": 54950,
+      "token": "0x6000062",
+      "slot": 97,
+      "name": "<>c::.ctor",
+      "address": "0x21c23a8"
+    },
+    {
+      "metadata_index": 54951,
+      "token": "0x6000063",
+      "slot": 98,
+      "name": "<>c::<SetAct>b__10_0",
+      "address": "0x21c23b0"
+    },
+    {
+      "metadata_index": 54952,
+      "token": "0x6000064",
+      "slot": 99,
+      "name": "<>c::<SetAct>b__10_1",
+      "address": "0x21c241c"
+    },
+    {
+      "metadata_index": 54953,
+      "token": "0x6000065",
+      "slot": 100,
+      "name": "<>c::<ClaimedBadges>b__14_0",
+      "address": "0x21c2488"
+    },
+    {
+      "metadata_index": 54954,
+      "token": "0x6000066",
+      "slot": 101,
+      "name": "<>c::<ProvenPerksCost>b__21_1",
+      "address": "0x21c24fc"
+    },
+    {
+      "metadata_index": 54955,
+      "token": "0x6000067",
+      "slot": 102,
+      "name": "<>c::<ProvenPerksCost>b__21_2",
+      "address": "0x21c2538"
+    },
+    {
+      "metadata_index": 54956,
+      "token": "0x6000068",
+      "slot": 103,
+      "name": "<>c::<MissingTreeCost>b__22_0",
+      "address": "0x21c259c"
+    },
+    {
+      "metadata_index": 54957,
+      "token": "0x6000069",
+      "slot": 104,
+      "name": "<>c::<AvailablePerks>b__24_0",
+      "address": "0x21c2600"
+    },
+    {
+      "metadata_index": 54958,
+      "token": "0x600006a",
+      "slot": 105,
+      "name": "<>c__DisplayClass21_0::.ctor",
+      "address": "0x21c196c"
+    },
+    {
+      "metadata_index": 54959,
+      "token": "0x600006b",
+      "slot": 106,
+      "name": "<>c__DisplayClass21_0::<ProvenPerksCost>b__0",
+      "address": "0x21c2664"
+    },
+    {
+      "metadata_index": 54960,
+      "token": "0x600006c",
+      "slot": 107,
+      "name": "<>c__DisplayClass22_0::.ctor",
+      "address": "0x21c1974"
+    },
+    {
+      "metadata_index": 54961,
+      "token": "0x600006d",
+      "slot": 108,
+      "name": "<>c__DisplayClass22_0::<MissingTreeCost>b__1",
+      "address": "0x21c26c8"
+    },
+    {
+      "metadata_index": 54962,
+      "token": "0x600006e",
+      "slot": 109,
+      "name": "<>c__DisplayClass22_1::.ctor",
+      "address": "0x21c2850"
+    },
+    {
+      "metadata_index": 54963,
+      "token": "0x600006f",
+      "slot": 110,
+      "name": "<>c__DisplayClass22_1::<MissingTreeCost>b__2",
+      "address": "0x21c2858"
+    },
+    {
+      "metadata_index": 54964,
+      "token": "0x6000070",
+      "slot": 111,
+      "name": "<>c__DisplayClass22_1::<MissingTreeCost>b__3",
+      "address": "0x21c2898"
+    },
+    {
+      "metadata_index": 54965,
+      "token": "0x6000071",
+      "slot": 112,
+      "name": "<>c__DisplayClass23_0::.ctor",
+      "address": "0x21c1a8c"
+    },
+    {
+      "metadata_index": 54966,
+      "token": "0x6000072",
+      "slot": 113,
+      "name": "<>c__DisplayClass23_0::<TreeMaxed>b__0",
+      "address": "0x21c2918"
+    },
+    {
+      "metadata_index": 54967,
+      "token": "0x6000073",
+      "slot": 114,
+      "name": "<BuildPlan>d__9::MoveNext",
+      "address": "0x21c2950"
+    },
+    {
+      "metadata_index": 54968,
+      "token": "0x6000074",
+      "slot": 115,
+      "name": "<BuildPlan>d__9::SetStateMachine",
+      "address": "0x21c3180"
+    },
+    {
+      "metadata_index": 54969,
+      "token": "0x6000075",
+      "slot": 116,
+      "name": "<PlayedDialogues>d__18::.ctor",
+      "address": "0x21c17c0"
+    },
+    {
+      "metadata_index": 54970,
+      "token": "0x6000076",
+      "slot": 117,
+      "name": "<PlayedDialogues>d__18::System.IDisposable.Dispose",
+      "address": "0x21c31ac"
+    },
+    {
+      "metadata_index": 54971,
+      "token": "0x6000077",
+      "slot": 118,
+      "name": "<PlayedDialogues>d__18::MoveNext",
+      "address": "0x21c3288"
+    },
+    {
+      "metadata_index": 54972,
+      "token": "0x6000078",
+      "slot": 119,
+      "name": "<PlayedDialogues>d__18::<>m__Finally1",
+      "address": "0x21c37fc"
+    },
+    {
+      "metadata_index": 54973,
+      "token": "0x6000079",
+      "slot": 120,
+      "name": "<PlayedDialogues>d__18::<>m__Finally2",
+      "address": "0x21c37ac"
+    },
+    {
+      "metadata_index": 54974,
+      "token": "0x600007a",
+      "slot": 121,
+      "name": "<PlayedDialogues>d__18::<>m__Finally3",
+      "address": "0x21c384c"
+    },
+    {
+      "metadata_index": 54975,
+      "token": "0x600007b",
+      "slot": 122,
+      "name": "<PlayedDialogues>d__18::System.Collections.Generic.IEnumerator<System.String>.get_Current",
+      "address": "0x21c389c"
+    },
+    {
+      "metadata_index": 54976,
+      "token": "0x600007c",
+      "slot": 123,
+      "name": "<PlayedDialogues>d__18::System.Collections.IEnumerator.Reset",
+      "address": "0x21c38a4"
+    },
+    {
+      "metadata_index": 54977,
+      "token": "0x600007d",
+      "slot": 124,
+      "name": "<PlayedDialogues>d__18::System.Collections.IEnumerator.get_Current",
+      "address": "0x21c38dc"
+    },
+    {
+      "metadata_index": 54978,
+      "token": "0x600007e",
+      "slot": 125,
+      "name": "<PlayedDialogues>d__18::System.Collections.Generic.IEnumerable<System.String>.GetEnumerator",
+      "address": "0x21c38e4"
+    },
+    {
+      "metadata_index": 54979,
+      "token": "0x600007f",
+      "slot": 126,
+      "name": "<PlayedDialogues>d__18::System.Collections.IEnumerable.GetEnumerator",
+      "address": "0x21c3988"
+    },
+    {
+      "metadata_index": 54980,
+      "token": "0x6000080",
+      "slot": 127,
+      "name": "AudioSettings::get_masterVolume",
+      "address": "0x21c398c"
+    },
+    {
+      "metadata_index": 54981,
+      "token": "0x6000081",
+      "slot": 128,
+      "name": "AudioSettings::set_masterVolume",
+      "address": "0x21c3994"
+    },
+    {
+      "metadata_index": 54982,
+      "token": "0x6000082",
+      "slot": 129,
+      "name": "AudioSettings::get_musicVolume",
+      "address": "0x21c399c"
+    },
+    {
+      "metadata_index": 54983,
+      "token": "0x6000083",
+      "slot": 130,
+      "name": "AudioSettings::set_musicVolume",
+      "address": "0x21c39a4"
+    },
+    {
+      "metadata_index": 54984,
+      "token": "0x6000084",
+      "slot": 131,
+      "name": "AudioSettings::get_sfxVolume",
+      "address": "0x21c39ac"
+    },
+    {
+      "metadata_index": 54985,
+      "token": "0x6000085",
+      "slot": 132,
+      "name": "AudioSettings::set_sfxVolume",
+      "address": "0x21c39b4"
+    },
+    {
+      "metadata_index": 54986,
+      "token": "0x6000086",
+      "slot": 133,
+      "name": "AudioSettings::get_ambienceVolume",
+      "address": "0x21c39bc"
+    },
+    {
+      "metadata_index": 54987,
+      "token": "0x6000087",
+      "slot": 134,
+      "name": "AudioSettings::set_ambienceVolume",
+      "address": "0x21c39c4"
+    },
+    {
+      "metadata_index": 54988,
+      "token": "0x6000088",
+      "slot": 135,
+      "name": "AudioSettings::Start",
+      "address": "0x21c39cc"
+    },
+    {
+      "metadata_index": 54989,
+      "token": "0x6000089",
+      "slot": 136,
+      "name": "AudioSettings::MasterVolumeLevel",
+      "address": "0x21c3eac"
+    },
+    {
+      "metadata_index": 54990,
+      "token": "0x600008a",
+      "slot": 137,
+      "name": "AudioSettings::MusicVolumeLevel",
+      "address": "0x21c3f90"
+    },
+    {
+      "metadata_index": 54991,
+      "token": "0x600008b",
+      "slot": 138,
+      "name": "AudioSettings::SFXVolumeLevel",
+      "address": "0x21c4074"
+    },
+    {
+      "metadata_index": 54992,
+      "token": "0x600008c",
+      "slot": 139,
+      "name": "AudioSettings::AmbienceVolumeLevel",
+      "address": "0x21c424c"
+    },
+    {
+      "metadata_index": 54993,
+      "token": "0x600008d",
+      "slot": 140,
+      "name": "AudioSettings::GetDecibel",
+      "address": "0x21c3e48"
+    },
+    {
+      "metadata_index": 54994,
+      "token": "0x600008e",
+      "slot": 141,
+      "name": "AudioSettings::.ctor",
+      "address": "0x21c4330"
+    },
+    {
+      "metadata_index": 54995,
+      "token": "0x600008f",
+      "slot": 142,
+      "name": "AudioSettings::<Start>b__22_0",
+      "address": "0x21c4384"
+    },
+    {
+      "metadata_index": 54996,
+      "token": "0x6000090",
+      "slot": 143,
+      "name": "AudioSettings::<Start>b__22_1",
+      "address": "0x21c438c"
+    },
+    {
+      "metadata_index": 54997,
+      "token": "0x6000091",
+      "slot": 144,
+      "name": "AudioSettings::<Start>b__22_2",
+      "address": "0x21c4394"
+    },
+    {
+      "metadata_index": 54998,
+      "token": "0x6000092",
+      "slot": 145,
+      "name": "AudioSettings::<Start>b__22_3",
+      "address": "0x21c439c"
+    },
+    {
+      "metadata_index": 54999,
+      "token": "0x6000093",
+      "slot": 146,
+      "name": "BadgeCollection::get_IsActive",
+      "address": "0x21c43a4"
+    },
+    {
+      "metadata_index": 55000,
+      "token": "0x6000094",
+      "slot": 147,
+      "name": "BadgeCollection::get_PointerKeepsSelection",
+      "address": "0x21c43cc"
+    },
+    {
+      "metadata_index": 55001,
+      "token": "0x6000095",
+      "slot": 148,
+      "name": "BadgeCollection::Start",
+      "address": "0x21c4578"
+    },
+    {
+      "metadata_index": 55002,
+      "token": "0x6000096",
+      "slot": 149,
+      "name": "BadgeCollection::Show",
+      "address": "0x21c4a20"
+    },
+    {
+      "metadata_index": 55003,
+      "token": "0x6000097",
+      "slot": 150,
+      "name": "BadgeCollection::LinkBackButton",
+      "address": "0x21c502c"
+    },
+    {
+      "metadata_index": 55004,
+      "token": "0x6000098",
+      "slot": 151,
+      "name": "BadgeCollection::KillPanelTweens",
+      "address": "0x21c4d6c"
+    },
+    {
+      "metadata_index": 55005,
+      "token": "0x6000099",
+      "slot": 152,
+      "name": "BadgeCollection::Hide",
+      "address": "0x21c5930"
+    },
+    {
+      "metadata_index": 55006,
+      "token": "0x600009a",
+      "slot": 153,
+      "name": "BadgeCollection::SpawnBadgePanel",
+      "address": "0x21c483c"
+    },
+    {
+      "metadata_index": 55007,
+      "token": "0x600009b",
+      "slot": 154,
+      "name": "BadgeCollection::OnPanelPressed",
+      "address": "0x21c5b84"
+    },
+    {
+      "metadata_index": 55008,
+      "token": "0x600009c",
+      "slot": 155,
+      "name": "BadgeCollection::Select",
+      "address": "0x21c56fc"
+    },
+    {
+      "metadata_index": 55009,
+      "token": "0x600009d",
+      "slot": 156,
+      "name": "BadgeCollection::ClaimReward",
+      "address": "0x21c61a0"
+    },
+    {
+      "metadata_index": 55010,
+      "token": "0x600009e",
+      "slot": 157,
+      "name": "BadgeCollection::UpdateTokensLabel",
+      "address": "0x21c4f08"
+    },
+    {
+      "metadata_index": 55011,
+      "token": "0x600009f",
+      "slot": 158,
+      "name": "BadgeCollection::EnsureVisible",
+      "address": "0x21c5fcc"
+    },
+    {
+      "metadata_index": 55012,
+      "token": "0x60000a0",
+      "slot": 159,
+      "name": "BadgeCollection::ClearSelection",
+      "address": "0x21c6450"
+    },
+    {
+      "metadata_index": 55013,
+      "token": "0x60000a1",
+      "slot": 160,
+      "name": "BadgeCollection::RestoreSelectionNextFrame",
+      "address": "0x21c6490"
+    },
+    {
+      "metadata_index": 55014,
+      "token": "0x60000a2",
+      "slot": 161,
+      "name": "BadgeCollection::.ctor",
+      "address": "0x21c6540"
+    },
+    {
+      "metadata_index": 55015,
+      "token": "0x60000a3",
+      "slot": 162,
+      "name": "BadgeCollection::<RestoreSelectionNextFrame>b__41_0",
+      "address": "0x21c6614"
+    },
+    {
+      "metadata_index": 55016,
+      "token": "0x60000a4",
+      "slot": 163,
+      "name": "<>c::.cctor",
+      "address": "0x21c6780"
+    },
+    {
+      "metadata_index": 55017,
+      "token": "0x60000a5",
+      "slot": 164,
+      "name": "<>c::.ctor",
+      "address": "0x21c67e8"
+    },
+    {
+      "metadata_index": 55018,
+      "token": "0x60000a6",
+      "slot": 165,
+      "name": "<>c::<get_PointerKeepsSelection>b__28_0",
+      "address": "0x21c67f0"
+    },
+    {
+      "metadata_index": 55019,
+      "token": "0x60000a7",
+      "slot": 166,
+      "name": "<>c::<Start>b__29_0",
+      "address": "0x21c689c"
+    },
+    {
+      "metadata_index": 55020,
+      "token": "0x60000a8",
+      "slot": 167,
+      "name": "<>c::<LinkBackButton>b__31_0",
+      "address": "0x21c68d8"
+    },
+    {
+      "metadata_index": 55021,
+      "token": "0x60000a9",
+      "slot": 168,
+      "name": "<>c::<LinkBackButton>b__31_1",
+      "address": "0x21c6900"
+    },
+    {
+      "metadata_index": 55022,
+      "token": "0x60000aa",
+      "slot": 169,
+      "name": "<>c::<LinkBackButton>b__31_2",
+      "address": "0x21c6914"
+    },
+    {
+      "metadata_index": 55023,
+      "token": "0x60000ab",
+      "slot": 170,
+      "name": "<>c::<LinkBackButton>b__31_4",
+      "address": "0x21c6944"
+    },
+    {
+      "metadata_index": 55024,
+      "token": "0x60000ac",
+      "slot": 171,
+      "name": "<>c__DisplayClass31_0::.ctor",
+      "address": "0x21c5928"
+    },
+    {
+      "metadata_index": 55025,
+      "token": "0x60000ad",
+      "slot": 172,
+      "name": "<>c__DisplayClass31_0::<LinkBackButton>b__3",
+      "address": "0x21c696c"
+    },
+    {
+      "metadata_index": 55026,
+      "token": "0x60000ae",
+      "slot": 173,
+      "name": "<>c__DisplayClass34_0::.ctor",
+      "address": "0x21c5a34"
+    },
+    {
+      "metadata_index": 55027,
+      "token": "0x60000af",
+      "slot": 174,
+      "name": "<>c__DisplayClass34_0::<SpawnBadgePanel>b__0",
+      "address": "0x21c69b0"
+    },
+    {
+      "metadata_index": 55028,
+      "token": "0x60000b0",
+      "slot": 175,
+      "name": "BadgeInfoPanel::UpdateInfo",
+      "address": "0x21c5cf4"
+    },
+    {
+      "metadata_index": 55029,
+      "token": "0x60000b1",
+      "slot": 176,
+      "name": "BadgeInfoPanel::.ctor",
+      "address": "0x21c69cc"
+    },
+    {
+      "metadata_index": 55030,
+      "token": "0x60000b2",
+      "slot": 177,
+      "name": "BadgePanel::get_Data",
+      "address": "0x21c69d4"
+    },
+    {
+      "metadata_index": 55031,
+      "token": "0x60000b3",
+      "slot": 178,
+      "name": "BadgePanel::set_Data",
+      "address": "0x21c69dc"
+    },
+    {
+      "metadata_index": 55032,
+      "token": "0x60000b4",
+      "slot": 179,
+      "name": "BadgePanel::get_NotAvailable",
+      "address": "0x21c69e4"
+    },
+    {
+      "metadata_index": 55033,
+      "token": "0x60000b5",
+      "slot": 180,
+      "name": "BadgePanel::set_NotAvailable",
+      "address": "0x21c69ec"
+    },
+    {
+      "metadata_index": 55034,
+      "token": "0x60000b6",
+      "slot": 181,
+      "name": "BadgePanel::UpdateData",
+      "address": "0x21c5a3c"
+    },
+    {
+      "metadata_index": 55035,
+      "token": "0x60000b7",
+      "slot": 182,
+      "name": "BadgePanel::UpdateState",
+      "address": "0x21c4d98"
+    },
+    {
+      "metadata_index": 55036,
+      "token": "0x60000b8",
+      "slot": 183,
+      "name": "BadgePanel::SetSelected",
+      "address": "0x21c4ed8"
+    },
+    {
+      "metadata_index": 55037,
+      "token": "0x60000b9",
+      "slot": 184,
+      "name": "BadgePanel::OnSelect",
+      "address": "0x21c69f4"
+    },
+    {
+      "metadata_index": 55038,
+      "token": "0x60000ba",
+      "slot": 185,
+      "name": "BadgePanel::OnDeselect",
+      "address": "0x21c6a60"
+    },
+    {
+      "metadata_index": 55039,
+      "token": "0x60000bb",
+      "slot": 186,
+      "name": "BadgePanel::.ctor",
+      "address": "0x21c6ae8"
+    },
+    {
+      "metadata_index": 55040,
+      "token": "0x60000bc",
+      "slot": 187,
+      "name": "ScrollHintArrow::get_ScrolledPastThreshold",
+      "address": "0x21c6af0"
+    },
+    {
+      "metadata_index": 55041,
+      "token": "0x60000bd",
+      "slot": 188,
+      "name": "ScrollHintArrow::Awake",
+      "address": "0x21c6b28"
+    },
+    {
+      "metadata_index": 55042,
+      "token": "0x60000be",
+      "slot": 189,
+      "name": "ScrollHintArrow::OnEnable",
+      "address": "0x21c6c78"
+    },
+    {
+      "metadata_index": 55043,
+      "token": "0x60000bf",
+      "slot": 190,
+      "name": "ScrollHintArrow::OnDisable",
+      "address": "0x21c6da0"
+    },
+    {
+      "metadata_index": 55044,
+      "token": "0x60000c0",
+      "slot": 191,
+      "name": "ScrollHintArrow::OnDestroy",
+      "address": "0x21c6de4"
+    },
+    {
+      "metadata_index": 55045,
+      "token": "0x60000c1",
+      "slot": 192,
+      "name": "ScrollHintArrow::OnScrolled",
+      "address": "0x21c6ecc"
+    },
+    {
+      "metadata_index": 55046,
+      "token": "0x60000c2",
+      "slot": 193,
+      "name": "ScrollHintArrow::Dismiss",
+      "address": "0x21c6f08"
+    },
+    {
+      "metadata_index": 55047,
+      "token": "0x60000c3",
+      "slot": 194,
+      "name": "ScrollHintArrow::SetAlpha",
+      "address": "0x21c6d50"
+    },
+    {
+      "metadata_index": 55048,
+      "token": "0x60000c4",
+      "slot": 195,
+      "name": "ScrollHintArrow::.ctor",
+      "address": "0x21c7008"
+    },
+    {
+      "metadata_index": 55049,
+      "token": "0x60000c5",
+      "slot": 196,
+      "name": "ScrollHintArrow::<Dismiss>b__16_0",
+      "address": "0x21c701c"
+    },
+    {
+      "metadata_index": 55050,
+      "token": "0x60000c6",
+      "slot": 197,
+      "name": "ActiveChallengePanel::set_ChallengeLabel",
+      "address": "0x21c7038"
+    },
+    {
+      "metadata_index": 55051,
+      "token": "0x60000c7",
+      "slot": 198,
+      "name": "ActiveChallengePanel::Awake",
+      "address": "0x21c7058"
+    },
+    {
+      "metadata_index": 55052,
+      "token": "0x60000c8",
+      "slot": 199,
+      "name": "ActiveChallengePanel::Start",
+      "address": "0x21c7104"
+    },
+    {
+      "metadata_index": 55053,
+      "token": "0x60000c9",
+      "slot": 200,
+      "name": "ActiveChallengePanel::Update",
+      "address": "0x21c7304"
+    },
+    {
+      "metadata_index": 55054,
+      "token": "0x60000ca",
+      "slot": 201,
+      "name": "ActiveChallengePanel::FitBetween",
+      "address": "0x21c7350"
+    },
+    {
+      "metadata_index": 55055,
+      "token": "0x60000cb",
+      "slot": 202,
+      "name": "ActiveChallengePanel::GetArea",
+      "address": "0x21c75cc"
+    },
+    {
+      "metadata_index": 55056,
+      "token": "0x60000cc",
+      "slot": 203,
+      "name": "ActiveChallengePanel::AddBar",
+      "address": "0x21c7888"
+    },
+    {
+      "metadata_index": 55057,
+      "token": "0x60000cd",
+      "slot": 204,
+      "name": "ActiveChallengePanel::.ctor",
+      "address": "0x21c7b50"
+    },
+    {
+      "metadata_index": 55058,
+      "token": "0x60000ce",
+      "slot": 205,
+      "name": "ActiveChallengePanel::.cctor",
+      "address": "0x21c7b64"
+    },
+    {
+      "metadata_index": 55059,
+      "token": "0x60000cf",
+      "slot": 206,
+      "name": "<>c::.cctor",
+      "address": "0x21c7bfc"
+    },
+    {
+      "metadata_index": 55060,
+      "token": "0x60000d0",
+      "slot": 207,
+      "name": "<>c::.ctor",
+      "address": "0x21c7c64"
+    },
+    {
+      "metadata_index": 55061,
+      "token": "0x60000d1",
+      "slot": 208,
+      "name": "<>c::<Start>b__15_0",
+      "address": "0x21c7c6c"
+    },
+    {
+      "metadata_index": 55062,
+      "token": "0x60000d2",
+      "slot": 209,
+      "name": "<>c::<Start>b__15_1",
+      "address": "0x21c7e0c"
+    },
+    {
+      "metadata_index": 55063,
+      "token": "0x60000d3",
+      "slot": 210,
+      "name": "ChallengeBar::set_Label",
+      "address": "0x21c7edc"
+    },
+    {
+      "metadata_index": 55064,
+      "token": "0x60000d4",
+      "slot": 211,
+      "name": "ChallengeBar::set_FillColor",
+      "address": "0x21c7a18"
+    },
+    {
+      "metadata_index": 55065,
+      "token": "0x60000d5",
+      "slot": 212,
+      "name": "ChallengeBar::set_Progress",
+      "address": "0x21c7efc"
+    },
+    {
+      "metadata_index": 55066,
+      "token": "0x60000d6",
+      "slot": 213,
+      "name": "ChallengeBar::SetSize",
+      "address": "0x21c7a34"
+    },
+    {
+      "metadata_index": 55067,
+      "token": "0x60000d7",
+      "slot": 214,
+      "name": "ChallengeBar::.ctor",
+      "address": "0x21c7f2c"
+    },
+    {
+      "metadata_index": 55068,
+      "token": "0x60000d8",
+      "slot": 215,
+      "name": "ChallengeData::get_MoneyGoal",
+      "address": "0x21c7f34"
+    },
+    {
+      "metadata_index": 55069,
+      "token": "0x60000d9",
+      "slot": 216,
+      "name": "ChallengeData::get_IconID",
+      "address": "0x21c8004"
+    },
+    {
+      "metadata_index": 55070,
+      "token": "0x60000da",
+      "slot": 217,
+      "name": "ChallengeData::get_Rules",
+      "address": "0x21c8034"
+    },
+    {
+      "metadata_index": 55071,
+      "token": "0x60000db",
+      "slot": 218,
+      "name": "ChallengeData::get_Rewards",
+      "address": "0x21bfee4"
+    },
+    {
+      "metadata_index": 55072,
+      "token": "0x60000dc",
+      "slot": 219,
+      "name": "ChallengeData::get_EnabledPerks",
+      "address": "0x21c892c"
+    },
+    {
+      "metadata_index": 55073,
+      "token": "0x60000dd",
+      "slot": 220,
+      "name": "ChallengeData::get_StartingGadgets",
+      "address": "0x21c8944"
+    },
+    {
+      "metadata_index": 55074,
+      "token": "0x60000de",
+      "slot": 221,
+      "name": "ChallengeData::get_BaseLuckOverrides",
+      "address": "0x21c895c"
+    },
+    {
+      "metadata_index": 55075,
+      "token": "0x60000df",
+      "slot": 222,
+      "name": "ChallengeData::get_SymbolValueOverrides",
+      "address": "0x21c8974"
+    },
+    {
+      "metadata_index": 55076,
+      "token": "0x60000e0",
+      "slot": 223,
+      "name": "ChallengeData::get_MusicOverride",
+      "address": "0x21c898c"
+    },
+    {
+      "metadata_index": 55077,
+      "token": "0x60000e1",
+      "slot": 224,
+      "name": "ChallengeData::get_IsFinalChallenge",
+      "address": "0x21c8acc"
+    },
+    {
+      "metadata_index": 55078,
+      "token": "0x60000e2",
+      "slot": 225,
+      "name": "ChallengeData::get_Unlocks",
+      "address": "0x21c8bd0"
+    },
+    {
+      "metadata_index": 55079,
+      "token": "0x60000e3",
+      "slot": 226,
+      "name": "ChallengeData::IsUnlocked",
+      "address": "0x21c8ef0"
+    },
+    {
+      "metadata_index": 55080,
+      "token": "0x60000e4",
+      "slot": 227,
+      "name": "ChallengeData::FulfillUnlockConditions",
+      "address": "0x21c8fb0"
+    },
+    {
+      "metadata_index": 55081,
+      "token": "0x60000e5",
+      "slot": 228,
+      "name": "ChallengeData::AllCompleted",
+      "address": "0x21bddcc"
+    },
+    {
+      "metadata_index": 55082,
+      "token": "0x60000e6",
+      "slot": 229,
+      "name": "ChallengeData::Validate",
+      "address": "0x21c9320"
+    },
+    {
+      "metadata_index": 55083,
+      "token": "0x60000e7",
+      "slot": 230,
+      "name": "ChallengeData::ParseRules",
+      "address": "0x21c804c"
+    },
+    {
+      "metadata_index": 55084,
+      "token": "0x60000e8",
+      "slot": 231,
+      "name": "ChallengeData::TryAddRule",
+      "address": "0x21ca25c"
+    },
+    {
+      "metadata_index": 55085,
+      "token": "0x60000e9",
+      "slot": 232,
+      "name": "ChallengeData::TryAddPerks",
+      "address": "0x21c9e24"
+    },
+    {
+      "metadata_index": 55086,
+      "token": "0x60000ea",
+      "slot": 233,
+      "name": "ChallengeData::TryAddNames",
+      "address": "0x21ca1a4"
+    },
+    {
+      "metadata_index": 55087,
+      "token": "0x60000eb",
+      "slot": 234,
+      "name": "ChallengeData::TryAddNamedValues",
+      "address": "0x0"
+    },
+    {
+      "metadata_index": 55088,
+      "token": "0x60000ec",
+      "slot": 235,
+      "name": "ChallengeData::ParseRewards",
+      "address": "0x21c861c"
+    },
+    {
+      "metadata_index": 55089,
+      "token": "0x60000ed",
+      "slot": 236,
+      "name": "ChallengeData::ParseUnlocks",
+      "address": "0x21c8be8"
+    },
+    {
+      "metadata_index": 55090,
+      "token": "0x60000ee",
+      "slot": 237,
+      "name": "ChallengeData::TryParseValuedEntry",
+      "address": "0x0"
+    },
+    {
+      "metadata_index": 55091,
+      "token": "0x60000ef",
+      "slot": 238,
+      "name": "ChallengeData::.ctor",
+      "address": "0x21ca308"
+    },
+    {
+      "metadata_index": 55092,
+      "token": "0x60000f0",
+      "slot": 239,
+      "name": "ChallengeData::<IsUnlocked>b__40_0",
+      "address": "0x21ca310"
+    },
+    {
+      "metadata_index": 55093,
+      "token": "0x60000f1",
+      "slot": 240,
+      "name": "ValueParser`1::.ctor",
+      "address": "0x0"
+    },
+    {
+      "metadata_index": 55094,
+      "token": "0x60000f2",
+      "slot": 241,
+      "name": "ValueParser`1::Invoke",
+      "address": "0x0"
+    },
+    {
+      "metadata_index": 55095,
+      "token": "0x60000f3",
+      "slot": 242,
+      "name": "ValueParser`1::BeginInvoke",
+      "address": "0x0"
+    },
+    {
+      "metadata_index": 55096,
+      "token": "0x60000f4",
+      "slot": 243,
+      "name": "ValueParser`1::EndInvoke",
+      "address": "0x0"
+    },
+    {
+      "metadata_index": 55097,
+      "token": "0x60000f5",
+      "slot": 244,
+      "name": "<>c::.cctor",
+      "address": "0x21ca4d0"
+    },
+    {
+      "metadata_index": 55098,
+      "token": "0x60000f6",
+      "slot": 245,
+      "name": "<>c::.ctor",
+      "address": "0x21ca538"
+    },
+    {
+      "metadata_index": 55099,
+      "token": "0x60000f7",
+      "slot": 246,
+      "name": "<>c::<get_IsFinalChallenge>b__37_0",
+      "address": "0x21ca540"
+    },
+    {
+      "metadata_index": 55100,
+      "token": "0x60000f8",
+      "slot": 247,
+      "name": "ChallengeDetailsPanel::get_IsActive",
+      "address": "0x21ca550"
+    },
+    {
+      "metadata_index": 55101,
+      "token": "0x60000f9",
+      "slot": 248,
+      "name": "ChallengeDetailsPanel::Start",
+      "address": "0x21ca568"
+    },
+    {
+      "metadata_index": 55102,
+      "token": "0x60000fa",
+      "slot": 249,
+      "name": "ChallengeDetailsPanel::LateUpdate",
+      "address": "0x21ca6c0"
+    },
+    {
+      "metadata_index": 55103,
+      "token": "0x60000fb",
+      "slot": 250,
+      "name": "ChallengeDetailsPanel::OnDestroy",
+      "address": "0x21ca93c"
+    },
+    {
+      "metadata_index": 55104,
+      "token": "0x60000fc",
+      "slot": 251,
+      "name": "ChallengeDetailsPanel::Show",
+      "address": "0x21c7cb8"
+    },
+    {
+      "metadata_index": 55105,
+      "token": "0x60000fd",
+      "slot": 252,
+      "name": "ChallengeDetailsPanel::Hide",
+      "address": "0x21ca7dc"
+    },
+    {
+      "metadata_index": 55106,
+      "token": "0x60000fe",
+      "slot": 253,
+      "name": "ChallengeDetailsPanel::Refresh",
+      "address": "0x21caa74"
+    },
+    {
+      "metadata_index": 55107,
+      "token": "0x60000ff",
+      "slot": 254,
+      "name": "ChallengeDetailsPanel::.ctor",
+      "address": "0x21cac5c"
+    },
+    {
+      "metadata_index": 55108,
+      "token": "0x6000100",
+      "slot": 255,
+      "name": "ChallengeInfoPanel::UpdateInfo",
+      "address": "0x21caca4"
+    },
+    {
+      "metadata_index": 55109,
+      "token": "0x6000101",
+      "slot": 256,
+      "name": "ChallengeInfoPanel::UpdateInfo",
+      "address": "0x21cac44"
+    },
+    {
+      "metadata_index": 55110,
+      "token": "0x6000102",
+      "slot": 257,
+      "name": "ChallengeInfoPanel::ShowChallenge",
+      "address": "0x21cad7c"
+    },
+    {
+      "metadata_index": 55111,
+      "token": "0x6000103",
+      "slot": 258,
+      "name": "ChallengeInfoPanel::ShowLockReason",
+      "address": "0x21cb2fc"
+    },
+    {
+      "metadata_index": 55112,
+      "token": "0x6000104",
+      "slot": 259,
+      "name": "ChallengeInfoPanel::.ctor",
+      "address": "0x21cb480"
+    },
+    {
+      "metadata_index": 55113,
+      "token": "0x6000105",
+      "slot": 260,
+      "name": "ChallengeManager::get_QuestionMarkSymbol",
+      "address": "0x21cb488"
+    },
+    {
+      "metadata_index": 55114,
+      "token": "0x6000106",
+      "slot": 261,
+      "name": "ChallengeManager::get_InChallenge",
+      "address": "0x21ca768"
+    },
+    {
+      "metadata_index": 55115,
+      "token": "0x6000107",
+      "slot": 262,
+      "name": "ChallengeManager::get_IsChallengeRun",
+      "address": "0x21cb490"
+    },
+    {
+      "metadata_index": 55116,
+      "token": "0x6000108",
+      "slot": 263,
+      "name": "ChallengeManager::get_CurrentChallenge",
+      "address": "0x21cac2c"
+    },
+    {
+      "metadata_index": 55117,
+      "token": "0x6000109",
+      "slot": 264,
+      "name": "ChallengeManager::Start",
+      "address": "0x21cb5f4"
+    },
+    {
+      "metadata_index": 55118,
+      "token": "0x600010a",
+      "slot": 265,
+      "name": "ChallengeManager::OnDestroy",
+      "address": "0x21cc230"
+    },
+    {
+      "metadata_index": 55119,
+      "token": "0x600010b",
+      "slot": 266,
+      "name": "ChallengeManager::Update",
+      "address": "0x21cc65c"
+    },
+    {
+      "metadata_index": 55120,
+      "token": "0x600010c",
+      "slot": 267,
+      "name": "ChallengeManager::LateUpdate",
+      "address": "0x21cc690"
+    },
+    {
+      "metadata_index": 55121,
+      "token": "0x600010d",
+      "slot": 268,
+      "name": "ChallengeManager::EnsureCurrentChallengeLoaded",
+      "address": "0x21cb4f0"
+    },
+    {
+      "metadata_index": 55122,
+      "token": "0x600010e",
+      "slot": 269,
+      "name": "ChallengeManager::Abandon",
+      "address": "0x21ccab8"
+    },
+    {
+      "metadata_index": 55123,
+      "token": "0x600010f",
+      "slot": 270,
+      "name": "ChallengeManager::Restart",
+      "address": "0x21c7e58"
+    },
+    {
+      "metadata_index": 55124,
+      "token": "0x6000110",
+      "slot": 271,
+      "name": "ChallengeManager::TryHandleBankruptcy",
+      "address": "0x21ccb30"
+    },
+    {
+      "metadata_index": 55125,
+      "token": "0x6000111",
+      "slot": 272,
+      "name": "ChallengeManager::Fail",
+      "address": "0x21cca40"
+    },
+    {
+      "metadata_index": 55126,
+      "token": "0x6000112",
+      "slot": 273,
+      "name": "ChallengeManager::OnGoalTicketClaimed",
+      "address": "0x21ccf60"
+    },
+    {
+      "metadata_index": 55127,
+      "token": "0x6000113",
+      "slot": 274,
+      "name": "ChallengeManager::ShowFailure",
+      "address": "0x21ccfd8"
+    },
+    {
+      "metadata_index": 55128,
+      "token": "0x6000114",
+      "slot": 275,
+      "name": "ChallengeManager::CompleteRun",
+      "address": "0x21cd1e8"
+    },
+    {
+      "metadata_index": 55129,
+      "token": "0x6000115",
+      "slot": 276,
+      "name": "ChallengeManager::OnMoneyEarned",
+      "address": "0x21cd8e4"
+    },
+    {
+      "metadata_index": 55130,
+      "token": "0x6000116",
+      "slot": 277,
+      "name": "ChallengeManager::OnTicketBought",
+      "address": "0x21cdb28"
+    },
+    {
+      "metadata_index": 55131,
+      "token": "0x6000117",
+      "slot": 278,
+      "name": "ChallengeManager::SpawnGoalTicket",
+      "address": "0x21cd9e8"
+    },
+    {
+      "metadata_index": 55132,
+      "token": "0x6000118",
+      "slot": 279,
+      "name": "ChallengeManager::StartChallengeMusic",
+      "address": "0x21cc18c"
+    },
+    {
+      "metadata_index": 55133,
+      "token": "0x6000119",
+      "slot": 280,
+      "name": "ChallengeManager::OnUpgradeBought",
+      "address": "0x21cdcd0"
+    },
+    {
+      "metadata_index": 55134,
+      "token": "0x600011a",
+      "slot": 281,
+      "name": "ChallengeManager::OnTicketTrashed",
+      "address": "0x21cdcf8"
+    },
+    {
+      "metadata_index": 55135,
+      "token": "0x600011b",
+      "slot": 282,
+      "name": "ChallengeManager::OnTableItemTrashed",
+      "address": "0x21cde38"
+    },
+    {
+      "metadata_index": 55136,
+      "token": "0x600011c",
+      "slot": 283,
+      "name": "ChallengeManager::QueueDeadEndCheck",
+      "address": "0x21cdc08"
+    },
+    {
+      "metadata_index": 55137,
+      "token": "0x600011d",
+      "slot": 284,
+      "name": "ChallengeManager::IsDeadEnd",
+      "address": "0x21cc7ec"
+    },
+    {
+      "metadata_index": 55138,
+      "token": "0x600011e",
+      "slot": 285,
+      "name": "ChallengeManager::IsDebtFail",
+      "address": "0x21cc914"
+    },
+    {
+      "metadata_index": 55139,
+      "token": "0x600011f",
+      "slot": 286,
+      "name": "ChallengeManager::HasPendingProgress",
+      "address": "0x21cdeb0"
+    },
+    {
+      "metadata_index": 55140,
+      "token": "0x6000120",
+      "slot": 287,
+      "name": "ChallengeManager::HasReachedGoal",
+      "address": "0x21ccc80"
+    },
+    {
+      "metadata_index": 55141,
+      "token": "0x6000121",
+      "slot": 288,
+      "name": "ChallengeManager::IsRunLive",
+      "address": "0x21cc764"
+    },
+    {
+      "metadata_index": 55142,
+      "token": "0x6000122",
+      "slot": 289,
+      "name": "ChallengeManager::HasTicketInPlay",
+      "address": "0x21ccddc"
+    },
+    {
+      "metadata_index": 55143,
+      "token": "0x6000123",
+      "slot": 290,
+      "name": "ChallengeManager::RespawnGoalTicket",
+      "address": "0x21cddb0"
+    },
+    {
+      "metadata_index": 55144,
+      "token": "0x6000124",
+      "slot": 291,
+      "name": "ChallengeManager::KeepPriorityItemsOnTop",
+      "address": "0x21cdfd4"
+    },
+    {
+      "metadata_index": 55145,
+      "token": "0x6000125",
+      "slot": 292,
+      "name": "ChallengeManager::UpdateGoalBar",
+      "address": "0x21cbdb4"
+    },
+    {
+      "metadata_index": 55146,
+      "token": "0x6000126",
+      "slot": 293,
+      "name": "ChallengeManager::UpdateTicketsBar",
+      "address": "0x21cc004"
+    },
+    {
+      "metadata_index": 55147,
+      "token": "0x6000127",
+      "slot": 294,
+      "name": "ChallengeManager::UpdateChallengeLabel",
+      "address": "0x21cbd08"
+    },
+    {
+      "metadata_index": 55148,
+      "token": "0x6000128",
+      "slot": 295,
+      "name": "ChallengeManager::OnLocaleChanged",
+      "address": "0x21ce4c0"
+    },
+    {
+      "metadata_index": 55149,
+      "token": "0x6000129",
+      "slot": 296,
+      "name": "ChallengeManager::RecordBestTime",
+      "address": "0x21cd4e0"
+    },
+    {
+      "metadata_index": 55150,
+      "token": "0x600012a",
+      "slot": 297,
+      "name": "ChallengeManager::RecordHighScore",
+      "address": "0x21ce4d8"
+    },
+    {
+      "metadata_index": 55151,
+      "token": "0x600012b",
+      "slot": 298,
+      "name": "ChallengeManager::RecordSavedHighScore",
+      "address": "0x21ce67c"
+    },
+    {
+      "metadata_index": 55152,
+      "token": "0x600012c",
+      "slot": 299,
+      "name": "ChallengeManager::WriteHighScore",
+      "address": "0x21ce578"
+    },
+    {
+      "metadata_index": 55153,
+      "token": "0x600012d",
+      "slot": 300,
+      "name": "ChallengeManager::CompletedPopupText",
+      "address": "0x21cd78c"
+    },
+    {
+      "metadata_index": 55154,
+      "token": "0x600012e",
+      "slot": 301,
+      "name": "ChallengeManager::UnlocksCatalog",
+      "address": "0x21cd72c"
+    },
+    {
+      "metadata_index": 55155,
+      "token": "0x600012f",
+      "slot": 302,
+      "name": "ChallengeManager::ShowResultPopup",
+      "address": "0x21cd078"
+    },
+    {
+      "metadata_index": 55156,
+      "token": "0x6000130",
+      "slot": 303,
+      "name": "ChallengeManager::GrantEnabledPerks",
+      "address": "0x21ce7d8"
+    },
+    {
+      "metadata_index": 55157,
+      "token": "0x6000131",
+      "slot": 304,
+      "name": "ChallengeManager::ApplyStartRules",
+      "address": "0x21cbbd8"
+    },
+    {
+      "metadata_index": 55158,
+      "token": "0x6000132",
+      "slot": 305,
+      "name": "ChallengeManager::QueueIntroDialogue",
+      "address": "0x21ceef4"
+    },
+    {
+      "metadata_index": 55159,
+      "token": "0x6000133",
+      "slot": 306,
+      "name": "ChallengeManager::OnUpgradeCatalogOpened",
+      "address": "0x21cef94"
+    },
+    {
+      "metadata_index": 55160,
+      "token": "0x6000134",
+      "slot": 307,
+      "name": "ChallengeManager::OpenChallengeCatalog",
+      "address": "0x21ceda0"
+    },
+    {
+      "metadata_index": 55161,
+      "token": "0x6000135",
+      "slot": 308,
+      "name": "ChallengeManager::ApplyHeadStart",
+      "address": "0x21cea24"
+    },
+    {
+      "metadata_index": 55162,
+      "token": "0x6000136",
+      "slot": 309,
+      "name": "ChallengeManager::ActivateStartingGadgets",
+      "address": "0x21ceb2c"
+    },
+    {
+      "metadata_index": 55163,
+      "token": "0x6000137",
+      "slot": 310,
+      "name": "ChallengeManager::SpawnStartingLoans",
+      "address": "0x21ce9a0"
+    },
+    {
+      "metadata_index": 55164,
+      "token": "0x6000138",
+      "slot": 311,
+      "name": "ChallengeManager::TryActivateStartingLoan",
+      "address": "0x21cf0a4"
+    },
+    {
+      "metadata_index": 55165,
+      "token": "0x6000139",
+      "slot": 312,
+      "name": "ChallengeManager::RaiseToTop",
+      "address": "0x21ce3bc"
+    },
+    {
+      "metadata_index": 55166,
+      "token": "0x600013a",
+      "slot": 313,
+      "name": "ChallengeManager::.ctor",
+      "address": "0x21cf218"
+    },
+    {
+      "metadata_index": 55167,
+      "token": "0x600013b",
+      "slot": 314,
+      "name": "ChallengeManager::.cctor",
+      "address": "0x21cf2cc"
+    },
+    {
+      "metadata_index": 55168,
+      "token": "0x600013c",
+      "slot": 315,
+      "name": "<>c::.cctor",
+      "address": "0x21cf3e4"
+    },
+    {
+      "metadata_index": 55169,
+      "token": "0x600013d",
+      "slot": 316,
+      "name": "<>c::.ctor",
+      "address": "0x21cf44c"
+    },
+    {
+      "metadata_index": 55170,
+      "token": "0x600013e",
+      "slot": 317,
+      "name": "<>c::<HasTicketInPlay>b__54_0",
+      "address": "0x21cf454"
+    },
+    {
+      "metadata_index": 55171,
+      "token": "0x600013f",
+      "slot": 318,
+      "name": "<>c::<KeepPriorityItemsOnTop>b__56_0",
+      "address": "0x21cf538"
+    },
+    {
+      "metadata_index": 55172,
+      "token": "0x6000140",
+      "slot": 319,
+      "name": "ChallengePanel::get_Data",
+      "address": "0x21cf5d8"
+    },
+    {
+      "metadata_index": 55173,
+      "token": "0x6000141",
+      "slot": 320,
+      "name": "ChallengePanel::set_Data",
+      "address": "0x21cf5e0"
+    },
+    {
+      "metadata_index": 55174,
+      "token": "0x6000142",
+      "slot": 321,
+      "name": "ChallengePanel::get_IconSprite",
+      "address": "0x21cad44"
+    },
+    {
+      "metadata_index": 55175,
+      "token": "0x6000143",
+      "slot": 322,
+      "name": "ChallengePanel::get_IconColor",
+      "address": "0x21cad5c"
+    },
+    {
+      "metadata_index": 55176,
+      "token": "0x6000144",
+      "slot": 323,
+      "name": "ChallengePanel::get_Locked",
+      "address": "0x21cf5e8"
+    },
+    {
+      "metadata_index": 55177,
+      "token": "0x6000145",
+      "slot": 324,
+      "name": "ChallengePanel::set_Locked",
+      "address": "0x21cf5f0"
+    },
+    {
+      "metadata_index": 55178,
+      "token": "0x6000146",
+      "slot": 325,
+      "name": "ChallengePanel::get_Hidden",
+      "address": "0x21cf5f8"
+    },
+    {
+      "metadata_index": 55179,
+      "token": "0x6000147",
+      "slot": 326,
+      "name": "ChallengePanel::set_Hidden",
+      "address": "0x21cf600"
+    },
+    {
+      "metadata_index": 55180,
+      "token": "0x6000148",
+      "slot": 327,
+      "name": "ChallengePanel::get_Available",
+      "address": "0x21cad24"
+    },
+    {
+      "metadata_index": 55181,
+      "token": "0x6000149",
+      "slot": 328,
+      "name": "ChallengePanel::UpdateData",
+      "address": "0x21cf608"
+    },
+    {
+      "metadata_index": 55182,
+      "token": "0x600014a",
+      "slot": 329,
+      "name": "ChallengePanel::SetSelected",
+      "address": "0x21cf9e0"
+    },
+    {
+      "metadata_index": 55183,
+      "token": "0x600014b",
+      "slot": 330,
+      "name": "ChallengePanel::ShowDemoLocked",
+      "address": "0x21cf9e8"
+    },
+    {
+      "metadata_index": 55184,
+      "token": "0x600014c",
+      "slot": 331,
+      "name": "ChallengePanel::SetLocked",
+      "address": "0x21cf778"
+    },
+    {
+      "metadata_index": 55185,
+      "token": "0x600014d",
+      "slot": 332,
+      "name": "ChallengePanel::UpdateState",
+      "address": "0x21cf7e4"
+    },
+    {
+      "metadata_index": 55186,
+      "token": "0x600014e",
+      "slot": 333,
+      "name": "ChallengePanel::UpdateColors",
+      "address": "0x21cf91c"
+    },
+    {
+      "metadata_index": 55187,
+      "token": "0x600014f",
+      "slot": 334,
+      "name": "ChallengePanel::OnSelect",
+      "address": "0x21cfa40"
+    },
+    {
+      "metadata_index": 55188,
+      "token": "0x6000150",
+      "slot": 335,
+      "name": "ChallengePanel::OnDeselect",
+      "address": "0x21cfc70"
+    },
+    {
+      "metadata_index": 55189,
+      "token": "0x6000151",
+      "slot": 336,
+      "name": "ChallengePanel::.ctor",
+      "address": "0x21cfc9c"
+    },
+    {
+      "metadata_index": 55190,
+      "token": "0x6000152",
+      "slot": 337,
+      "name": "ChallengeRewards::get_CompletionJPMultiplier",
+      "address": "0x21cfca4"
+    },
+    {
+      "metadata_index": 55191,
+      "token": "0x6000153",
+      "slot": 338,
+      "name": "ChallengeRewards::get_Active",
+      "address": "0x21cfdf0"
+    },
+    {
+      "metadata_index": 55192,
+      "token": "0x6000154",
+      "slot": 339,
+      "name": "ChallengeRewards::get_Rewards",
+      "address": "0x21cfe74"
+    },
+    {
+      "metadata_index": 55193,
+      "token": "0x6000155",
+      "slot": 340,
+      "name": "ChallengeRewards::Has",
+      "address": "0x21d0344"
+    },
+    {
+      "metadata_index": 55194,
+      "token": "0x6000156",
+      "slot": 341,
+      "name": "ChallengeRewards::GetValue",
+      "address": "0x21d03b0"
+    },
+    {
+      "metadata_index": 55195,
+      "token": "0x6000157",
+      "slot": 342,
+      "name": "ChallengeRewards::MultiplyJP",
+      "address": "0x21cd5b8"
+    },
+    {
+      "metadata_index": 55196,
+      "token": "0x6000158",
+      "slot": 343,
+      "name": "ChallengeRewards::ApplyRunStart",
+      "address": "0x21d043c"
+    },
+    {
+      "metadata_index": 55197,
+      "token": "0x6000159",
+      "slot": 344,
+      "name": "<>c::.cctor",
+      "address": "0x21d06e0"
+    },
+    {
+      "metadata_index": 55198,
+      "token": "0x600015a",
+      "slot": 345,
+      "name": "<>c::.ctor",
+      "address": "0x21d0748"
+    },
+    {
+      "metadata_index": 55199,
+      "token": "0x600015b",
+      "slot": 346,
+      "name": "<>c::<get_CompletionJPMultiplier>b__4_0",
+      "address": "0x21d0750"
+    },
+    {
+      "metadata_index": 55200,
+      "token": "0x600015c",
+      "slot": 347,
+      "name": "ChallengeRules::get_IsSymbolHiddenUntilScratched",
+      "address": "0x21d07c4"
+    },
+    {
+      "metadata_index": 55201,
+      "token": "0x600015d",
+      "slot": 348,
+      "name": "ChallengeRules::get_CanUseTrashCan",
+      "address": "0x21d07cc"
+    },
+    {
+      "metadata_index": 55202,
+      "token": "0x600015e",
+      "slot": 349,
+      "name": "ChallengeRules::get_CanTakeLoans",
+      "address": "0x21d07fc"
+    },
+    {
+      "metadata_index": 55203,
+      "token": "0x600015f",
+      "slot": 350,
+      "name": "ChallengeRules::get_UsesPrinter",
+      "address": "0x21cc184"
+    },
+    {
+      "metadata_index": 55204,
+      "token": "0x6000160",
+      "slot": 351,
+      "name": "ChallengeRules::get_KeepsDayJobSafe",
+      "address": "0x21d082c"
+    },
+    {
+      "metadata_index": 55205,
+      "token": "0x6000161",
+      "slot": 352,
+      "name": "ChallengeRules::get_GivesSuperJackpots",
+      "address": "0x21d08c4"
+    },
+    {
+      "metadata_index": 55206,
+      "token": "0x6000162",
+      "slot": 353,
+      "name": "ChallengeRules::get_IncomeMult",
+      "address": "0x21d08e0"
+    },
+    {
+      "metadata_index": 55207,
+      "token": "0x6000163",
+      "slot": 354,
+      "name": "ChallengeRules::get_TicketPriceMult",
+      "address": "0x21d0914"
+    },
+    {
+      "metadata_index": 55208,
+      "token": "0x6000164",
+      "slot": 355,
+      "name": "ChallengeRules::get_LoanValue",
+      "address": "0x21d0920"
+    },
+    {
+      "metadata_index": 55209,
+      "token": "0x6000165",
+      "slot": 356,
+      "name": "ChallengeRules::get_MusicOverride",
+      "address": "0x21cdc14"
+    },
+    {
+      "metadata_index": 55210,
+      "token": "0x6000166",
+      "slot": 357,
+      "name": "ChallengeRules::get_GivesCatalogs",
+      "address": "0x21d0a44"
+    },
+    {
+      "metadata_index": 55211,
+      "token": "0x6000167",
+      "slot": 358,
+      "name": "ChallengeRules::get_SellsTicketsDirectly",
+      "address": "0x21d0a7c"
+    },
+    {
+      "metadata_index": 55212,
+      "token": "0x6000168",
+      "slot": 359,
+      "name": "ChallengeRules::get_SellsGadgets",
+      "address": "0x21d0a98"
+    },
+    {
+      "metadata_index": 55213,
+      "token": "0x6000169",
+      "slot": 360,
+      "name": "ChallengeRules::get_CanRestart",
+      "address": "0x21c72fc"
+    },
+    {
+      "metadata_index": 55214,
+      "token": "0x600016a",
+      "slot": 361,
+      "name": "ChallengeRules::get_TracksHighScore",
+      "address": "0x21ce568"
+    },
+    {
+      "metadata_index": 55215,
+      "token": "0x600016b",
+      "slot": 362,
+      "name": "ChallengeRules::get_CanShop",
+      "address": "0x21d0ac8"
+    },
+    {
+      "metadata_index": 55216,
+      "token": "0x600016c",
+      "slot": 363,
+      "name": "ChallengeRules::get_CanUseRewards",
+      "address": "0x21cfe5c"
+    },
+    {
+      "metadata_index": 55217,
+      "token": "0x600016d",
+      "slot": 364,
+      "name": "ChallengeRules::get_ReplacesCatalog",
+      "address": "0x21cf07c"
+    },
+    {
+      "metadata_index": 55218,
+      "token": "0x600016e",
+      "slot": 365,
+      "name": "ChallengeRules::get_SellsCustomUpgrades",
+      "address": "0x21cf054"
+    },
+    {
+      "metadata_index": 55219,
+      "token": "0x600016f",
+      "slot": 366,
+      "name": "ChallengeRules::get_HasUnsignedStartingLoans",
+      "address": "0x21ccd44"
+    },
+    {
+      "metadata_index": 55220,
+      "token": "0x6000170",
+      "slot": 367,
+      "name": "ChallengeRules::get_TicketsRemaining",
+      "address": "0x21cdf38"
+    },
+    {
+      "metadata_index": 55221,
+      "token": "0x6000171",
+      "slot": 368,
+      "name": "ChallengeRules::get_ActiveChallenge",
+      "address": "0x21d0990"
+    },
+    {
+      "metadata_index": 55222,
+      "token": "0x6000172",
+      "slot": 369,
+      "name": "ChallengeRules::CanBuyTicket",
+      "address": "0x21d0ae0"
+    },
+    {
+      "metadata_index": 55223,
+      "token": "0x6000173",
+      "slot": 370,
+      "name": "ChallengeRules::IsTicketInStock",
+      "address": "0x21d0bd8"
+    },
+    {
+      "metadata_index": 55224,
+      "token": "0x6000174",
+      "slot": 371,
+      "name": "ChallengeRules::CanUnlockTicket",
+      "address": "0x21d0ce8"
+    },
+    {
+      "metadata_index": 55225,
+      "token": "0x6000175",
+      "slot": 372,
+      "name": "ChallengeRules::IsUpgradeInStock",
+      "address": "0x21d0d28"
+    },
+    {
+      "metadata_index": 55226,
+      "token": "0x6000176",
+      "slot": 373,
+      "name": "ChallengeRules::IsUpgradeUnlockedAtStart",
+      "address": "0x21d0ff8"
+    },
+    {
+      "metadata_index": 55227,
+      "token": "0x6000177",
+      "slot": 374,
+      "name": "ChallengeRules::GetMaxUpgradeLevel",
+      "address": "0x21d1358"
+    },
+    {
+      "metadata_index": 55228,
+      "token": "0x6000178",
+      "slot": 375,
+      "name": "ChallengeRules::GetUpgradePriceIncrease",
+      "address": "0x21d13e0"
+    },
+    {
+      "metadata_index": 55229,
+      "token": "0x6000179",
+      "slot": 376,
+      "name": "ChallengeRules::IsShopItem",
+      "address": "0x21d1450"
+    },
+    {
+      "metadata_index": 55230,
+      "token": "0x600017a",
+      "slot": 377,
+      "name": "ChallengeRules::GetShopItems",
+      "address": "0x21d1480"
+    },
+    {
+      "metadata_index": 55231,
+      "token": "0x600017b",
+      "slot": 378,
+      "name": "ChallengeRules::ShowsInCatalog",
+      "address": "0x21d1510"
+    },
+    {
+      "metadata_index": 55232,
+      "token": "0x600017c",
+      "slot": 379,
+      "name": "ChallengeRules::CanScratchManually",
+      "address": "0x21d1588"
+    },
+    {
+      "metadata_index": 55233,
+      "token": "0x600017d",
+      "slot": 380,
+      "name": "ChallengeRules::CanHandleItem",
+      "address": "0x21d1648"
+    },
+    {
+      "metadata_index": 55234,
+      "token": "0x600017e",
+      "slot": 381,
+      "name": "ChallengeRules::GetTicketHardness",
+      "address": "0x21d16e8"
+    },
+    {
+      "metadata_index": 55235,
+      "token": "0x600017f",
+      "slot": 382,
+      "name": "ChallengeRules::GetBaseLuck",
+      "address": "0x21d1718"
+    },
+    {
+      "metadata_index": 55236,
+      "token": "0x6000180",
+      "slot": 383,
+      "name": "ChallengeRules::GetFixedSymbolChances",
+      "address": "0x21d17a4"
+    },
+    {
+      "metadata_index": 55237,
+      "token": "0x6000181",
+      "slot": 384,
+      "name": "ChallengeRules::GetSymbolValue",
+      "address": "0x21d1828"
+    },
+    {
+      "metadata_index": 55238,
+      "token": "0x6000182",
+      "slot": 385,
+      "name": "ChallengeRules::PrintsTicket",
+      "address": "0x21d0c80"
+    },
+    {
+      "metadata_index": 55239,
+      "token": "0x6000183",
+      "slot": 386,
+      "name": "ChallengeRules::ShowsPrintedOverlay",
+      "address": "0x21d18f4"
+    },
+    {
+      "metadata_index": 55240,
+      "token": "0x6000184",
+      "slot": 387,
+      "name": "ChallengeRules::CanHaveMissingSlots",
+      "address": "0x21d1984"
+    },
+    {
+      "metadata_index": 55241,
+      "token": "0x6000185",
+      "slot": 388,
+      "name": "ChallengeRules::RollsBrokenSlots",
+      "address": "0x21d1a00"
+    },
+    {
+      "metadata_index": 55242,
+      "token": "0x6000186",
+      "slot": 389,
+      "name": "ChallengeRules::CanUsePerk",
+      "address": "0x21d1a44"
+    },
+    {
+      "metadata_index": 55243,
+      "token": "0x6000187",
+      "slot": 390,
+      "name": "ChallengeRules::GrantsPerk",
+      "address": "0x21d1a6c"
+    },
+    {
+      "metadata_index": 55244,
+      "token": "0x6000188",
+      "slot": 391,
+      "name": "ChallengeRules::TracksHighScoreIn",
+      "address": "0x21ce768"
+    },
+    {
+      "metadata_index": 55245,
+      "token": "0x6000189",
+      "slot": 392,
+      "name": "ChallengeRules::Has",
+      "address": "0x21cbc98"
+    },
+    {
+      "metadata_index": 55246,
+      "token": "0x600018a",
+      "slot": 393,
+      "name": "ChallengeRules::GetValue",
+      "address": "0x21ce42c"
+    },
+    {
+      "metadata_index": 55247,
+      "token": "0x600018b",
+      "slot": 394,
+      "name": "ChallengeRules::IsPlayerOnlyTicket",
+      "address": "0x21d15b4"
+    },
+    {
+      "metadata_index": 55248,
+      "token": "0x600018c",
+      "slot": 395,
+      "name": "ChallengeUnlockCondition::get_CompletedCount",
+      "address": "0x21d1adc"
+    },
+    {
+      "metadata_index": 55249,
+      "token": "0x600018d",
+      "slot": 396,
+      "name": "ChallengeUnlockCondition::TryParse",
+      "address": "0x21c9b94"
+    },
+    {
+      "metadata_index": 55250,
+      "token": "0x600018e",
+      "slot": 397,
+      "name": "ChallengeUnlockCondition::IsMet",
+      "address": "0x21ca320"
+    },
+    {
+      "metadata_index": 55251,
+      "token": "0x600018f",
+      "slot": 398,
+      "name": "ChallengeUnlockCondition::Fulfill",
+      "address": "0x21c9100"
+    },
+    {
+      "metadata_index": 55252,
+      "token": "0x6000190",
+      "slot": 399,
+      "name": "ChallengeUnlockCondition::UpgradeExists",
+      "address": "0x21d1c24"
+    },
+    {
+      "metadata_index": 55253,
+      "token": "0x6000191",
+      "slot": 400,
+      "name": "ChallengeUnlockCondition::PerkExists",
+      "address": "0x21d1d2c"
+    },
+    {
+      "metadata_index": 55254,
+      "token": "0x6000192",
+      "slot": 401,
+      "name": "ChallengeUnlockCondition::Complete",
+      "address": "0x21d1e34"
+    },
+    {
+      "metadata_index": 55255,
+      "token": "0x6000193",
+      "slot": 402,
+      "name": "ChallengeUnlockCondition::CompleteOthers",
+      "address": "0x21d1f40"
+    },
+    {
+      "metadata_index": 55256,
+      "token": "0x6000194",
+      "slot": 403,
+      "name": "<>c::.cctor",
+      "address": "0x21d20d8"
+    },
+    {
+      "metadata_index": 55257,
+      "token": "0x6000195",
+      "slot": 404,
+      "name": "<>c::.ctor",
+      "address": "0x21d2140"
+    },
+    {
+      "metadata_index": 55258,
+      "token": "0x6000196",
+      "slot": 405,
+      "name": "<>c::<get_CompletedCount>b__4_0",
+      "address": "0x21d2148"
+    },
+    {
+      "metadata_index": 55259,
+      "token": "0x6000197",
+      "slot": 406,
+      "name": "ChallengesPanel::Start",
+      "address": "0x21d21cc"
+    },
+    {
+      "metadata_index": 55260,
+      "token": "0x6000198",
+      "slot": 407,
+      "name": "ChallengesPanel::OnDestroy",
+      "address": "0x21d2950"
+    },
+    {
+      "metadata_index": 55261,
+      "token": "0x6000199",
+      "slot": 408,
+      "name": "ChallengesPanel::Update",
+      "address": "0x21d2b74"
+    },
+    {
+      "metadata_index": 55262,
+      "token": "0x600019a",
+      "slot": 409,
+      "name": "ChallengesPanel::OnLocaleChanged",
+      "address": "0x21d2be8"
+    },
+    {
+      "metadata_index": 55263,
+      "token": "0x600019b",
+      "slot": 410,
+      "name": "ChallengesPanel::OnPrestigeUpgradeBought",
+      "address": "0x21d2c8c"
+    },
+    {
+      "metadata_index": 55264,
+      "token": "0x600019c",
+      "slot": 411,
+      "name": "ChallengesPanel::HasNewChallenges",
+      "address": "0x21d2ce8"
+    },
+    {
+      "metadata_index": 55265,
+      "token": "0x600019d",
+      "slot": 412,
+      "name": "ChallengesPanel::HasUnlockedChallenges",
+      "address": "0x21d2ef4"
+    },
+    {
+      "metadata_index": 55266,
+      "token": "0x600019e",
+      "slot": 413,
+      "name": "ChallengesPanel::MarkChallengesSeen",
+      "address": "0x21d3064"
+    },
+    {
+      "metadata_index": 55267,
+      "token": "0x600019f",
+      "slot": 414,
+      "name": "ChallengesPanel::Refresh",
+      "address": "0x21d27d0"
+    },
+    {
+      "metadata_index": 55268,
+      "token": "0x60001a0",
+      "slot": 415,
+      "name": "ChallengesPanel::Select",
+      "address": "0x21cfaac"
+    },
+    {
+      "metadata_index": 55269,
+      "token": "0x60001a1",
+      "slot": 416,
+      "name": "ChallengesPanel::Init",
+      "address": "0x21d337c"
+    },
+    {
+      "metadata_index": 55270,
+      "token": "0x60001a2",
+      "slot": 417,
+      "name": "ChallengesPanel::SpawnPanel",
+      "address": "0x21d2618"
+    },
+    {
+      "metadata_index": 55271,
+      "token": "0x60001a3",
+      "slot": 418,
+      "name": "ChallengesPanel::OnPanelPressed",
+      "address": "0x21d3520"
+    },
+    {
+      "metadata_index": 55272,
+      "token": "0x60001a4",
+      "slot": 419,
+      "name": "ChallengesPanel::StartChallenge",
+      "address": "0x21d35ac"
+    },
+    {
+      "metadata_index": 55273,
+      "token": "0x60001a5",
+      "slot": 420,
+      "name": "ChallengesPanel::.ctor",
+      "address": "0x21d3678"
+    },
+    {
+      "metadata_index": 55274,
+      "token": "0x60001a6",
+      "slot": 421,
+      "name": "<>c::.cctor",
+      "address": "0x21d3a28"
+    },
+    {
+      "metadata_index": 55275,
+      "token": "0x60001a7",
+      "slot": 422,
+      "name": "<>c::.ctor",
+      "address": "0x21d3a90"
+    },
+    {
+      "metadata_index": 55276,
+      "token": "0x60001a8",
+      "slot": 423,
+      "name": "<>c::<Start>b__9_0",
+      "address": "0x21d3a98"
+    },
+    {
+      "metadata_index": 55277,
+      "token": "0x60001a9",
+      "slot": 424,
+      "name": "<>c__DisplayClass20_0::.ctor",
+      "address": "0x21d3ae8"
+    },
+    {
+      "metadata_index": 55278,
+      "token": "0x60001aa",
+      "slot": 425,
+      "name": "<>c__DisplayClass20_0::<SpawnPanel>b__0",
+      "address": "0x21d3af0"
+    },
+    {
+      "metadata_index": 55279,
+      "token": "0x60001ab",
+      "slot": 426,
+      "name": "LuckyBagData::get_Tickets",
+      "address": "0x21d3b10"
+    },
+    {
+      "metadata_index": 55280,
+      "token": "0x60001ac",
+      "slot": 427,
+      "name": "LuckyBagData::PickTicket",
+      "address": "0x21d3e10"
+    },
+    {
+      "metadata_index": 55281,
+      "token": "0x60001ad",
+      "slot": 428,
+      "name": "LuckyBagData::Validate",
+      "address": "0x21d3fac"
+    },
+    {
+      "metadata_index": 55282,
+      "token": "0x60001ae",
+      "slot": 429,
+      "name": "LuckyBagData::Parse",
+      "address": "0x21d3b28"
+    },
+    {
+      "metadata_index": 55283,
+      "token": "0x60001af",
+      "slot": 430,
+      "name": "LuckyBagData::TryParseEntry",
+      "address": "0x21d455c"
+    },
+    {
+      "metadata_index": 55284,
+      "token": "0x60001b0",
+      "slot": 431,
+      "name": "LuckyBagData::.ctor",
+      "address": "0x21d4710"
+    },
+    {
+      "metadata_index": 55285,
+      "token": "0x60001b1",
+      "slot": 432,
+      "name": "<>c::.cctor",
+      "address": "0x21d4718"
+    },
+    {
+      "metadata_index": 55286,
+      "token": "0x60001b2",
+      "slot": 433,
+      "name": "<>c::.ctor",
+      "address": "0x21d4780"
+    },
+    {
+      "metadata_index": 55287,
+      "token": "0x60001b3",
+      "slot": 434,
+      "name": "<>c::<PickTicket>b__8_0",
+      "address": "0x21d4788"
+    },
+    {
+      "metadata_index": 55288,
+      "token": "0x60001b4",
+      "slot": 435,
+      "name": "<>c::<Validate>b__9_0",
+      "address": "0x21d4790"
+    },
+    {
+      "metadata_index": 55289,
+      "token": "0x60001b5",
+      "slot": 436,
+      "name": "LuckyBags::IsBag",
+      "address": "0x21d4798"
+    },
+    {
+      "metadata_index": 55290,
+      "token": "0x60001b6",
+      "slot": 437,
+      "name": "LuckyBags::GetShopItems",
+      "address": "0x21d480c"
+    },
+    {
+      "metadata_index": 55291,
+      "token": "0x60001b7",
+      "slot": 438,
+      "name": "LuckyBags::Deliver",
+      "address": "0x21d4bcc"
+    },
+    {
+      "metadata_index": 55292,
+      "token": "0x60001b8",
+      "slot": 439,
+      "name": "LuckyBags::GetTableSprite",
+      "address": "0x21d4c3c"
+    },
+    {
+      "metadata_index": 55293,
+      "token": "0x60001b9",
+      "slot": 440,
+      "name": "LuckyBags::GetSprite",
+      "address": "0x21d4b30"
+    },
+    {
+      "metadata_index": 55294,
+      "token": "0x60001ba",
+      "slot": 441,
+      "name": "LuckyBags::TryOpen",
+      "address": "0x21d4cc8"
+    },
+    {
+      "metadata_index": 55295,
+      "token": "0x60001bb",
+      "slot": 442,
+      "name": "LuckyBags::ClampLanding",
+      "address": "0x21d50f4"
+    },
+    {
+      "metadata_index": 55296,
+      "token": "0x60001bc",
+      "slot": 443,
+      "name": "SheetEntries::Split",
+      "address": "0x21d43cc"
+    },
+    {
+      "metadata_index": 55297,
+      "token": "0x60001bd",
+      "slot": 444,
+      "name": "SheetEntries::SplitKeyValue",
+      "address": "0x21d5180"
+    },
+    {
+      "metadata_index": 55298,
+      "token": "0x60001be",
+      "slot": 445,
+      "name": "SheetEntries::.cctor",
+      "address": "0x21d5298"
+    },
+    {
+      "metadata_index": 55299,
+      "token": "0x60001bf",
+      "slot": 446,
+      "name": "Shuffle::IsTier",
+      "address": "0x21d5338"
+    },
+    {
+      "metadata_index": 55300,
+      "token": "0x60001c0",
+      "slot": 447,
+      "name": "Shuffle::GetShopItems",
+      "address": "0x21d53ac"
+    },
+    {
+      "metadata_index": 55301,
+      "token": "0x60001c1",
+      "slot": 448,
+      "name": "Shuffle::Deliver",
+      "address": "0x21d56d4"
+    },
+    {
+      "metadata_index": 55302,
+      "token": "0x60001c2",
+      "slot": 449,
+      "name": "Shuffle::UsesShuffledSymbols",
+      "address": "0x21d5810"
+    },
+    {
+      "metadata_index": 55303,
+      "token": "0x60001c3",
+      "slot": 450,
+      "name": "Shuffle::TryGetSymbol",
+      "address": "0x21d584c"
+    },
+    {
+      "metadata_index": 55304,
+      "token": "0x60001c4",
+      "slot": 451,
+      "name": "Shuffle::GetSymbolChances",
+      "address": "0x21d58f8"
+    },
+    {
+      "metadata_index": 55305,
+      "token": "0x60001c5",
+      "slot": 452,
+      "name": "Shuffle::TryGetTier",
+      "address": "0x21d5c7c"
+    },
+    {
+      "metadata_index": 55306,
+      "token": "0x60001c6",
+      "slot": 453,
+      "name": "<>c__DisplayClass6_0::.ctor",
+      "address": "0x21d5dc4"
+    },
+    {
+      "metadata_index": 55307,
+      "token": "0x60001c7",
+      "slot": 454,
+      "name": "<>c__DisplayClass6_0::<TryGetTier>b__0",
+      "address": "0x21d5dcc"
+    },
+    {
+      "metadata_index": 55308,
+      "token": "0x60001c8",
+      "slot": 455,
+      "name": "ShuffleTierData::get_Tickets",
+      "address": "0x21d5e2c"
+    },
+    {
+      "metadata_index": 55309,
+      "token": "0x60001c9",
+      "slot": 456,
+      "name": "ShuffleTierData::PickTicket",
+      "address": "0x21d5794"
+    },
+    {
+      "metadata_index": 55310,
+      "token": "0x60001ca",
+      "slot": 457,
+      "name": "ShuffleTierData::Validate",
+      "address": "0x21d5eb0"
+    },
+    {
+      "metadata_index": 55311,
+      "token": "0x60001cb",
+      "slot": 458,
+      "name": "ShuffleTierData::.ctor",
+      "address": "0x21d5f58"
+    },
+    {
+      "metadata_index": 55312,
+      "token": "0x60001cc",
+      "slot": 459,
+      "name": "SpecialUpgrades::get_WinningsMult",
+      "address": "0x21d5f60"
+    },
+    {
+      "metadata_index": 55313,
+      "token": "0x60001cd",
+      "slot": 460,
+      "name": "SpecialUpgrades::Sells",
+      "address": "0x21d6040"
+    },
+    {
+      "metadata_index": 55314,
+      "token": "0x60001ce",
+      "slot": 461,
+      "name": "SpecialUpgrades::OnBought",
+      "address": "0x21d60c4"
+    },
+    {
+      "metadata_index": 55315,
+      "token": "0x60001cf",
+      "slot": 462,
+      "name": "SpecialUpgrades::LevelUpAllTickets",
+      "address": "0x21d6168"
+    },
+    {
+      "metadata_index": 55316,
+      "token": "0x60001d0",
+      "slot": 463,
+      "name": "SpecialUpgrades::ResetTable",
+      "address": "0x21d63cc"
+    },
+    {
+      "metadata_index": 55317,
+      "token": "0x60001d1",
+      "slot": 464,
+      "name": "SpecialUpgrades::IsSupplyTicket",
+      "address": "0x21d6ae8"
+    },
+    {
+      "metadata_index": 55318,
+      "token": "0x60001d2",
+      "slot": 465,
+      "name": "SpecialUpgrades::RefreshTicketPanels",
+      "address": "0x21d6724"
+    },
+    {
+      "metadata_index": 55319,
+      "token": "0x60001d3",
+      "slot": 466,
+      "name": "SpecialUpgrades::RefreshOpenTicketMult",
+      "address": "0x21d6a3c"
+    },
+    {
+      "metadata_index": 55320,
+      "token": "0x60001d4",
+      "slot": 467,
+      "name": "TicketCombiner::get_CombineChain",
+      "address": "0x21d6be0"
+    },
+    {
+      "metadata_index": 55321,
+      "token": "0x60001d5",
+      "slot": 468,
+      "name": "TicketCombiner::get_MergeDelay",
+      "address": "0x21d6ef4"
+    },
+    {
+      "metadata_index": 55322,
+      "token": "0x60001d6",
+      "slot": 469,
+      "name": "TicketCombiner::get_PairsPerMerge",
+      "address": "0x21d700c"
+    },
+    {
+      "metadata_index": 55323,
+      "token": "0x60001d7",
+      "slot": 470,
+      "name": "TicketCombiner::Tick",
+      "address": "0x21d711c"
+    },
+    {
+      "metadata_index": 55324,
+      "token": "0x60001d8",
+      "slot": 471,
+      "name": "TicketCombiner::BuildChain",
+      "address": "0x21d6c1c"
+    },
+    {
+      "metadata_index": 55325,
+      "token": "0x60001d9",
+      "slot": 472,
+      "name": "TicketCombiner::UpgradeValue",
+      "address": "0x21d6f4c"
+    },
+    {
+      "metadata_index": 55326,
+      "token": "0x60001da",
+      "slot": 473,
+      "name": "TicketCombiner::PullTogether",
+      "address": "0x21d7170"
+    },
+    {
+      "metadata_index": 55327,
+      "token": "0x60001db",
+      "slot": 474,
+      "name": "TicketCombiner::TryCombine",
+      "address": "0x21d74d8"
+    },
+    {
+      "metadata_index": 55328,
+      "token": "0x60001dc",
+      "slot": 475,
+      "name": "TicketCombiner::FindPairs",
+      "address": "0x21d75b8"
+    },
+    {
+      "metadata_index": 55329,
+      "token": "0x60001dd",
+      "slot": 476,
+      "name": "TicketCombiner::CanCombine",
+      "address": "0x21d8000"
+    },
+    {
+      "metadata_index": 55330,
+      "token": "0x60001de",
+      "slot": 477,
+      "name": "TicketCombiner::Combine",
+      "address": "0x21d7ca8"
+    },
+    {
+      "metadata_index": 55331,
+      "token": "0x60001df",
+      "slot": 478,
+      "name": "TicketCombiner::.ctor",
+      "address": "0x21d82bc"
+    },
+    {
+      "metadata_index": 55332,
+      "token": "0x60001e0",
+      "slot": 479,
+      "name": "<>c::.cctor",
+      "address": "0x21d82dc"
+    },
+    {
+      "metadata_index": 55333,
+      "token": "0x60001e1",
+      "slot": 480,
+      "name": "<>c::.ctor",
+      "address": "0x21d8344"
+    },
+    {
+      "metadata_index": 55334,
+      "token": "0x60001e2",
+      "slot": 481,
+      "name": "<>c::<FindPairs>b__19_0",
+      "address": "0x21d834c"
+    },
+    {
+      "metadata_index": 55335,
+      "token": "0x60001e3",
+      "slot": 482,
+      "name": "BeachEnding::get_IsBeachRun",
+      "address": "0x21d835c"
+    },
+    {
+      "metadata_index": 55336,
+      "token": "0x60001e4",
+      "slot": 483,
+      "name": "BeachEnding::set_IsBeachRun",
+      "address": "0x21d8364"
+    },
+    {
+      "metadata_index": 55337,
+      "token": "0x60001e5",
+      "slot": 484,
+      "name": "BeachEnding::Awake",
+      "address": "0x21d836c"
+    },
+    {
+      "metadata_index": 55338,
+      "token": "0x60001e6",
+      "slot": 485,
+      "name": "BeachEnding::OnDestroy",
+      "address": "0x21d8388"
+    },
+    {
+      "metadata_index": 55339,
+      "token": "0x60001e7",
+      "slot": 486,
+      "name": "BeachEnding::Prepare",
+      "address": "0x21d85b4"
+    },
+    {
+      "metadata_index": 55340,
+      "token": "0x60001e8",
+      "slot": 487,
+      "name": "BeachEnding::Begin",
+      "address": "0x21d864c"
+    },
+    {
+      "metadata_index": 55341,
+      "token": "0x60001e9",
+      "slot": 488,
+      "name": "BeachEnding::Run",
+      "address": "0x21d866c"
+    },
+    {
+      "metadata_index": 55342,
+      "token": "0x60001ea",
+      "slot": 489,
+      "name": "BeachEnding::MovePhoneToBeach",
+      "address": "0x21d8700"
+    },
+    {
+      "metadata_index": 55343,
+      "token": "0x60001eb",
+      "slot": 490,
+      "name": "BeachEnding::SpawnTicket",
+      "address": "0x21d87c4"
+    },
+    {
+      "metadata_index": 55344,
+      "token": "0x60001ec",
+      "slot": 491,
+      "name": "BeachEnding::TryGetTicketSymbols",
+      "address": "0x21d8b58"
+    },
+    {
+      "metadata_index": 55345,
+      "token": "0x60001ed",
+      "slot": 492,
+      "name": "BeachEnding::OnTicketOpened",
+      "address": "0x21d8d88"
+    },
+    {
+      "metadata_index": 55346,
+      "token": "0x60001ee",
+      "slot": 493,
+      "name": "BeachEnding::OnSlotRevealed",
+      "address": "0x21d8f28"
+    },
+    {
+      "metadata_index": 55347,
+      "token": "0x60001ef",
+      "slot": 494,
+      "name": "BeachEnding::Finish",
+      "address": "0x21d9140"
+    },
+    {
+      "metadata_index": 55348,
+      "token": "0x60001f0",
+      "slot": 495,
+      "name": "BeachEnding::.ctor",
+      "address": "0x21d91f0"
+    },
+    {
+      "metadata_index": 55349,
+      "token": "0x60001f1",
+      "slot": 496,
+      "name": "<>c::.cctor",
+      "address": "0x21d922c"
+    },
+    {
+      "metadata_index": 55350,
+      "token": "0x60001f2",
+      "slot": 497,
+      "name": "<>c::.ctor",
+      "address": "0x21d9294"
+    },
+    {
+      "metadata_index": 55351,
+      "token": "0x60001f3",
+      "slot": 498,
+      "name": "<>c::<TryGetTicketSymbols>b__34_0",
+      "address": "0x21d929c"
+    },
+    {
+      "metadata_index": 55352,
+      "token": "0x60001f4",
+      "slot": 499,
+      "name": "<>c__DisplayClass31_0::.ctor",
+      "address": "0x21d92f0"
+    },
+    {
+      "metadata_index": 55353,
+      "token": "0x60001f5",
+      "slot": 500,
+      "name": "<>c__DisplayClass31_0::<Run>b__0",
+      "address": "0x21d92f8"
+    },
+    {
+      "metadata_index": 55354,
+      "token": "0x60001f6",
+      "slot": 501,
+      "name": "<>c__DisplayClass31_0::<Run>b__1",
+      "address": "0x21d9304"
+    },
+    {
+      "metadata_index": 55355,
+      "token": "0x60001f7",
+      "slot": 502,
+      "name": "<Finish>d__37::.ctor",
+      "address": "0x21d91c8"
+    },
+    {
+      "metadata_index": 55356,
+      "token": "0x60001f8",
+      "slot": 503,
+      "name": "<Finish>d__37::System.IDisposable.Dispose",
+      "address": "0x21d930c"
+    },
+    {
+      "metadata_index": 55357,
+      "token": "0x60001f9",
+      "slot": 504,
+      "name": "<Finish>d__37::MoveNext",
+      "address": "0x21d9310"
+    },
+    {
+      "metadata_index": 55358,
+      "token": "0x60001fa",
+      "slot": 505,
+      "name": "<Finish>d__37::System.Collections.Generic.IEnumerator<System.Object>.get_Current",
+      "address": "0x21d9738"
+    },
+    {
+      "metadata_index": 55359,
+      "token": "0x60001fb",
+      "slot": 506,
+      "name": "<Finish>d__37::System.Collections.IEnumerator.Reset",
+      "address": "0x21d9740"
+    },
+    {
+      "metadata_index": 55360,
+      "token": "0x60001fc",
+      "slot": 507,
+      "name": "<Finish>d__37::System.Collections.IEnumerator.get_Current",
+      "address": "0x21d9778"
+    },
+    {
+      "metadata_index": 55361,
+      "token": "0x60001fd",
+      "slot": 508,
+      "name": "<Run>d__31::.ctor",
+      "address": "0x21d86d8"
+    },
+    {
+      "metadata_index": 55362,
+      "token": "0x60001fe",
+      "slot": 509,
+      "name": "<Run>d__31::System.IDisposable.Dispose",
+      "address": "0x21d9780"
+    },
+    {
+      "metadata_index": 55363,
+      "token": "0x60001ff",
+      "slot": 510,
+      "name": "<Run>d__31::MoveNext",
+      "address": "0x21d9784"
+    },
+    {
+      "metadata_index": 55364,
+      "token": "0x6000200",
+      "slot": 511,
+      "name": "<Run>d__31::System.Collections.Generic.IEnumerator<System.Object>.get_Current",
+      "address": "0x21da0cc"
+    },
+    {
+      "metadata_index": 55365,
+      "token": "0x6000201",
+      "slot": 512,
+      "name": "<Run>d__31::System.Collections.IEnumerator.Reset",
+      "address": "0x21da0d4"
+    },
+    {
+      "metadata_index": 55366,
+      "token": "0x6000202",
+      "slot": 513,
+      "name": "<Run>d__31::System.Collections.IEnumerator.get_Current",
+      "address": "0x21da10c"
+    },
+    {
+      "metadata_index": 55367,
+      "token": "0x6000203",
+      "slot": 514,
+      "name": "EndingManager::get_IsEnding",
+      "address": "0x21da114"
+    },
+    {
+      "metadata_index": 55368,
+      "token": "0x6000204",
+      "slot": 515,
+      "name": "EndingManager::set_IsEnding",
+      "address": "0x21da11c"
+    },
+    {
+      "metadata_index": 55369,
+      "token": "0x6000205",
+      "slot": 516,
+      "name": "EndingManager::get_DisableScratching",
+      "address": "0x21da124"
+    },
+    {
+      "metadata_index": 55370,
+      "token": "0x6000206",
+      "slot": 517,
+      "name": "EndingManager::set_DisableScratching",
+      "address": "0x21da12c"
+    },
+    {
+      "metadata_index": 55371,
+      "token": "0x6000207",
+      "slot": 518,
+      "name": "EndingManager::get_CurrentSlot",
+      "address": "0x21da134"
+    },
+    {
+      "metadata_index": 55372,
+      "token": "0x6000208",
+      "slot": 519,
+      "name": "EndingManager::get_IsScratchingSlot",
+      "address": "0x21da13c"
+    },
+    {
+      "metadata_index": 55373,
+      "token": "0x6000209",
+      "slot": 520,
+      "name": "EndingManager::get_Beach",
+      "address": "0x21da1b4"
+    },
+    {
+      "metadata_index": 55374,
+      "token": "0x600020a",
+      "slot": 521,
+      "name": "EndingManager::get_MapCallPending",
+      "address": "0x21da1bc"
+    },
+    {
+      "metadata_index": 55375,
+      "token": "0x600020b",
+      "slot": 522,
+      "name": "EndingManager::Start",
+      "address": "0x21da280"
+    },
+    {
+      "metadata_index": 55376,
+      "token": "0x600020c",
+      "slot": 523,
+      "name": "EndingManager::OnDestroy",
+      "address": "0x21da314"
+    },
+    {
+      "metadata_index": 55377,
+      "token": "0x600020d",
+      "slot": 524,
+      "name": "EndingManager::LoadData",
+      "address": "0x21da500"
+    },
+    {
+      "metadata_index": 55378,
+      "token": "0x600020e",
+      "slot": 525,
+      "name": "EndingManager::OnJackpot",
+      "address": "0x21da654"
+    },
+    {
+      "metadata_index": 55379,
+      "token": "0x600020f",
+      "slot": 526,
+      "name": "EndingManager::QueueMapCall",
+      "address": "0x21da51c"
+    },
+    {
+      "metadata_index": 55380,
+      "token": "0x6000210",
+      "slot": 527,
+      "name": "EndingManager::Update",
+      "address": "0x21da7a8"
+    },
+    {
+      "metadata_index": 55381,
+      "token": "0x6000211",
+      "slot": 528,
+      "name": "EndingManager::StartEndingDialogue",
+      "address": "0x21dabec"
+    },
+    {
+      "metadata_index": 55382,
+      "token": "0x6000212",
+      "slot": 529,
+      "name": "EndingManager::EnableEndingCashOut",
+      "address": "0x21daf54"
+    },
+    {
+      "metadata_index": 55383,
+      "token": "0x6000213",
+      "slot": 530,
+      "name": "EndingManager::OnTicketCashedOut",
+      "address": "0x21db14c"
+    },
+    {
+      "metadata_index": 55384,
+      "token": "0x6000214",
+      "slot": 531,
+      "name": "EndingManager::StartEnding",
+      "address": "0x21db38c"
+    },
+    {
+      "metadata_index": 55385,
+      "token": "0x6000215",
+      "slot": 532,
+      "name": "EndingManager::UpdateSlot",
+      "address": "0x21dba00"
+    },
+    {
+      "metadata_index": 55386,
+      "token": "0x6000216",
+      "slot": 533,
+      "name": "EndingManager::OnSlotScratched",
+      "address": "0x21dbbe8"
+    },
+    {
+      "metadata_index": 55387,
+      "token": "0x6000217",
+      "slot": 534,
+      "name": "EndingManager::DoStartCredits",
+      "address": "0x21dbe08"
+    },
+    {
+      "metadata_index": 55388,
+      "token": "0x6000218",
+      "slot": 535,
+      "name": "EndingManager::StartBeachCredits",
+      "address": "0x21da080"
+    },
+    {
+      "metadata_index": 55389,
+      "token": "0x6000219",
+      "slot": 536,
+      "name": "EndingManager::RollCredits",
+      "address": "0x21dbf08"
+    },
+    {
+      "metadata_index": 55390,
+      "token": "0x600021a",
+      "slot": 537,
+      "name": "EndingManager::InitNextSlot",
+      "address": "0x21dbe74"
+    },
+    {
+      "metadata_index": 55391,
+      "token": "0x600021b",
+      "slot": 538,
+      "name": "EndingManager::ShowFinalTimeScreen",
+      "address": "0x21dc144"
+    },
+    {
+      "metadata_index": 55392,
+      "token": "0x600021c",
+      "slot": 539,
+      "name": "EndingManager::GotAllJackpots",
+      "address": "0x21dc568"
+    },
+    {
+      "metadata_index": 55393,
+      "token": "0x600021d",
+      "slot": 540,
+      "name": "EndingManager::OnSecondEndingStarted",
+      "address": "0x21dc7f4"
+    },
+    {
+      "metadata_index": 55394,
+      "token": "0x600021e",
+      "slot": 541,
+      "name": "EndingManager::HideTableObjects",
+      "address": "0x21db8cc"
+    },
+    {
+      "metadata_index": 55395,
+      "token": "0x600021f",
+      "slot": 542,
+      "name": "EndingManager::HideEndingScene",
+      "address": "0x21da084"
+    },
+    {
+      "metadata_index": 55396,
+      "token": "0x6000220",
+      "slot": 543,
+      "name": "EndingManager::HideCredits",
+      "address": "0x21da0a0"
+    },
+    {
+      "metadata_index": 55397,
+      "token": "0x6000221",
+      "slot": 544,
+      "name": "EndingManager::ShowFinalTimeOverBlack",
+      "address": "0x21d95d0"
+    },
+    {
+      "metadata_index": 55398,
+      "token": "0x6000222",
+      "slot": 545,
+      "name": "EndingManager::ResetCursorAndScratching",
+      "address": "0x21d9ec4"
+    },
+    {
+      "metadata_index": 55399,
+      "token": "0x6000223",
+      "slot": 546,
+      "name": "EndingManager::UpdateCursor",
+      "address": "0x21dbaf4"
+    },
+    {
+      "metadata_index": 55400,
+      "token": "0x6000224",
+      "slot": 547,
+      "name": "EndingManager::DoShockwave",
+      "address": "0x21db2a8"
+    },
+    {
+      "metadata_index": 55401,
+      "token": "0x6000225",
+      "slot": 548,
+      "name": "EndingManager::GetFinalChanceWinChance",
+      "address": "0x21dcdf8"
+    },
+    {
+      "metadata_index": 55402,
+      "token": "0x6000226",
+      "slot": 549,
+      "name": "EndingManager::CheckSpawnFinalChanceWin",
+      "address": "0x21dcfc0"
+    },
+    {
+      "metadata_index": 55403,
+      "token": "0x6000227",
+      "slot": 550,
+      "name": "EndingManager::.ctor",
+      "address": "0x21dd15c"
+    },
+    {
+      "metadata_index": 55404,
+      "token": "0x6000228",
+      "slot": 551,
+      "name": "EndingManager::<Start>b__57_2",
+      "address": "0x21dd1bc"
+    },
+    {
+      "metadata_index": 55405,
+      "token": "0x6000229",
+      "slot": 552,
+      "name": "EndingManager::<Start>b__57_3",
+      "address": "0x21dd274"
+    },
+    {
+      "metadata_index": 55406,
+      "token": "0x600022a",
+      "slot": 553,
+      "name": "EndingManager::<StartEndingDialogue>b__63_0",
+      "address": "0x21dd3a8"
+    },
+    {
+      "metadata_index": 55407,
+      "token": "0x600022b",
+      "slot": 554,
+      "name": "EndingManager::<StartEndingDialogue>b__63_1",
+      "address": "0x21dd3b0"
+    },
+    {
+      "metadata_index": 55408,
+      "token": "0x600022c",
+      "slot": 555,
+      "name": "<>c::.cctor",
+      "address": "0x21dd3b8"
+    },
+    {
+      "metadata_index": 55409,
+      "token": "0x600022d",
+      "slot": 556,
+      "name": "<>c::.ctor",
+      "address": "0x21dd420"
+    },
+    {
+      "metadata_index": 55410,
+      "token": "0x600022e",
+      "slot": 557,
+      "name": "<>c::<Start>b__57_0",
+      "address": "0x21dd428"
+    },
+    {
+      "metadata_index": 55411,
+      "token": "0x600022f",
+      "slot": 558,
+      "name": "<>c::<Start>b__57_1",
+      "address": "0x21dd484"
+    },
+    {
+      "metadata_index": 55412,
+      "token": "0x6000230",
+      "slot": 559,
+      "name": "<>c::<GotAllJackpots>b__74_0",
+      "address": "0x21dd548"
+    },
+    {
+      "metadata_index": 55413,
+      "token": "0x6000231",
+      "slot": 560,
+      "name": "<>c::<GotAllJackpots>b__74_1",
+      "address": "0x21dd584"
+    },
+    {
+      "metadata_index": 55414,
+      "token": "0x6000232",
+      "slot": 561,
+      "name": "<>c::<GotAllJackpots>b__74_2",
+      "address": "0x21dd614"
+    },
+    {
+      "metadata_index": 55415,
+      "token": "0x6000233",
+      "slot": 562,
+      "name": "<>c__DisplayClass61_0::.ctor",
+      "address": "0x21da7a0"
+    },
+    {
+      "metadata_index": 55416,
+      "token": "0x6000234",
+      "slot": 563,
+      "name": "<>c__DisplayClass61_0::<QueueMapCall>b__0",
+      "address": "0x21dd6a4"
+    },
+    {
+      "metadata_index": 55417,
+      "token": "0x6000235",
+      "slot": 564,
+      "name": "<>c__DisplayClass71_0::.ctor",
+      "address": "0x21dc114"
+    },
+    {
+      "metadata_index": 55418,
+      "token": "0x6000236",
+      "slot": 565,
+      "name": "<>c__DisplayClass71_0::<RollCredits>b__0",
+      "address": "0x21dd8cc"
+    },
+    {
+      "metadata_index": 55419,
+      "token": "0x6000237",
+      "slot": 566,
+      "name": "<DoStartCredits>d__69::.ctor",
+      "address": "0x21dbee0"
+    },
+    {
+      "metadata_index": 55420,
+      "token": "0x6000238",
+      "slot": 567,
+      "name": "<DoStartCredits>d__69::System.IDisposable.Dispose",
+      "address": "0x21dd90c"
+    },
+    {
+      "metadata_index": 55421,
+      "token": "0x6000239",
+      "slot": 568,
+      "name": "<DoStartCredits>d__69::MoveNext",
+      "address": "0x21dd910"
+    },
+    {
+      "metadata_index": 55422,
+      "token": "0x600023a",
+      "slot": 569,
+      "name": "<DoStartCredits>d__69::System.Collections.Generic.IEnumerator<System.Object>.get_Current",
+      "address": "0x21dda48"
+    },
+    {
+      "metadata_index": 55423,
+      "token": "0x600023b",
+      "slot": 570,
+      "name": "<DoStartCredits>d__69::System.Collections.IEnumerator.Reset",
+      "address": "0x21dda50"
+    },
+    {
+      "metadata_index": 55424,
+      "token": "0x600023c",
+      "slot": 571,
+      "name": "<DoStartCredits>d__69::System.Collections.IEnumerator.get_Current",
+      "address": "0x21dda88"
+    },
+    {
+      "metadata_index": 55425,
+      "token": "0x600023d",
+      "slot": 572,
+      "name": "<InitNextSlot>d__72::.ctor",
+      "address": "0x21dc11c"
+    },
+    {
+      "metadata_index": 55426,
+      "token": "0x600023e",
+      "slot": 573,
+      "name": "<InitNextSlot>d__72::System.IDisposable.Dispose",
+      "address": "0x21dda90"
+    },
+    {
+      "metadata_index": 55427,
+      "token": "0x600023f",
+      "slot": 574,
+      "name": "<InitNextSlot>d__72::MoveNext",
+      "address": "0x21dda94"
+    },
+    {
+      "metadata_index": 55428,
+      "token": "0x6000240",
+      "slot": 575,
+      "name": "<InitNextSlot>d__72::System.Collections.Generic.IEnumerator<System.Object>.get_Current",
+      "address": "0x21ddb80"
+    },
+    {
+      "metadata_index": 55429,
+      "token": "0x6000241",
+      "slot": 576,
+      "name": "<InitNextSlot>d__72::System.Collections.IEnumerator.Reset",
+      "address": "0x21ddb88"
+    },
+    {
+      "metadata_index": 55430,
+      "token": "0x6000242",
+      "slot": 577,
+      "name": "<InitNextSlot>d__72::System.Collections.IEnumerator.get_Current",
+      "address": "0x21ddbc0"
+    },
+    {
+      "metadata_index": 55431,
+      "token": "0x6000243",
+      "slot": 578,
+      "name": "<Start>d__57::.ctor",
+      "address": "0x21da2ec"
+    },
+    {
+      "metadata_index": 55432,
+      "token": "0x6000244",
+      "slot": 579,
+      "name": "<Start>d__57::System.IDisposable.Dispose",
+      "address": "0x21ddbc8"
+    },
+    {
+      "metadata_index": 55433,
+      "token": "0x6000245",
+      "slot": 580,
+      "name": "<Start>d__57::MoveNext",
+      "address": "0x21ddbcc"
+    },
+    {
+      "metadata_index": 55434,
+      "token": "0x6000246",
+      "slot": 581,
+      "name": "<Start>d__57::System.Collections.Generic.IEnumerator<System.Object>.get_Current",
+      "address": "0x21de448"
+    },
+    {
+      "metadata_index": 55435,
+      "token": "0x6000247",
+      "slot": 582,
+      "name": "<Start>d__57::System.Collections.IEnumerator.Reset",
+      "address": "0x21de450"
+    },
+    {
+      "metadata_index": 55436,
+      "token": "0x6000248",
+      "slot": 583,
+      "name": "<Start>d__57::System.Collections.IEnumerator.get_Current",
+      "address": "0x21de488"
+    },
+    {
+      "metadata_index": 55437,
+      "token": "0x6000249",
+      "slot": 584,
+      "name": "KeepUniformScale::LateUpdate",
+      "address": "0x21de490"
+    },
+    {
+      "metadata_index": 55438,
+      "token": "0x600024a",
+      "slot": 585,
+      "name": "KeepUniformScale::.ctor",
+      "address": "0x21de508"
+    },
+    {
+      "metadata_index": 55439,
+      "token": "0x600024b",
+      "slot": 586,
+      "name": "SecondEnding::Update",
+      "address": "0x21de510"
+    },
+    {
+      "metadata_index": 55440,
+      "token": "0x600024c",
+      "slot": 587,
+      "name": "SecondEnding::Arm",
+      "address": "0x21db134"
+    },
+    {
+      "metadata_index": 55441,
+      "token": "0x600024d",
+      "slot": 588,
+      "name": "SecondEnding::Disarm",
+      "address": "0x21db144"
+    },
+    {
+      "metadata_index": 55442,
+      "token": "0x600024e",
+      "slot": 589,
+      "name": "SecondEnding::Run",
+      "address": "0x21de568"
+    },
+    {
+      "metadata_index": 55443,
+      "token": "0x600024f",
+      "slot": 590,
+      "name": "SecondEnding::.ctor",
+      "address": "0x21de5fc"
+    },
+    {
+      "metadata_index": 55444,
+      "token": "0x6000250",
+      "slot": 591,
+      "name": "SecondEnding::<Run>b__15_0",
+      "address": "0x21de614"
+    },
+    {
+      "metadata_index": 55445,
+      "token": "0x6000251",
+      "slot": 592,
+      "name": "SecondEnding::<Run>b__15_1",
+      "address": "0x21de62c"
+    },
+    {
+      "metadata_index": 55446,
+      "token": "0x6000252",
+      "slot": 593,
+      "name": "SecondEnding::<Run>b__15_2",
+      "address": "0x21de644"
+    },
+    {
+      "metadata_index": 55447,
+      "token": "0x6000253",
+      "slot": 594,
+      "name": "<Run>d__15::.ctor",
+      "address": "0x21de5d4"
+    },
+    {
+      "metadata_index": 55448,
+      "token": "0x6000254",
+      "slot": 595,
+      "name": "<Run>d__15::System.IDisposable.Dispose",
+      "address": "0x21de658"
+    },
+    {
+      "metadata_index": 55449,
+      "token": "0x6000255",
+      "slot": 596,
+      "name": "<Run>d__15::MoveNext",
+      "address": "0x21de65c"
+    },
+    {
+      "metadata_index": 55450,
+      "token": "0x6000256",
+      "slot": 597,
+      "name": "<Run>d__15::System.Collections.Generic.IEnumerator<System.Object>.get_Current",
+      "address": "0x21deb40"
+    },
+    {
+      "metadata_index": 55451,
+      "token": "0x6000257",
+      "slot": 598,
+      "name": "<Run>d__15::System.Collections.IEnumerator.Reset",
+      "address": "0x21deb48"
+    },
+    {
+      "metadata_index": 55452,
+      "token": "0x6000258",
+      "slot": 599,
+      "name": "<Run>d__15::System.Collections.IEnumerator.get_Current",
+      "address": "0x21deb80"
+    },
+    {
+      "metadata_index": 55453,
+      "token": "0x6000259",
+      "slot": 600,
+      "name": "SmoothShake::Start",
+      "address": "0x21deb88"
+    },
+    {
+      "metadata_index": 55454,
+      "token": "0x600025a",
+      "slot": 601,
+      "name": "SmoothShake::Update",
+      "address": "0x21debd0"
+    },
+    {
+      "metadata_index": 55455,
+      "token": "0x600025b",
+      "slot": 602,
+      "name": "SmoothShake::ApplyShake",
+      "address": "0x21ded88"
+    },
+    {
+      "metadata_index": 55456,
+      "token": "0x600025c",
+      "slot": 603,
+      "name": "SmoothShake::.ctor",
+      "address": "0x21dee54"
+    },
+    {
+      "metadata_index": 55457,
+      "token": "0x600025d",
+      "slot": 604,
+      "name": "SuperFinalChance::get_SettledResult",
+      "address": "0x21dee78"
+    },
+    {
+      "metadata_index": 55458,
+      "token": "0x600025e",
+      "slot": 605,
+      "name": "SuperFinalChance::set_SettledResult",
+      "address": "0x21deee0"
+    },
+    {
+      "metadata_index": 55459,
+      "token": "0x600025f",
+      "slot": 606,
+      "name": "SuperFinalChance::Start",
+      "address": "0x21def4c"
+    },
+    {
+      "metadata_index": 55460,
+      "token": "0x6000260",
+      "slot": 607,
+      "name": "SuperFinalChance::OnEyeOpen",
+      "address": "0x21df074"
+    },
+    {
+      "metadata_index": 55461,
+      "token": "0x6000261",
+      "slot": 608,
+      "name": "SuperFinalChance::SetCashOutButtonWin",
+      "address": "0x21df0d8"
+    },
+    {
+      "metadata_index": 55462,
+      "token": "0x6000262",
+      "slot": 609,
+      "name": "SuperFinalChance::Claim",
+      "address": "0x21df134"
+    },
+    {
+      "metadata_index": 55463,
+      "token": "0x6000263",
+      "slot": 610,
+      "name": "SuperFinalChance::TryGetSettledSymbols",
+      "address": "0x21df1c8"
+    },
+    {
+      "metadata_index": 55464,
+      "token": "0x6000264",
+      "slot": 611,
+      "name": "SuperFinalChance::.ctor",
+      "address": "0x21df408"
+    },
+    {
+      "metadata_index": 55465,
+      "token": "0x6000265",
+      "slot": 612,
+      "name": "SuperFinalChance::<Start>b__14_0",
+      "address": "0x21df418"
+    },
+    {
+      "metadata_index": 55466,
+      "token": "0x6000266",
+      "slot": 613,
+      "name": "<>c__DisplayClass18_0::.ctor",
+      "address": "0x21df400"
+    },
+    {
+      "metadata_index": 55467,
+      "token": "0x6000267",
+      "slot": 614,
+      "name": "<>c__DisplayClass18_0::<TryGetSettledSymbols>b__0",
+      "address": "0x21df4e8"
+    },
+    {
+      "metadata_index": 55468,
+      "token": "0x6000268",
+      "slot": 615,
+      "name": "AnalyticsManager::get_initialized",
+      "address": "0x21df508"
+    },
+    {
+      "metadata_index": 55469,
+      "token": "0x6000269",
+      "slot": 616,
+      "name": "AnalyticsManager::set_initialized",
+      "address": "0x21df510"
+    },
+    {
+      "metadata_index": 55470,
+      "token": "0x600026a",
+      "slot": 617,
+      "name": "AnalyticsManager::Start",
+      "address": "0x21df518"
+    },
+    {
+      "metadata_index": 55471,
+      "token": "0x600026b",
+      "slot": 618,
+      "name": "AnalyticsManager::SetAnalyticsEnabled",
+      "address": "0x21df5c0"
+    },
+    {
+      "metadata_index": 55472,
+      "token": "0x600026c",
+      "slot": 619,
+      "name": "AnalyticsManager::TrackPlayPassStatus",
+      "address": "0x21df6dc"
+    },
+    {
+      "metadata_index": 55473,
+      "token": "0x600026d",
+      "slot": 620,
+      "name": "AnalyticsManager::.ctor",
+      "address": "0x21df82c"
+    },
+    {
+      "metadata_index": 55474,
+      "token": "0x600026e",
+      "slot": 621,
+      "name": "<Start>d__4::MoveNext",
+      "address": "0x21df874"
+    },
+    {
+      "metadata_index": 55475,
+      "token": "0x600026f",
+      "slot": 622,
+      "name": "<Start>d__4::SetStateMachine",
+      "address": "0x21dfb84"
+    },
+    {
+      "metadata_index": 55476,
+      "token": "0x6000270",
+      "slot": 623,
+      "name": "AnimationEvent::OnAnimationEvent",
+      "address": "0x21dfb90"
+    },
+    {
+      "metadata_index": 55477,
+      "token": "0x6000271",
+      "slot": 624,
+      "name": "AnimationEvent::.ctor",
+      "address": "0x21dfba4"
+    },
+    {
+      "metadata_index": 55478,
+      "token": "0x6000272",
+      "slot": 625,
+      "name": "AudioManager::Start",
+      "address": "0x21dfbac"
+    },
+    {
+      "metadata_index": 55479,
+      "token": "0x6000273",
+      "slot": 626,
+      "name": "AudioManager::PlaySound",
+      "address": "0x21d50c8"
+    },
+    {
+      "metadata_index": 55480,
+      "token": "0x6000274",
+      "slot": 627,
+      "name": "AudioManager::PlaySound",
+      "address": "0x21dea98"
+    },
+    {
+      "metadata_index": 55481,
+      "token": "0x6000275",
+      "slot": 628,
+      "name": "AudioManager::PlayRandomPitchSound",
+      "address": "0x21d818c"
+    },
+    {
+      "metadata_index": 55482,
+      "token": "0x6000276",
+      "slot": 629,
+      "name": "AudioManager::PlayRewardSound",
+      "address": "0x21dff98"
+    },
+    {
+      "metadata_index": 55483,
+      "token": "0x6000277",
+      "slot": 630,
+      "name": "AudioManager::PlayLoseSound",
+      "address": "0x21e00c0"
+    },
+    {
+      "metadata_index": 55484,
+      "token": "0x6000278",
+      "slot": 631,
+      "name": "AudioManager::ResetRewardSound",
+      "address": "0x21e0238"
+    },
+    {
+      "metadata_index": 55485,
+      "token": "0x6000279",
+      "slot": 632,
+      "name": "AudioManager::ResetLoseSound",
+      "address": "0x21e0240"
+    },
+    {
+      "metadata_index": 55486,
+      "token": "0x600027a",
+      "slot": 633,
+      "name": "AudioManager::GetAudioFromID",
+      "address": "0x21dfe60"
+    },
+    {
+      "metadata_index": 55487,
+      "token": "0x600027b",
+      "slot": 634,
+      "name": "AudioManager::PlaySoundDelayed",
+      "address": "0x21e0248"
+    },
+    {
+      "metadata_index": 55488,
+      "token": "0x600027c",
+      "slot": 635,
+      "name": "AudioManager::DoPlayDelayed",
+      "address": "0x21e0268"
+    },
+    {
+      "metadata_index": 55489,
+      "token": "0x600027d",
+      "slot": 636,
+      "name": "AudioManager::.ctor",
+      "address": "0x21e0330"
+    },
+    {
+      "metadata_index": 55490,
+      "token": "0x600027e",
+      "slot": 637,
+      "name": "<DoPlayDelayed>d__19::.ctor",
+      "address": "0x21e0308"
+    },
+    {
+      "metadata_index": 55491,
+      "token": "0x600027f",
+      "slot": 638,
+      "name": "<DoPlayDelayed>d__19::System.IDisposable.Dispose",
+      "address": "0x21e042c"
+    },
+    {
+      "metadata_index": 55492,
+      "token": "0x6000280",
+      "slot": 639,
+      "name": "<DoPlayDelayed>d__19::MoveNext",
+      "address": "0x21e0430"
+    },
+    {
+      "metadata_index": 55493,
+      "token": "0x6000281",
+      "slot": 640,
+      "name": "<DoPlayDelayed>d__19::System.Collections.Generic.IEnumerator<System.Object>.get_Current",
+      "address": "0x21e0504"
+    },
+    {
+      "metadata_index": 55494,
+      "token": "0x6000282",
+      "slot": 641,
+      "name": "<DoPlayDelayed>d__19::System.Collections.IEnumerator.Reset",
+      "address": "0x21e050c"
+    },
+    {
+      "metadata_index": 55495,
+      "token": "0x6000283",
+      "slot": 642,
+      "name": "<DoPlayDelayed>d__19::System.Collections.IEnumerator.get_Current",
+      "address": "0x21e0544"
+    },
+    {
+      "metadata_index": 55496,
+      "token": "0x6000284",
+      "slot": 643,
+      "name": "BigNumFormatter::ToFormattedString",
+      "address": "0x21dc47c"
+    },
+    {
+      "metadata_index": 55497,
+      "token": "0x6000285",
+      "slot": 644,
+      "name": "BigNumFormatter::GetNumString",
+      "address": "0x21e054c"
+    },
+    {
+      "metadata_index": 55498,
+      "token": "0x6000286",
+      "slot": 645,
+      "name": "CameraZoomToFit::get_Focus",
+      "address": "0x21e0c90"
+    },
+    {
+      "metadata_index": 55499,
+      "token": "0x6000287",
+      "slot": 646,
+      "name": "CameraZoomToFit::get_RestOrthoSize",
+      "address": "0x21e0c98"
+    },
+    {
+      "metadata_index": 55500,
+      "token": "0x6000288",
+      "slot": 647,
+      "name": "CameraZoomToFit::get_HudRect",
+      "address": "0x21e0ca0"
+    },
+    {
+      "metadata_index": 55501,
+      "token": "0x6000289",
+      "slot": 648,
+      "name": "CameraZoomToFit::get_RestBottom",
+      "address": "0x21e0cac"
+    },
+    {
+      "metadata_index": 55502,
+      "token": "0x600028a",
+      "slot": 649,
+      "name": "CameraZoomToFit::get_Zoom",
+      "address": "0x21e0cbc"
+    },
+    {
+      "metadata_index": 55503,
+      "token": "0x600028b",
+      "slot": 650,
+      "name": "CameraZoomToFit::get_ViewShift",
+      "address": "0x21e0cf0"
+    },
+    {
+      "metadata_index": 55504,
+      "token": "0x600028c",
+      "slot": 651,
+      "name": "CameraZoomToFit::Awake",
+      "address": "0x21e0d90"
+    },
+    {
+      "metadata_index": 55505,
+      "token": "0x600028d",
+      "slot": 652,
+      "name": "CameraZoomToFit::Start",
+      "address": "0x21e0e88"
+    },
+    {
+      "metadata_index": 55506,
+      "token": "0x600028e",
+      "slot": 653,
+      "name": "CameraZoomToFit::OnDestroy",
+      "address": "0x21e1290"
+    },
+    {
+      "metadata_index": 55507,
+      "token": "0x600028f",
+      "slot": 654,
+      "name": "CameraZoomToFit::LateUpdate",
+      "address": "0x21e15a8"
+    },
+    {
+      "metadata_index": 55508,
+      "token": "0x6000290",
+      "slot": 655,
+      "name": "CameraZoomToFit::ResetZoom",
+      "address": "0x21daf24"
+    },
+    {
+      "metadata_index": 55509,
+      "token": "0x6000291",
+      "slot": 656,
+      "name": "CameraZoomToFit::RefitTicket",
+      "address": "0x21e1b44"
+    },
+    {
+      "metadata_index": 55510,
+      "token": "0x6000292",
+      "slot": 657,
+      "name": "CameraZoomToFit::FocusSuperJackpot",
+      "address": "0x21e1b74"
+    },
+    {
+      "metadata_index": 55511,
+      "token": "0x6000293",
+      "slot": 658,
+      "name": "CameraZoomToFit::RestoreFromSuperJackpot",
+      "address": "0x21e1dc8"
+    },
+    {
+      "metadata_index": 55512,
+      "token": "0x6000294",
+      "slot": 659,
+      "name": "CameraZoomToFit::FocusTicket",
+      "address": "0x21dd824"
+    },
+    {
+      "metadata_index": 55513,
+      "token": "0x6000295",
+      "slot": 660,
+      "name": "CameraZoomToFit::OnTicketOpened",
+      "address": "0x21e1eb4"
+    },
+    {
+      "metadata_index": 55514,
+      "token": "0x6000296",
+      "slot": 661,
+      "name": "CameraZoomToFit::OnZoomSettingChanged",
+      "address": "0x21e1f64"
+    },
+    {
+      "metadata_index": 55515,
+      "token": "0x6000297",
+      "slot": 662,
+      "name": "CameraZoomToFit::OnFinalChanceScratched",
+      "address": "0x21e1fac"
+    },
+    {
+      "metadata_index": 55516,
+      "token": "0x6000298",
+      "slot": 663,
+      "name": "CameraZoomToFit::UpdateRestView",
+      "address": "0x21e1124"
+    },
+    {
+      "metadata_index": 55517,
+      "token": "0x6000299",
+      "slot": 664,
+      "name": "CameraZoomToFit::FitRestView",
+      "address": "0x21e1fdc"
+    },
+    {
+      "metadata_index": 55518,
+      "token": "0x600029a",
+      "slot": 665,
+      "name": "CameraZoomToFit::FitTableBetweenPanels",
+      "address": "0x21e2310"
+    },
+    {
+      "metadata_index": 55519,
+      "token": "0x600029b",
+      "slot": 666,
+      "name": "CameraZoomToFit::FitDesignedView",
+      "address": "0x21e2210"
+    },
+    {
+      "metadata_index": 55520,
+      "token": "0x600029c",
+      "slot": 667,
+      "name": "CameraZoomToFit::GetTopClearance",
+      "address": "0x21e29dc"
+    },
+    {
+      "metadata_index": 55521,
+      "token": "0x600029d",
+      "slot": 668,
+      "name": "CameraZoomToFit::GetLegsSnap",
+      "address": "0x21e2d1c"
+    },
+    {
+      "metadata_index": 55522,
+      "token": "0x600029e",
+      "slot": 669,
+      "name": "CameraZoomToFit::UpdateGadgetBounds",
+      "address": "0x21e2484"
+    },
+    {
+      "metadata_index": 55523,
+      "token": "0x600029f",
+      "slot": 670,
+      "name": "CameraZoomToFit::AreasMatch",
+      "address": "0x21e2f88"
+    },
+    {
+      "metadata_index": 55524,
+      "token": "0x60002a0",
+      "slot": 671,
+      "name": "CameraZoomToFit::StretchBackgrounds",
+      "address": "0x21e216c"
+    },
+    {
+      "metadata_index": 55525,
+      "token": "0x60002a1",
+      "slot": 672,
+      "name": "CameraZoomToFit::UpdateFocus",
+      "address": "0x21e15d8"
+    },
+    {
+      "metadata_index": 55526,
+      "token": "0x60002a2",
+      "slot": 673,
+      "name": "CameraZoomToFit::HasAvailableTicket",
+      "address": "0x21e30dc"
+    },
+    {
+      "metadata_index": 55527,
+      "token": "0x60002a3",
+      "slot": 674,
+      "name": "CameraZoomToFit::UpdateTarget",
+      "address": "0x21e1230"
+    },
+    {
+      "metadata_index": 55528,
+      "token": "0x60002a4",
+      "slot": 675,
+      "name": "CameraZoomToFit::FitTicket",
+      "address": "0x21e17b0"
+    },
+    {
+      "metadata_index": 55529,
+      "token": "0x60002a5",
+      "slot": 676,
+      "name": "CameraZoomToFit::MoveCamera",
+      "address": "0x21e1980"
+    },
+    {
+      "metadata_index": 55530,
+      "token": "0x60002a6",
+      "slot": 677,
+      "name": "CameraZoomToFit::StartTransition",
+      "address": "0x21e1be4"
+    },
+    {
+      "metadata_index": 55531,
+      "token": "0x60002a7",
+      "slot": 678,
+      "name": "CameraZoomToFit::PixelsPerUnit",
+      "address": "0x21e0d64"
+    },
+    {
+      "metadata_index": 55532,
+      "token": "0x60002a8",
+      "slot": 679,
+      "name": "CameraZoomToFit::.ctor",
+      "address": "0x21e3398"
+    },
+    {
+      "metadata_index": 55533,
+      "token": "0x60002a9",
+      "slot": 680,
+      "name": "CameraZoomToFit::<StartTransition>b__75_0",
+      "address": "0x21e3520"
+    },
+    {
+      "metadata_index": 55534,
+      "token": "0x60002aa",
+      "slot": 681,
+      "name": "CameraZoomToFit::<StartTransition>b__75_1",
+      "address": "0x21e3528"
+    },
+    {
+      "metadata_index": 55535,
+      "token": "0x60002ab",
+      "slot": 682,
+      "name": "RestView::.ctor",
+      "address": "0x21e0e74"
+    },
+    {
+      "metadata_index": 55536,
+      "token": "0x60002ac",
+      "slot": 683,
+      "name": "RestView::ScreenToWorld",
+      "address": "0x21e2d50"
+    },
+    {
+      "metadata_index": 55537,
+      "token": "0x60002ad",
+      "slot": 684,
+      "name": "RestView::Matches",
+      "address": "0x21e2dd8"
+    },
+    {
       "metadata_index": 55538,
       "token": "0x60002ae",
       "slot": 685,
@@ -39,6 +4834,69 @@
       "token": "0x60002b0",
       "slot": 687,
       "name": "CoroutineExtensions::Pump",
+      "address": "0x0"
+    },
+    {
+      "metadata_index": 55541,
+      "token": "0x60002b1",
+      "slot": 688,
+      "name": "<>c::.cctor",
+      "address": "0x21e36a4"
+    },
+    {
+      "metadata_index": 55542,
+      "token": "0x60002b2",
+      "slot": 689,
+      "name": "<>c::.ctor",
+      "address": "0x21e370c"
+    },
+    {
+      "metadata_index": 55543,
+      "token": "0x60002b3",
+      "slot": 690,
+      "name": "<>c::<RunAsTask>b__0_0",
+      "address": "0x21e3714"
+    },
+    {
+      "metadata_index": 55544,
+      "token": "0x60002b4",
+      "slot": 691,
+      "name": "<Pump>d__2`1::.ctor",
+      "address": "0x0"
+    },
+    {
+      "metadata_index": 55545,
+      "token": "0x60002b5",
+      "slot": 692,
+      "name": "<Pump>d__2`1::System.IDisposable.Dispose",
+      "address": "0x0"
+    },
+    {
+      "metadata_index": 55546,
+      "token": "0x60002b6",
+      "slot": 693,
+      "name": "<Pump>d__2`1::MoveNext",
+      "address": "0x0"
+    },
+    {
+      "metadata_index": 55547,
+      "token": "0x60002b7",
+      "slot": 694,
+      "name": "<Pump>d__2`1::System.Collections.Generic.IEnumerator<System.Object>.get_Current",
+      "address": "0x0"
+    },
+    {
+      "metadata_index": 55548,
+      "token": "0x60002b8",
+      "slot": 695,
+      "name": "<Pump>d__2`1::System.Collections.IEnumerator.Reset",
+      "address": "0x0"
+    },
+    {
+      "metadata_index": 55549,
+      "token": "0x60002b9",
+      "slot": 696,
+      "name": "<Pump>d__2`1::System.Collections.IEnumerator.get_Current",
       "address": "0x0"
     },
     {

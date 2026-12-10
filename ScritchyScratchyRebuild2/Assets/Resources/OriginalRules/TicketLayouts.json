@@ -1,0 +1,1324 @@
+{
+  "items": [
+    {
+      "id": "Apple Tree",
+      "sourceFile": "dffe23d8b2992f149950ad6b26ee50b6",
+      "sourceSha256": "50929a5f0c447d487a3d05d789919f84c4821d55ecdf76bdb02f446490f7fd45",
+      "isCircular": true,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.375,
+          "y": 0.203000009059906,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 504
+        },
+        {
+          "name": "Symbol Slot (1)",
+          "x": 0.2849999964237213,
+          "y": 0.3230000138282776,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 613
+        },
+        {
+          "name": "Symbol Slot (2)",
+          "x": 0.06499999761581421,
+          "y": -0.0169999897480011,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 584
+        },
+        {
+          "name": "Symbol Slot (3)",
+          "x": -0.22499999403953552,
+          "y": -0.3669999837875366,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 631
+        },
+        {
+          "name": "Symbol Slot (4)",
+          "x": 0.42499998211860657,
+          "y": -0.27699998021125793,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 530
+        }
+      ]
+    },
+    {
+      "id": "Bank Break",
+      "sourceFile": "7652b96acd51e134c8e3c0b2067706f4",
+      "sourceSha256": "a9f725c7d0e7a62cecf819c820504ab884da06d7d162b1ecc869664078eef3cf",
+      "isCircular": true,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.009999997913837433,
+          "y": 0.06834249943494797,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 593
+        }
+      ]
+    },
+    {
+      "id": "Berry Picking",
+      "sourceFile": "87c3803e796d91f4797b73cf02fedc12",
+      "sourceSha256": "c0e1d2cbf7c3976dc500ea08c84c7eb2b8c3d6ded90aaeac3ee41b54da294d80",
+      "isCircular": true,
+      "slots": [
+        {
+          "name": "Symbol Slot (1)",
+          "x": -0.32499998807907104,
+          "y": 0.6183425188064575,
+          "slotType": 2,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 707
+        },
+        {
+          "name": "Symbol Slot (2)",
+          "x": 0.19499999284744263,
+          "y": 0.7383424639701843,
+          "slotType": 2,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 535
+        },
+        {
+          "name": "Symbol Slot (3)",
+          "x": 0.5950000286102295,
+          "y": 0.37834250926971436,
+          "slotType": 2,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 570
+        },
+        {
+          "name": "Symbol Slot (4)",
+          "x": -0.625,
+          "y": 0.31834250688552856,
+          "slotType": 2,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 651
+        },
+        {
+          "name": "Symbol Slot (5)",
+          "x": 0.03499998897314072,
+          "y": 0.2683424949645996,
+          "slotType": 2,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 643
+        },
+        {
+          "name": "Symbol Slot (7)",
+          "x": -0.9249999523162842,
+          "y": 0.018342502415180206,
+          "slotType": 2,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 611
+        },
+        {
+          "name": "Symbol Slot (9)",
+          "x": -0.445000022649765,
+          "y": -0.15165746212005615,
+          "slotType": 2,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 512
+        },
+        {
+          "name": "Symbol Slot (6)",
+          "x": 0.06499999761581421,
+          "y": -0.12165749073028564,
+          "slotType": 2,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 624
+        },
+        {
+          "name": "Symbol Slot (8)",
+          "x": -0.8549999594688416,
+          "y": -0.4016575217247009,
+          "slotType": 2,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 627
+        },
+        {
+          "name": "Symbol Slot (Mult)",
+          "x": -0.20499998331069946,
+          "y": -0.5616574287414551,
+          "slotType": 1,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 700
+        }
+      ]
+    },
+    {
+      "id": "Booster Pack",
+      "sourceFile": "92afdb5aee30d9c4b93f20f253d22d26",
+      "sourceSha256": "e5c76683831daff32895d3c4c480ad2c9ed71882a1deea46b4bbc8c3f818a992",
+      "isCircular": false,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.675000011920929,
+          "y": 0.4733424782752991,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 653
+        },
+        {
+          "name": "Symbol Slot (1)",
+          "x": 0.04500001668930054,
+          "y": 0.6533424854278564,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 451
+        },
+        {
+          "name": "Symbol Slot (2)",
+          "x": 0.7649999856948853,
+          "y": 0.4533424973487854,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 583
+        },
+        {
+          "name": "Symbol Slot (3)",
+          "x": -0.6449999809265137,
+          "y": -0.5166574716567993,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 563
+        },
+        {
+          "name": "Symbol Slot (4)",
+          "x": 0.04500001668930054,
+          "y": -0.27665749192237854,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 578
+        },
+        {
+          "name": "Symbol Slot (5)",
+          "x": 0.73499995470047,
+          "y": -0.5166574716567993,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 596
+        }
+      ]
+    },
+    {
+      "id": "Challenge Complete",
+      "sourceFile": "58e6f9933be01334199650700e3f1ec6",
+      "sourceSha256": "ad8520e640410d0c762fb4b1c52b98fea192ceac605bfeae4a088cc12ff8b6a3",
+      "isCircular": false,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.2549999952316284,
+          "y": -0.20000000298023224,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 466
+        },
+        {
+          "name": "Symbol Slot (1)",
+          "x": -0.004999999888241291,
+          "y": -0.20000000298023224,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 581
+        },
+        {
+          "name": "Symbol Slot (2)",
+          "x": 0.24500000476837158,
+          "y": -0.20000000298023224,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 578
+        }
+      ]
+    },
+    {
+      "id": "Day Job",
+      "sourceFile": "a29660f4cac078844b120a5c458b3991",
+      "sourceSha256": "85407bbe61d1fb08887a1622ad7cf1241b070024701fe99d8db16e3fc99646b6",
+      "isCircular": true,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.009999999776482582,
+          "y": 0.044999998062849045,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 593
+        }
+      ]
+    },
+    {
+      "id": "Final Chance",
+      "sourceFile": "838099c3ce369c140bb8ec07fb4d42dc",
+      "sourceSha256": "ba99574428bc233b8d0c48e99cd33cd2b5f235fb4031f3bd006d6209bf03673d",
+      "isCircular": false,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.2549999952316284,
+          "y": -0.20000000298023224,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 657
+        },
+        {
+          "name": "Symbol Slot (1)",
+          "x": -0.004999999888241291,
+          "y": -0.20000000298023224,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 487
+        },
+        {
+          "name": "Symbol Slot (2)",
+          "x": 0.24500000476837158,
+          "y": -0.20000000298023224,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 488
+        }
+      ]
+    },
+    {
+      "id": "Final Chance_Win",
+      "sourceFile": "c84739ee16689aa46b6969de17c18a78",
+      "sourceSha256": "c85d01449bf476df44ac5bf1b2488d41e61cd7f668b2a8454df00c030c1e2c65",
+      "isCircular": false,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.2549999952316284,
+          "y": -0.20000000298023224,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 466
+        },
+        {
+          "name": "Symbol Slot (1)",
+          "x": -0.004999999888241291,
+          "y": -0.20000000298023224,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 581
+        },
+        {
+          "name": "Symbol Slot (2)",
+          "x": 0.24500000476837158,
+          "y": -0.20000000298023224,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 578
+        }
+      ]
+    },
+    {
+      "id": "Hand of Death",
+      "sourceFile": "11bcee73275f416439075688661e39ef",
+      "sourceSha256": "90bbabd05e31d9658caa2de3c5941c574704dc35aefbec00da08bee32064df89",
+      "isCircular": false,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.6899999976158142,
+          "y": -0.004999999888241291,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 446
+        },
+        {
+          "name": "Symbol Slot (1)",
+          "x": 0.0,
+          "y": -0.004999999888241291,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 617
+        },
+        {
+          "name": "Symbol Slot (2)",
+          "x": 0.6899999976158142,
+          "y": -0.004999999888241291,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 483
+        }
+      ]
+    },
+    {
+      "id": "Internal Documents",
+      "sourceFile": "a14d21fb8ba40034890a6816c39614f6",
+      "sourceSha256": "60011794fd67db47491b64fd142b4c16d9fc7f9c5bc5db9270f8fba9ad1009bd",
+      "isCircular": true,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.007000000216066837,
+          "y": -0.17299999296665192,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 605
+        }
+      ]
+    },
+    {
+      "id": "Loan",
+      "sourceFile": "1ef9c102a2802f64eb7a8632912e975c",
+      "sourceSha256": "532994fd4928d0dcf17b7d31cfbd1a02f77a5d2d61f0884b38e3a3b021f75ee8",
+      "isCircular": false,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.02499997429549694,
+          "y": -0.6769999861717224,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 460
+        }
+      ]
+    },
+    {
+      "id": "Lucky Cat",
+      "sourceFile": "e08acaf13c097004f95be4b8a26e3a3e",
+      "sourceSha256": "62a3fa243825bfc291afe8a969be3f7cc517ffb0097f1da633b0a3b22604535d",
+      "isCircular": true,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.41999998688697815,
+          "y": -0.32999998331069946,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 506
+        },
+        {
+          "name": "Symbol Slot (1)",
+          "x": -0.17999999225139618,
+          "y": -0.03999999538064003,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 425
+        },
+        {
+          "name": "Symbol Slot (3)",
+          "x": 0.20000000298023224,
+          "y": -0.03999999538064003,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 637
+        },
+        {
+          "name": "Symbol Slot (2)",
+          "x": 0.4399999976158142,
+          "y": -0.32999998331069946,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 430
+        },
+        {
+          "name": "Symbol Slot (4)",
+          "x": 0.014999999664723873,
+          "y": -0.5149999856948853,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 577
+        }
+      ]
+    },
+    {
+      "id": "Mini Scratch",
+      "sourceFile": "988ed42ee38369b4fb891a408d16f5ab",
+      "sourceSha256": "41b65114920c989a1f832e33e0c88f9f49fcfa3556d6d31c19c186be6141cd8a",
+      "isCircular": true,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.7149999737739563,
+          "y": -0.03500001132488251,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 641
+        },
+        {
+          "name": "Symbol Slot (3)",
+          "x": -0.29499998688697815,
+          "y": -0.04499998688697815,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 548
+        },
+        {
+          "name": "Symbol Slot (1)",
+          "x": 0.125,
+          "y": -0.044999994337558746,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 549
+        },
+        {
+          "name": "Symbol Slot (2)",
+          "x": -0.5049999952316284,
+          "y": -0.375,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 416
+        },
+        {
+          "name": "Symbol Slot (4)",
+          "x": -0.08499997854232788,
+          "y": -0.375,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 406
+        }
+      ]
+    },
+    {
+      "id": "Quick Cash",
+      "sourceFile": "89853a2a21b7bc541b713ab50c78d9dd",
+      "sourceSha256": "fa3edc887f2a8bcf9682fbd7a058b0cc1e25ade86af28d57fde8b13c32151e9b",
+      "isCircular": false,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.8149999380111694,
+          "y": 0.10300001502037048,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 526
+        },
+        {
+          "name": "Symbol Slot (1)",
+          "x": -0.41499999165534973,
+          "y": 0.10300000011920929,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 556
+        },
+        {
+          "name": "Symbol Slot (2)",
+          "x": -0.014999999664723873,
+          "y": 0.10300000756978989,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 613
+        },
+        {
+          "name": "Symbol Slot (3)",
+          "x": -0.8149999380111694,
+          "y": -0.30699998140335083,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 532
+        },
+        {
+          "name": "Symbol Slot (4)",
+          "x": -0.41499999165534973,
+          "y": -0.30699998140335083,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 588
+        },
+        {
+          "name": "Symbol Slot (5)",
+          "x": -0.014999999664723873,
+          "y": -0.30699998140335083,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 646
+        },
+        {
+          "name": "Symbol Slot (6)",
+          "x": 0.6049999594688416,
+          "y": -0.19699999690055847,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 648
+        }
+      ]
+    },
+    {
+      "id": "Runestone",
+      "sourceFile": "b912ca148c1c8d945a01e9d83770ae2c",
+      "sourceSha256": "63a877faae4fcf3bda93279d52e558c562c13e045f076c77859ae626d5a09c4a",
+      "isCircular": true,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.009999997913837433,
+          "y": 0.06834249943494797,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 593
+        }
+      ]
+    },
+    {
+      "id": "Sand Dollars",
+      "sourceFile": "c988afb308f74bd4d87670395aa100a2",
+      "sourceSha256": "0dc31ed97996dfc2861bda580b5ab48bc5657195786fb5b2a5523756b398b8e3",
+      "isCircular": false,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.4349999725818634,
+          "y": -0.10665750503540039,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 689
+        },
+        {
+          "name": "Symbol Slot (1)",
+          "x": -0.14499998092651367,
+          "y": -0.10665750503540039,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 534
+        },
+        {
+          "name": "Symbol Slot (2)",
+          "x": 0.14500001072883606,
+          "y": -0.10665750503540039,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 487
+        },
+        {
+          "name": "Symbol Slot (3)",
+          "x": 0.4350000023841858,
+          "y": -0.10665750503540039,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 589
+        },
+        {
+          "name": "Symbol Slot (4)",
+          "x": -0.5750000476837158,
+          "y": -0.3866574764251709,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 577
+        },
+        {
+          "name": "Symbol Slot (5)",
+          "x": -0.2849999666213989,
+          "y": -0.3866574764251709,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 682
+        },
+        {
+          "name": "Symbol Slot (6)",
+          "x": 0.005000025033950806,
+          "y": -0.3866574764251709,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 587
+        },
+        {
+          "name": "Symbol Slot (7)",
+          "x": 0.29500001668930054,
+          "y": -0.3866574764251709,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 529
+        },
+        {
+          "name": "Symbol Slot (8)",
+          "x": 0.574999988079071,
+          "y": -0.3866574764251709,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 661
+        }
+      ]
+    },
+    {
+      "id": "Scratch My Back",
+      "sourceFile": "15bdefc9a28731b499ea925fea9c39a6",
+      "sourceSha256": "da274501877229506bead454cadc04ee4fd87fef57e6c9991dcf00b4fe613fdf",
+      "isCircular": true,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.29499998688697815,
+          "y": 0.08800000697374344,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 530
+        },
+        {
+          "name": "Symbol Slot (1)",
+          "x": 0.0,
+          "y": 0.23800000548362732,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 636
+        },
+        {
+          "name": "Symbol Slot (3)",
+          "x": 0.29499998688697815,
+          "y": 0.08799999952316284,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 461
+        },
+        {
+          "name": "Symbol Slot (2)",
+          "x": 0.0,
+          "y": -0.12199997901916504,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 509
+        },
+        {
+          "name": "Symbol Slot (4)",
+          "x": -0.29499998688697815,
+          "y": -0.3319999873638153,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 454
+        },
+        {
+          "name": "Symbol Slot (5)",
+          "x": 0.0,
+          "y": -0.481999933719635,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 542
+        },
+        {
+          "name": "Symbol Slot (6)",
+          "x": 0.29500001668930054,
+          "y": -0.3319999873638153,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 498
+        }
+      ]
+    },
+    {
+      "id": "Slot Machine",
+      "sourceFile": "56666232b4073ea4989a84477d0c4ba6",
+      "sourceSha256": "36f92ae60ec4b3a8d00c3b3e3686f1964dd87090482e369c72c3c181d76b64c6",
+      "isCircular": false,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.7400000095367432,
+          "y": 0.2883424758911133,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 689
+        },
+        {
+          "name": "Symbol Slot (1)",
+          "x": -0.7400000095367432,
+          "y": -0.08165749907493591,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 596
+        },
+        {
+          "name": "Symbol Slot (2)",
+          "x": -0.7400000095367432,
+          "y": -0.4516574740409851,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 456
+        },
+        {
+          "name": "Symbol Slot (3)",
+          "x": -0.12000000476837158,
+          "y": 0.2883424758911133,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 479
+        },
+        {
+          "name": "Symbol Slot (4)",
+          "x": -0.12000000476837158,
+          "y": -0.08165749907493591,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 484
+        },
+        {
+          "name": "Symbol Slot (5)",
+          "x": -0.12000000476837158,
+          "y": -0.4516574740409851,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 534
+        },
+        {
+          "name": "Symbol Slot (6)",
+          "x": 0.4999999701976776,
+          "y": 0.2883424758911133,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 659
+        },
+        {
+          "name": "Symbol Slot (7)",
+          "x": 0.4999999701976776,
+          "y": -0.08165749907493591,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 523
+        },
+        {
+          "name": "Symbol Slot (8)",
+          "x": 0.4999999701976776,
+          "y": -0.4516574740409851,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 451
+        }
+      ]
+    },
+    {
+      "id": "Snake Eyes",
+      "sourceFile": "733a486fb9b321c498fb806fa60e0b52",
+      "sourceSha256": "f406cb58834556bdce8c8acdf0ea4e241dc75021c1419c0bffdb7bd9612fa4ae",
+      "isCircular": false,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.8049999475479126,
+          "y": 0.6480000019073486,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 515
+        },
+        {
+          "name": "Symbol Slot (1)",
+          "x": -0.0950000137090683,
+          "y": 0.6479999423027039,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 545
+        },
+        {
+          "name": "Symbol Slot (2)",
+          "x": 0.6149999499320984,
+          "y": 0.6479999423027039,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 602
+        },
+        {
+          "name": "Symbol Slot (3)",
+          "x": -0.675000011920929,
+          "y": 0.23799997568130493,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 521
+        },
+        {
+          "name": "Symbol Slot (4)",
+          "x": 0.03499998152256012,
+          "y": 0.23799997568130493,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 577
+        },
+        {
+          "name": "Symbol Slot (5)",
+          "x": 0.7449999451637268,
+          "y": 0.23799997568130493,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 635
+        }
+      ]
+    },
+    {
+      "id": "Super Final Chance",
+      "sourceFile": "38cae8b2d2192d54487ad5620608c9ab",
+      "sourceSha256": "d7e3d79ab83816e802fec167bb0240b92b134a83d3c88235d915b9cf529bd05a",
+      "isCircular": false,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.014999999664723873,
+          "y": -0.04999999701976776,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 613
+        }
+      ]
+    },
+    {
+      "id": "Super Jackpot Chance",
+      "sourceFile": "67cc6979c8efe104f9e6d42bafbeb5f0",
+      "sourceSha256": "6e026f2eda774ad2cc5a41505dcb43db00a36cc62ba6985303492f6293264f35",
+      "isCircular": true,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.26999998092651367,
+          "y": -0.20499998331069946,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 617
+        },
+        {
+          "name": "Symbol Slot (1)",
+          "x": -0.019999995827674866,
+          "y": 0.16500000655651093,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 401
+        },
+        {
+          "name": "Symbol Slot (2)",
+          "x": 0.23000000417232513,
+          "y": -0.20499998331069946,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 417
+        }
+      ]
+    },
+    {
+      "id": "The Bomb",
+      "sourceFile": "0a0b4a3cb1177ff479ce8ffca3342192",
+      "sourceSha256": "f3be1f41f56902b0005232750d48090ee8186edc41f63c127e2899c4facdb530",
+      "isCircular": false,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.5450000166893005,
+          "y": -0.0169999897480011,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 542
+        },
+        {
+          "name": "Symbol Slot (1)",
+          "x": -0.1850000023841858,
+          "y": -0.0169999897480011,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 648
+        },
+        {
+          "name": "Symbol Slot (2)",
+          "x": 0.17500001192092896,
+          "y": -0.0169999897480011,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 521
+        },
+        {
+          "name": "Symbol Slot (3)",
+          "x": 0.5349999070167542,
+          "y": -0.0169999897480011,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 472
+        },
+        {
+          "name": "Symbol Slot (4)",
+          "x": -0.5450000166893005,
+          "y": -0.4970000088214874,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 465
+        },
+        {
+          "name": "Symbol Slot (5)",
+          "x": -0.1850000023841858,
+          "y": -0.49699997901916504,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 554
+        },
+        {
+          "name": "Symbol Slot (6)",
+          "x": 0.17499999701976776,
+          "y": -0.4970000088214874,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 510
+        },
+        {
+          "name": "Symbol Slot (7)",
+          "x": 0.5349999070167542,
+          "y": -0.49699997901916504,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 507
+        }
+      ]
+    },
+    {
+      "id": "Thrift Store",
+      "sourceFile": "295a45eca6c31ed4db09750552424046",
+      "sourceSha256": "a2fc103253cba482c8381a068d912e0cb4f2a8b850ebebdaff45ad79af8f6a53",
+      "isCircular": false,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.8799999952316284,
+          "y": 0.2333424985408783,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 641
+        },
+        {
+          "name": "Symbol Slot (1)",
+          "x": -0.44999998807907104,
+          "y": 0.2333424985408783,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 611
+        },
+        {
+          "name": "Symbol Slot (2)",
+          "x": -0.019999993965029716,
+          "y": 0.2333424985408783,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 494
+        },
+        {
+          "name": "Symbol Slot (3)",
+          "x": 0.4099999964237213,
+          "y": 0.2333424985408783,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 540
+        },
+        {
+          "name": "Symbol Slot (4)",
+          "x": 0.8399999737739563,
+          "y": 0.2333424985408783,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 443
+        }
+      ]
+    },
+    {
+      "id": "To the Moon",
+      "sourceFile": "5e105212b9b715a4ca78582e7b1017b5",
+      "sourceSha256": "92c22326f8a84a0b1384b784ab21113d8151c999902b05c8ae68ad3615ecbedb",
+      "isCircular": false,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.3149999976158142,
+          "y": 0.2983424961566925,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 641
+        },
+        {
+          "name": "Symbol Slot (1)",
+          "x": 0.3050000071525574,
+          "y": 0.2983424961566925,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 497
+        },
+        {
+          "name": "Symbol Slot (2)",
+          "x": -0.625,
+          "y": -0.31165751814842224,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 461
+        },
+        {
+          "name": "Symbol Slot (3)",
+          "x": -0.004999995231628418,
+          "y": -0.31165751814842224,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 489
+        },
+        {
+          "name": "Symbol Slot (4)",
+          "x": 0.6150000095367432,
+          "y": -0.31165751814842224,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 507
+        }
+      ]
+    },
+    {
+      "id": "Trick or Treat",
+      "sourceFile": "2afcad9726256044c906738c4cf0f521",
+      "sourceSha256": "6b21360ce463a432d689a373836b30a8c1f4e99ac8e7b17dd84c6ce2671eff3b",
+      "isCircular": false,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.3700000047683716,
+          "y": -0.06665749847888947,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 617
+        },
+        {
+          "name": "Symbol Slot (1)",
+          "x": -0.02000001072883606,
+          "y": 0.06334249675273895,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 385
+        },
+        {
+          "name": "Symbol Slot (2)",
+          "x": 0.3199999928474426,
+          "y": -0.06665749847888947,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 586
+        }
+      ]
+    },
+    {
+      "id": "Two Win",
+      "sourceFile": "563435ad9ec462146a73a65aa75662fb",
+      "sourceSha256": "0de4146cce257f4927b2a829740a57f7ac4dd0faca13d308e3c9425289f46757",
+      "isCircular": false,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.2849999964237213,
+          "y": -0.2966575026512146,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 617
+        },
+        {
+          "name": "Symbol Slot (1)",
+          "x": -0.004999995231628418,
+          "y": -0.2966575026512146,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 430
+        },
+        {
+          "name": "Symbol Slot (2)",
+          "x": 0.2750000059604645,
+          "y": -0.2966575026512146,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 385
+        }
+      ]
+    },
+    {
+      "id": "Xmas Countdown",
+      "sourceFile": "6be7ead7e45c5b044a50ba6bd1b63560",
+      "sourceSha256": "679b47009d609f827fff031b375eb4d3bc3e99b9dcdb8028e91830fe3980ab09",
+      "isCircular": false,
+      "slots": [
+        {
+          "name": "Symbol Slot",
+          "x": -0.7099999785423279,
+          "y": 0.08834251761436462,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 868
+        },
+        {
+          "name": "Symbol Slot (1)",
+          "x": -0.429999977350235,
+          "y": 0.08834251761436462,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 859
+        },
+        {
+          "name": "Symbol Slot (2)",
+          "x": -0.15000000596046448,
+          "y": 0.08834251761436462,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 798
+        },
+        {
+          "name": "Symbol Slot (3)",
+          "x": 0.12999999523162842,
+          "y": 0.08834251761436462,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 736
+        },
+        {
+          "name": "Symbol Slot (4)",
+          "x": 0.4099999964237213,
+          "y": 0.08834251761436462,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 789
+        },
+        {
+          "name": "Symbol Slot (5)",
+          "x": 0.6899999976158142,
+          "y": 0.08834251761436462,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 621
+        },
+        {
+          "name": "Symbol Slot (6)",
+          "x": -0.7099999785423279,
+          "y": -0.19165745377540588,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 694
+        },
+        {
+          "name": "Symbol Slot (7)",
+          "x": -0.429999977350235,
+          "y": -0.19165745377540588,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 819
+        },
+        {
+          "name": "Symbol Slot (8)",
+          "x": -0.15000000596046448,
+          "y": -0.19165745377540588,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 807
+        },
+        {
+          "name": "Symbol Slot (9)",
+          "x": 0.12999999523162842,
+          "y": -0.19165745377540588,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 860
+        },
+        {
+          "name": "Symbol Slot (10)",
+          "x": 0.4099999964237213,
+          "y": -0.19165745377540588,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 730
+        },
+        {
+          "name": "Symbol Slot (11)",
+          "x": 0.6899999976158142,
+          "y": -0.19165745377540588,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 827
+        },
+        {
+          "name": "Symbol Slot (12)",
+          "x": -0.7099999785423279,
+          "y": -0.4716574251651764,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 649
+        },
+        {
+          "name": "Symbol Slot (13)",
+          "x": -0.429999977350235,
+          "y": -0.4716574251651764,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 745
+        },
+        {
+          "name": "Symbol Slot (14)",
+          "x": -0.15000000596046448,
+          "y": -0.4716574251651764,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 863
+        },
+        {
+          "name": "Symbol Slot (15)",
+          "x": 0.12999999523162842,
+          "y": -0.4716574251651764,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 753
+        },
+        {
+          "name": "Symbol Slot (16)",
+          "x": 0.4099999964237213,
+          "y": -0.4716574251651764,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 876
+        },
+        {
+          "name": "Symbol Slot (17)",
+          "x": 0.6899999976158142,
+          "y": -0.4716574251651764,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 707
+        },
+        {
+          "name": "Symbol Slot (18)",
+          "x": -0.7099999785423279,
+          "y": -0.7516574859619141,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 830
+        },
+        {
+          "name": "Symbol Slot (19)",
+          "x": -0.429999977350235,
+          "y": -0.7516574859619141,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 816
+        },
+        {
+          "name": "Symbol Slot (20)",
+          "x": -0.15000000596046448,
+          "y": -0.7516574859619141,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 658
+        },
+        {
+          "name": "Symbol Slot (21)",
+          "x": 0.12999999523162842,
+          "y": -0.7516574859619141,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 715
+        },
+        {
+          "name": "Symbol Slot (22)",
+          "x": 0.4099999964237213,
+          "y": -0.7516574859619141,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 685
+        },
+        {
+          "name": "Symbol Slot (23)",
+          "x": 0.6899999976158142,
+          "y": -0.7516574859619141,
+          "slotType": 0,
+          "customScratchRatio": 0.6000000238418579,
+          "sourcePathId": 619
+        }
+      ]
+    }
+  ]
+}

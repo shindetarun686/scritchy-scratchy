@@ -1,0 +1,319 @@
+{
+  "items": [
+    {
+      "id": "Night Market",
+      "type": "NightMarket",
+      "description": "Spend your tokens at the night market",
+      "price": 5,
+      "priceIncrease": 1.0,
+      "count": 1,
+      "value": 0.0
+    },
+    {
+      "id": "Starter Kit",
+      "type": "StarterKit",
+      "description": "Start with Scratch Bot",
+      "price": 1,
+      "priceIncrease": 1.0,
+      "count": 1,
+      "value": 0.0
+    },
+    {
+      "id": "Jackpot Power",
+      "type": "JackpotPower",
+      "description": "+1 JP on jackpots",
+      "price": 2,
+      "priceIncrease": 2.0,
+      "count": 5,
+      "value": 1.0
+    },
+    {
+      "id": "Tool Belt",
+      "type": "ToolBelt",
+      "description": "Start with {y}",
+      "price": 1,
+      "priceIncrease": 2.0,
+      "count": 5,
+      "value": 1.0
+    },
+    {
+      "id": "Self Made Millionaire",
+      "type": "SelfMadeMillionaire",
+      "description": "+20% for manually scratched tickets",
+      "price": 2,
+      "priceIncrease": 2.0,
+      "count": 10,
+      "value": 20.0
+    },
+    {
+      "id": "Booster Kit",
+      "type": "BoosterKit",
+      "description": "Scratch Bot starts with more capacity, strength and speed",
+      "price": 2,
+      "priceIncrease": 1.5,
+      "count": 5,
+      "value": 1.0
+    },
+    {
+      "id": "Recycling",
+      "type": "Recycling",
+      "description": "Trashing winning tickets gives 3x XP",
+      "price": 1,
+      "priceIncrease": 3.0,
+      "count": 5,
+      "value": 3.0
+    },
+    {
+      "id": "Less is More",
+      "type": "LessIsMore",
+      "description": "+30% on tickets without jackpots",
+      "price": 2,
+      "priceIncrease": 1.5,
+      "count": 10,
+      "value": 30.0
+    },
+    {
+      "id": "Ignorance is Bliss",
+      "type": "IgnoranceIsBliss",
+      "description": "+10% for each completely unscratched symbol spot",
+      "price": 1,
+      "priceIncrease": 2.0,
+      "count": 5,
+      "value": 10.0
+    },
+    {
+      "id": "Big Winner",
+      "type": "BigWinner",
+      "description": "+15% for jackpots",
+      "price": 1,
+      "priceIncrease": 2.0,
+      "count": 7,
+      "value": 15.0
+    },
+    {
+      "id": "Completionist",
+      "type": "Completionist",
+      "description": "+20% on fully scratched tickets",
+      "price": 3,
+      "priceIncrease": 1.5,
+      "count": 5,
+      "value": 20.0
+    },
+    {
+      "id": "Electric Fan",
+      "type": "ElectricFan",
+      "description": "Adds a battery to your fan to keep it blowing for longer",
+      "price": 8,
+      "priceIncrease": 1.0,
+      "count": 1,
+      "value": 0.0
+    },
+    {
+      "id": "Clean Freak",
+      "type": "CleanFreak",
+      "description": "+20% on Day Job for every time it's leveled up",
+      "price": 10,
+      "priceIncrease": 1.5,
+      "count": 10,
+      "value": 20.0
+    },
+    {
+      "id": "Smart Investment",
+      "type": "SmartInvestment",
+      "description": "+10% per ticket level",
+      "price": 15,
+      "priceIncrease": 2.0,
+      "count": 5,
+      "value": 10.0
+    },
+    {
+      "id": "Learn by Doing",
+      "type": "LearnByDoing",
+      "description": "Manually scratched tickets give 3x XP",
+      "price": 25,
+      "priceIncrease": 2.0,
+      "count": 5,
+      "value": 3.0
+    },
+    {
+      "id": "Air Condition",
+      "type": "AirCondition",
+      "description": "Start with Fan",
+      "price": 30,
+      "priceIncrease": 1.0,
+      "count": 1,
+      "value": 0.0
+    },
+    {
+      "id": "Pet Lover",
+      "type": "PetLover",
+      "description": "Start with Mundo",
+      "price": 50,
+      "priceIncrease": 1.0,
+      "count": 1,
+      "value": 0.0
+    },
+    {
+      "id": "Dishwasher",
+      "type": "Dishwasher",
+      "description": "Scratch Bot can wash plates",
+      "price": 40,
+      "priceIncrease": 1.0,
+      "count": 1,
+      "value": 0.0
+    },
+    {
+      "id": "Magic",
+      "type": "Magic",
+      "description": "Start with Spell Book",
+      "price": 35,
+      "priceIncrease": 1.0,
+      "count": 1,
+      "value": 0.0
+    },
+    {
+      "id": "Shopping Spree",
+      "type": "ShoppingSpree",
+      "description": "Unlocks bulk buying for tickets",
+      "price": 60,
+      "priceIncrease": 1.0,
+      "count": 1,
+      "value": 0.0
+    },
+    {
+      "id": "Refund",
+      "type": "Refund",
+      "description": "5% chance for trashed tickets to be refunded with a new ticket",
+      "price": 10,
+      "priceIncrease": 1.5,
+      "count": 10,
+      "value": 5.0
+    },
+    {
+      "id": "Soft Hands",
+      "type": "SoftHands",
+      "description": "20% less chance to break dishes",
+      "price": 5,
+      "priceIncrease": 1.5,
+      "count": 5,
+      "value": 20.0
+    },
+    {
+      "id": "Collector",
+      "type": "Collector",
+      "description": "+5% per different type of ticket on the table",
+      "price": 70,
+      "priceIncrease": 1.5,
+      "count": 10,
+      "value": 5.0
+    },
+    {
+      "id": "Loan Shark",
+      "type": "LoanShark",
+      "description": "Winnings are multiplied by the amount of loans you have",
+      "price": 150,
+      "priceIncrease": 1.0,
+      "count": 1,
+      "value": 0.0
+    },
+    {
+      "id": "Experienced",
+      "type": "Experienced",
+      "description": "Increase ticket max level by 10",
+      "price": 200,
+      "priceIncrease": 1.5,
+      "count": 5,
+      "value": 10.0
+    },
+    {
+      "id": "Picky Eater",
+      "type": "PickyEater",
+      "description": "Mundo trashes bad tickets",
+      "price": 250,
+      "priceIncrease": 1.0,
+      "count": 1,
+      "value": 0.0
+    },
+    {
+      "id": "Fully Automated",
+      "type": "FullyAutomated",
+      "description": "Start with Subscription Bot",
+      "price": 350,
+      "priceIncrease": 1.0,
+      "count": 1,
+      "value": 0.0
+    },
+    {
+      "id": "Fine Dining",
+      "type": "FineDining",
+      "description": "Adds a jackpot and a super jackpot to Day Job",
+      "price": 120,
+      "priceIncrease": 1.0,
+      "count": 1,
+      "value": 0.0
+    },
+    {
+      "id": "Built Different",
+      "type": "BuiltDifferent",
+      "description": "15% less XP required to level up tickets",
+      "price": 250,
+      "priceIncrease": 1.0,
+      "count": 5,
+      "value": 15.0
+    },
+    {
+      "id": "Hotkeys",
+      "type": "Hotkeys",
+      "description": "Claim reward: {claimButton}\nTrash ticket: {trashButton}\nBulk Buy: {multiBuyButtons}\nUse spell: {spellButton}",
+      "price": 1000,
+      "priceIncrease": 1.0,
+      "count": 1,
+      "value": 0.0
+    },
+    {
+      "id": "PlateMaster5000",
+      "type": "PlateMaster5000",
+      "description": "Day job has no level cap and levels up twice as fast",
+      "price": 750,
+      "priceIncrease": 1.0,
+      "count": 1,
+      "value": 2.0
+    },
+    {
+      "id": "Muscle Memory",
+      "type": "MuscleMemory",
+      "description": "Permanently unlocked after dying once.\n\n+25% on all tickets",
+      "price": 0,
+      "priceIncrease": 1.0,
+      "count": 1,
+      "value": 25.0
+    },
+    {
+      "id": "Allowance",
+      "type": "Allowance",
+      "description": "Permanently unlocked after dying twice.\n\nStart with $100",
+      "price": 0,
+      "priceIncrease": 1.0,
+      "count": 1,
+      "value": 100.0
+    },
+    {
+      "id": "Super Lucky",
+      "type": "SuperLucky",
+      "description": "Permanently unlocked after dying three times.\n\nSuper jackpots are less rare ",
+      "price": 0,
+      "priceIncrease": 1.0,
+      "count": 1,
+      "value": 0.0
+    },
+    {
+      "id": "Time Travel",
+      "type": "TimeTravel",
+      "description": "Permanently unlocked after dying four times.\n\nStart with Egg Timer",
+      "price": 0,
+      "priceIncrease": 1.0,
+      "count": 1,
+      "value": 0.0
+    }
+  ]
+}

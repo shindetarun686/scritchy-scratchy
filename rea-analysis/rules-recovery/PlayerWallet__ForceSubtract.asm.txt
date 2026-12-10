@@ -12,13 +12,13 @@ EXTENT 0x134 (next candidate pointer; not a proven complete function extent)
 0221e1cc  tbnz     w8, #0, #0x221e1e4
 0221e1d0  adrp     x0, #0x4b5a000
 0221e1d4  ldr      x0, [x0, #0x918]
-0221e1d8  bl       #0x20bca2c ; 
+0221e1d8  bl       #0x20bca2c ;
 0221e1dc  mov      w8, #1
 0221e1e0  strb     w8, [x20, #0xb11]
 0221e1e4  ldr      x0, [x21]
 0221e1e8  ldr      w8, [x0, #0xe4]
 0221e1ec  cbnz     w8, #0x221e1f4
-0221e1f0  bl       #0x20bcba8 ; 
+0221e1f0  bl       #0x20bcba8 ;
 0221e1f4  bl       #0x221d4c0 ; SaveData::get_Current
 0221e1f8  cbz      x0, #0x221e2d8
 0221e1fc  ldr      x0, [x0, #0x38]
@@ -31,21 +31,21 @@ EXTENT 0x134 (next candidate pointer; not a proven complete function extent)
 0221e218  ldr      x0, [x19, #0x20]
 0221e21c  cbz      x0, #0x221e2d8
 0221e220  mov      x1, xzr
-0221e224  bl       #0x45a29fc ; 
+0221e224  bl       #0x45a29fc ;
 0221e228  mov      w1, #1
 0221e22c  mov      x2, xzr
-0221e230  bl       #0x2295a8c ; 
+0221e230  bl       #0x2295a8c ;
 0221e234  ldr      x0, [x19, #0x20]
 0221e238  cbz      x0, #0x221e2d8
 0221e23c  mov      x1, xzr
-0221e240  bl       #0x45a29fc ; 
+0221e240  bl       #0x45a29fc ;
 0221e244  adrp     x21, #0x4e3c000
 0221e248  mov      x20, x0
 0221e24c  ldrb     w8, [x21, #0x82f]
 0221e250  cbnz     w8, #0x221e268
 0221e254  adrp     x0, #0x4b5b000
 0221e258  ldr      x0, [x0, #0x4e8]
-0221e25c  bl       #0x20bca2c ; 
+0221e25c  bl       #0x20bca2c ;
 0221e260  mov      w8, #1
 0221e264  strb     w8, [x21, #0x82f]
 0221e268  adrp     x8, #0x4b5b000
@@ -62,7 +62,7 @@ EXTENT 0x134 (next candidate pointer; not a proven complete function extent)
 0221e294  fmul     s1, s1, s2
 0221e298  fmul     s2, s4, s2
 0221e29c  fmov     s4, #1.00000000
-0221e2a0  bl       #0x2291cb4 ; 
+0221e2a0  bl       #0x2291cb4 ;
 0221e2a4  ldr      x8, [x19, #0x40]
 0221e2a8  cbz      x8, #0x221e2c8
 0221e2ac  ldp      x20, x19, [sp, #0x20]
@@ -75,5 +75,5 @@ EXTENT 0x134 (next candidate pointer; not a proven complete function extent)
 0221e2c8  ldp      x20, x19, [sp, #0x20]
 0221e2cc  ldp      x30, x21, [sp, #0x10]
 0221e2d0  ldr      d8, [sp], #0x30
-0221e2d4  ret      
-0221e2d8  bl       #0x20bccd4 ; 
+0221e2d4  ret
+0221e2d8  bl       #0x20bccd4 ;

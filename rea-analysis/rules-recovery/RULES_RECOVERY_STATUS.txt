@@ -1,0 +1,86 @@
+8 December 2026 — recovered rules milestone
+
+Target: user-supplied Scritchy-Scratchy-v1.2.98-unlocked-apkvision.apk.
+Source identity and direct ZIP snapshot hashes: source-snapshot.json.
+Serialized records, references, counts and APK-member hash comparisons:
+original-config-summary.json and primary-text-assets.json.
+
+Recovered: 50 ticket records (including special/super variants), 170 symbol
+records, 43 upgrades and 33 progression goals, plus 11 other configuration
+tables. These counts describe data, not fully implemented playable features.
+
+Unity imports exact records under Assets/Resources/OriginalRules. The conversion
+script ../import_original_rules.py records source and converted JSON hashes in
+that directory's provenance.json. Raw source TextAssets remain under text-assets.
+
+Static native method linking:
+REA decoded the metadata successfully; its optional binary linkage refused an
+ambiguous raw name reference. A separate local ELF probe found an actual
+R_AARCH64_RELATIVE-owned Assembly-CSharp module at 0x48efd00, method count3616,
+pointer table0x4c16058. The second raw reference0xe5d08 is relocation-table data,
+not a plausible module (count76479760, pointer0x403). This manual linkage is
+analyst-derived. Native-game-method-candidates.json maps metadata tokens to
+addresses; *.asm.txt retains Capstone disassembly from shipped bytes.
+Function extents use the next candidate pointer; they are not proven complete
+control-flow graphs or runtime traces. No original code was executed by these
+static scripts. REA evidence is preserved in rea-metadata-evidence.json.
+
+Key native observations used for the Day Job changes:
+- CheckGenerateCustomTicket0x22282b4 compares the ticket ID to "Day Job" and
+  level<=0, then selects symbol ID "Clean". Literal slots resolved in
+  native-selected-literals.json establish both strings.
+- GetRandomWeightedIndex0x21edf94 sums weights, selects a float in the total
+  range and returns the first cumulative interval exceeding it. Day Job's
+  three weights are850/100/50 in every luck column. The tutorial override
+  means those percentages do not apply at level zero. Also PerkManager's
+  GetSymbolChances0x22126c8 transfers the gold-ring weight to Clean when
+  perk0x26 is absent (0x22129c4..0x2212a20). Baseline after the tutorial is
+  therefore Clean900/Broken100/Ring0, not850/100/50. Literal resolution
+  confirms the Clean, Gold Ring_DJ and Broken IDs. The ring outcome requires
+  its perk; the demo has no perk-purchase system yet. The safety challenge
+  or a separate perk can also transfer Broken weight into Clean. This later
+  override is not active in the ordinary level>=1 baseline case.
+- Ticket.GetValue0x22538d8 sums symbol-value times integer match-count groups
+  (0x2253b24..0x2253b34) and applies ticket multipliers. Negative values survive.
+  SymbolSlot.GetValue0x224d2b0 reaches ChallengeRules.GetSymbolValue0x21d1828,
+  which returns the configured value in the ordinary no-challenge case.
+- Ticket.GetMult0x2253f10 passes base1, valueMultIncrease, and ticket level
+  to Helper.GetPredictedValueFloat0x21ee560. Its arithmetic is base*powf(rate,level).
+  Other modifiers include perks, loans, machine income and challenge rules;
+  these have not been reconstructed. The demo's new Day Job formula is only
+  the baseline case without those systems.
+- GetXPNeeded0x222916c calls GetPredictedValueInt0x21ee4d0 with baseXP, growth
+  factor and current level; it floors baseXP*powf(rate,level). AddXPToTicket
+ 0x2228d98 adds baselineXP1 (perk-adjustable), subtracts the old requirement
+  on level-up, and increments level. Baseline level cap10 appears in
+  PerkManager.GetTicketMaxLevel0x220a118. Perk XP overrides remain incomplete.
+- PlayerWallet.AddMoney0x221dc2c calls PrestigeLayerOneData.AddMoney0x2234ae0,
+  which adds the signed value and calls Helper.Round0x21eefa0. That helper
+  dispatches rounding with digits0 and enum value1 (AwayFromZero). Wallet
+  money is double; no nonnegative clamp appears on this addition path.
+- ProgressionManager.OnMoneyEarned0x221debc increments the current goal's
+  earned counter. At threshold it resets that counter to zero, claims the
+  goal and advances. Excess is not passed through multiple goals in that call.
+
+Implementation scope of this revision:
+- The existing12-card subset now uses recovered IDs, prices, XP growth and
+  scratch thresholds. The fictitious Scratchy Scratchy placeholder is replaced
+  by Lucky Cat. Existing pending v1 rewards and scratched masks are preserved;
+  new earnings-goal progress starts at zero because v1 did not record it.
+- Day Job level-zero Clean override, later weighted outcomes, signed values,
+  baseline level multiplier, dynamic settlement, and98% scratch threshold.
+- Recovered broken-plate/ring artwork and Lucky Cat thumbnail imported.
+- Money changes to double so the original catalog prices do not overflow int.
+- Earnings-goal counters and ticket grants replace completion-count unlocks.
+  Envelope/catalog claims and condition-dependent rewards remain simplified.
+- Scratch Size_Base Coin, Scratch Luck and Scratch Bot use recovered base
+  costs, growth and counts. Effects, availability, other gadgets and desk
+  expansion are still partly provisional.
+
+Still NOT parity: later ticket symbol generation, actual per-slot scratch
+geometry, all catalogs, strength/hardness system, challenges, loans, perks,
+machine, prestige, cosmetics, shuffling, endings, full animation/UI/audio
+timing, and original reward claim interactions. The manual Day Job advance
+button remains a demo recovery aid, not a verified original mechanic.
+Static baseline matching and a local test pass do not establish whole-game
+equivalence or validation against an unmodified official release.

@@ -3,10 +3,10 @@ EXTENT 0x28 (next candidate pointer; not a proven complete function extent)
 0224d2b0  ldrb     w8, [x0, #0x120]
 0224d2b4  cbz      w8, #0x224d2c0
 0224d2b8  ldr      d0, [x0, #0x128]
-0224d2bc  ret      
+0224d2bc  ret
 0224d2c0  ldr      x0, [x0, #0x100]
 0224d2c4  cbz      x0, #0x224d2d0
 0224d2c8  mov      x1, xzr
-0224d2cc  b        #0x21d1828 ; 
+0224d2cc  b        #0x21d1828 ;
 0224d2d0  str      x30, [sp, #-0x10]!
-0224d2d4  bl       #0x20bccd4 ; 
+0224d2d4  bl       #0x20bccd4 ;

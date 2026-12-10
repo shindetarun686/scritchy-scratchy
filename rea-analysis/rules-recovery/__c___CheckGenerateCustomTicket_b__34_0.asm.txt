@@ -1,0 +1,23 @@
+{"metadata_index": 56795, "token": "0x6000797", "slot": 1942, "name": "<>c::<CheckGenerateCustomTicket>b__34_0", "address": "0x22289c8"}
+EXTENT 0x54 (next candidate pointer; not a proven complete function extent)
+022289c8  str      x30, [sp, #-0x20]!
+022289cc  stp      x20, x19, [sp, #0x10]
+022289d0  adrp     x20, #0x4e3c000
+022289d4  mov      x19, x1
+022289d8  ldrb     w8, [x20, #0xb84]
+022289dc  tbnz     w8, #0, #0x22289f4
+022289e0  adrp     x0, #0x4b5d000
+022289e4  ldr      x0, [x0, #0x8b0]
+022289e8  bl       #0x20bca2c ;
+022289ec  mov      w8, #1
+022289f0  strb     w8, [x20, #0xb84]
+022289f4  cbz      x19, #0x2228a18
+022289f8  adrp     x8, #0x4b5d000
+022289fc  mov      x2, xzr
+02228a00  ldr      x8, [x8, #0x8b0]
+02228a04  ldr      x0, [x19, #0x18]
+02228a08  ldp      x20, x19, [sp, #0x10]
+02228a0c  ldr      x1, [x8]
+02228a10  ldr      x30, [sp], #0x20
+02228a14  b        #0x3929ae8 ;
+02228a18  bl       #0x20bccd4 ;

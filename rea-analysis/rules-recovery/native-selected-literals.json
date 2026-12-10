@@ -1,0 +1,34 @@
+[
+  {
+    "slot": "0x4b5ad30",
+    "storage_va": "0x4c94788",
+    "encoded": "0xa000219d",
+    "usage": 5,
+    "index": 4302,
+    "literal": "Day Job"
+  },
+  {
+    "slot": "0x4b5d8b0",
+    "storage_va": "0x4c93470",
+    "encoded": "0xa0001cd7",
+    "usage": 5,
+    "index": 3691,
+    "literal": "Clean"
+  },
+  {
+    "slot": "0x4b5e928",
+    "storage_va": "0x4c96e38",
+    "encoded": "0xa0002b4b",
+    "usage": 5,
+    "index": 5541,
+    "literal": "Gold Ring_DJ"
+  },
+  {
+    "slot": "0x4b5ad70",
+    "storage_va": "0x4c91c98",
+    "encoded": "0xa00016dd",
+    "usage": 5,
+    "index": 2926,
+    "literal": "Broken"
+  }
+]
