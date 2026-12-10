@@ -1,5 +1,6 @@
 # --- Original game APK and build outputs (too large for GitHub; keep locally) ---
 *.apk
+!preview/downloads/ScratchDeskDemo.apk
 *.zip
 ScritchyScratchyRebuild2/Builds/
 
