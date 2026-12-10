@@ -263,5 +263,5 @@ Unity built `Builds/ScratchDeskDemo.apk` successfully (zero errors), with app la
 has a valid v2 signature and zip alignment; it targets Android API 26+ and
 contains only the `armeabi-v7a` native ABI. No device launch was available
 for this build. The public download is
-https://preview-dun-rho.vercel.app/downloads/ScratchDeskDemo.apk (HTTP 200,
+https://raw.githubusercontent.com/shindetarun686/scritchy-scratchy/refs/heads/main/preview/downloads/ScratchDeskDemo.apk (HTTP 200,
 35,159,869 bytes). Full original gameplay parity remains unfinished.

@@ -3,7 +3,7 @@ Unity built Builds/ScratchDeskDemo.apk with zero errors. Android package:
 local.reconstruction.scratchdeskdemo; app label: Scratch Desk Demo;
 minimum Android API 26; native ABI: armeabi-v7a. APK signature and zip
 alignment verified. No device was attached for a launch test. The hosted APK
-returns HTTP 200 at https://preview-dun-rho.vercel.app/downloads/ScratchDeskDemo.apk.
+returns HTTP 200 at https://raw.githubusercontent.com/shindetarun686/scritchy-scratchy/refs/heads/main/preview/downloads/ScratchDeskDemo.apk.
 This remains a partial reconstruction; exact original runtime parity is open.
 
 REA CATALOGUE AND HUD PASS - 10 December 2026
